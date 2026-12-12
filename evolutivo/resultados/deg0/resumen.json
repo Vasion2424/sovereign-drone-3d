@@ -1,0 +1,386 @@
+{
+  "operacion": "experimento-interno",
+  "tarea": "experimento-interno",
+  "modo": {
+    "rapido": false,
+    "sinReplay": false,
+    "replayRatio": 0.5,
+    "degradacion": true,
+    "salida": "resultados/deg0"
+  },
+  "config": {
+    "generaciones": 50,
+    "poblacion": 64,
+    "sigma": 0.1,
+    "lr": 0.02,
+    "escenariosPorGeneracion": 10,
+    "escenariosActuales": 5,
+    "escenariosReplay": 5,
+    "escenariosEntrenamiento": 40,
+    "escenariosValidacion": 24,
+    "evalCada": 5,
+    "duracionSeg": 60,
+    "penalizacionChoque": 20,
+    "semillas": {
+      "red": 42,
+      "es": 7,
+      "entreno": 20261204,
+      "validacion": 20261205,
+      "desplazamiento": 0
+    }
+  },
+  "pasadas": [
+    {
+      "k": 0,
+      "tarea": null
+    },
+    {
+      "k": 1,
+      "tarea": "A"
+    },
+    {
+      "k": 2,
+      "tarea": "B"
+    },
+    {
+      "k": 3,
+      "tarea": "C"
+    },
+    {
+      "k": 4,
+      "tarea": "original"
+    }
+  ],
+  "tareas": [
+    "original",
+    "A",
+    "B",
+    "C"
+  ],
+  "baselineSinControl": {
+    "original": 2.95,
+    "A": 1.5167,
+    "B": 2.7667,
+    "C": 2.4833
+  },
+  "acoplado": {
+    "R": [
+      [
+        99.8389,
+        70.15,
+        99.75,
+        25.75
+      ],
+      [
+        99.8778,
+        72.1833,
+        99.8,
+        27.4167
+      ],
+      [
+        99.8333,
+        69.2667,
+        100,
+        32.1833
+      ],
+      [
+        99.6667,
+        69.0667,
+        99.3667,
+        41.8
+      ],
+      [
+        99.7556,
+        70.95,
+        99.3667,
+        50.1833
+      ]
+    ],
+    "olvido": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.0389,
+        -2.0333,
+        -0.05,
+        -1.6667
+      ],
+      [
+        0.0445,
+        2.9166,
+        -0.2,
+        -4.7666
+      ],
+      [
+        0.2111,
+        3.1166,
+        0.6333,
+        -9.6167
+      ],
+      [
+        0.1222,
+        1.2333,
+        0.6333,
+        -8.3833
+      ]
+    ],
+    "BWT": 2.1722,
+    "BWT_porTarea": [
+      {
+        "tarea": "A",
+        "valor": -1.2333
+      },
+      {
+        "tarea": "B",
+        "valor": -0.6333
+      },
+      {
+        "tarea": "C",
+        "valor": 8.3833
+      }
+    ],
+    "BWT_original_recuperacion": -0.0833,
+    "FWT": 65.1222,
+    "FWT_porTarea": [
+      {
+        "tarea": "A",
+        "valor": 68.6333
+      },
+      {
+        "tarea": "B",
+        "valor": 97.0333
+      },
+      {
+        "tarea": "C",
+        "valor": 29.7
+      }
+    ],
+    "referenciaFWT": "b_j = % del tiempo a ≤1,5 m con sin control (mantener siempre), por batería",
+    "FWT_vsP0": 2.1611,
+    "FWT_vsP0_porTarea": [
+      {
+        "tarea": "A",
+        "antesDeEntrenar": 70.15,
+        "R0": 70.15,
+        "valor": 0
+      },
+      {
+        "tarea": "B",
+        "antesDeEntrenar": 99.8,
+        "R0": 99.75,
+        "valor": 0.05
+      },
+      {
+        "tarea": "C",
+        "antesDeEntrenar": 32.1833,
+        "R0": 25.75,
+        "valor": 6.4333
+      }
+    ],
+    "referenciaFWT_vsP0": "R0 = R de la red original en P0 (mismo modelo), en la batería de la tarea"
+  },
+  "control": {
+    "R": [
+      [
+        99.8389,
+        70.15,
+        99.75,
+        25.75
+      ],
+      [
+        99.8444,
+        74.2833,
+        99.85,
+        27.4833
+      ],
+      [
+        99.8222,
+        74.7667,
+        99.8833,
+        29.9333
+      ],
+      [
+        99.7167,
+        70.65,
+        99.3,
+        75.8833
+      ],
+      [
+        99.6944,
+        71.15,
+        99.85,
+        70.9833
+      ]
+    ],
+    "olvido": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.0055,
+        -4.1333,
+        -0.1,
+        -1.7333
+      ],
+      [
+        0.0222,
+        -0.4834,
+        -0.0333,
+        -2.45
+      ],
+      [
+        0.1277,
+        4.1167,
+        0.5833,
+        -45.95
+      ],
+      [
+        0.15,
+        3.6167,
+        0.0333,
+        4.9
+      ]
+    ],
+    "BWT": -2.6889,
+    "BWT_porTarea": [
+      {
+        "tarea": "A",
+        "valor": -3.1333
+      },
+      {
+        "tarea": "B",
+        "valor": -0.0333
+      },
+      {
+        "tarea": "C",
+        "valor": -4.9
+      }
+    ],
+    "BWT_original_recuperacion": -0.1445,
+    "FWT": 64.3889,
+    "FWT_porTarea": [
+      {
+        "tarea": "A",
+        "valor": 68.6333
+      },
+      {
+        "tarea": "B",
+        "valor": 97.0833
+      },
+      {
+        "tarea": "C",
+        "valor": 27.45
+      }
+    ],
+    "referenciaFWT": "b_j = % del tiempo a ≤1,5 m con sin control (mantener siempre), por batería",
+    "FWT_vsP0": 1.4278,
+    "FWT_vsP0_porTarea": [
+      {
+        "tarea": "A",
+        "antesDeEntrenar": 70.15,
+        "R0": 70.15,
+        "valor": 0
+      },
+      {
+        "tarea": "B",
+        "antesDeEntrenar": 99.85,
+        "R0": 99.75,
+        "valor": 0.1
+      },
+      {
+        "tarea": "C",
+        "antesDeEntrenar": 29.9333,
+        "R0": 25.75,
+        "valor": 4.1833
+      }
+    ],
+    "referenciaFWT_vsP0": "R0 = R de la red original en P0 (mismo modelo), en la batería de la tarea"
+  },
+  "verificaciones": {
+    "p0AcopladoIgualControl": true,
+    "limiteNuevas": {
+      "maxPoolHabilitado": 8,
+      "limite": 24,
+      "cumple": true
+    },
+    "limiteTotal": {
+      "maxTotal": 32,
+      "limite": 48,
+      "cumple": true
+    },
+    "topePoda": {
+      "maxPodasOriginales": 6,
+      "tope": 6,
+      "cumple": true
+    },
+    "sinMathRandom": true,
+    "degradacion": {
+      "atenuaciones": 30,
+      "podadas": 6,
+      "tope": 6,
+      "cumpleTope": true,
+      "podadasGradual": true,
+      "detallePodas": [
+        {
+          "neurona": 7,
+          "pasada": 2,
+          "gen": 25,
+          "atenuacionesHastaPoda": 5
+        },
+        {
+          "neurona": 2,
+          "pasada": 2,
+          "gen": 50,
+          "atenuacionesHastaPoda": 5
+        },
+        {
+          "neurona": 0,
+          "pasada": 3,
+          "gen": 25,
+          "atenuacionesHastaPoda": 5
+        },
+        {
+          "neurona": 6,
+          "pasada": 3,
+          "gen": 50,
+          "atenuacionesHastaPoda": 5
+        },
+        {
+          "neurona": 8,
+          "pasada": 4,
+          "gen": 25,
+          "atenuacionesHastaPoda": 5
+        },
+        {
+          "neurona": 22,
+          "pasada": 4,
+          "gen": 50,
+          "atenuacionesHastaPoda": 5
+        }
+      ]
+    }
+  },
+  "tiempos": {
+    "acoplado": {
+      "totalMs": 2127465,
+      "episodios": 136440,
+      "msPorEpisodio": 15.555,
+      "generacionMediaMs": 10160.6
+    },
+    "control": {
+      "totalMs": 640205,
+      "episodios": 131260,
+      "msPorEpisodio": 4.862,
+      "generacionMediaMs": 3168.1
+    },
+    "totalMs": 2767888,
+    "totalSeg": 2767.9
+  }
+}

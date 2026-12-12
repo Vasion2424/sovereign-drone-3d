@@ -1,0 +1,43 @@
+experimento.js · modo COMPLETO · replay SÍ · gen 50 · pob 64 · K 10 (5+5) · dur 60 s
+salida: <PROYECTO>\evolutivo\resultados\deg1
+[acoplado] P0: original 99.84 · A 70.15 · B 99.75 · C 25.75
+[acoplado] P1 (A) · original 99.87 · A 69.05 · B 100.00 · C 24.73 · choques 9 · L2 0.00 · pool 4
+[acoplado] P1 tiempo 361.8 s
+[acoplado] fase de plasticidad → 1 (tasa originales 0.1)
+[acoplado] P2 (B) · original 99.89 · A 68.17 · B 99.53 · C 19.13 · choques 10 · L2 0.08 · pool 4
+[acoplado] P2 tiempo 416.1 s
+[acoplado] fase de plasticidad → 2 (tasa originales 0.25)
+[acoplado] P3 (C) · original 99.77 · A 68.75 · B 99.67 · C 39.62 · choques 6 · L2 0.10 · pool 8
+[acoplado] P3 tiempo 446.5 s
+[acoplado] fase de plasticidad → 3 (tasa originales 0.5)
+[acoplado] P4 (original) · original 99.89 · A 67.88 · B 100.00 · C 48.15 · choques 5 · L2 0.12 · pool 8
+[acoplado] P4 tiempo 432.6 s
+[control] P0: original 99.84 · A 70.15 · B 99.75 · C 25.75
+[control] P1 (A) · original 99.86 · A 71.45 · B 99.87 · C 35.32 · choques 8 · L2 0.03 · pool 0
+[control] P1 tiempo 144.6 s
+[control] P2 (B) · original 99.92 · A 75.58 · B 99.85 · C 37.98 · choques 6 · L2 0.04 · pool 0
+[control] P2 tiempo 153.4 s
+[control] P3 (C) · original 99.78 · A 69.63 · B 99.65 · C 75.83 · choques 5 · L2 0.05 · pool 0
+[control] P3 tiempo 155.1 s
+[control] P4 (original) · original 99.76 · A 68.70 · B 99.70 · C 74.97 · choques 5 · L2 0.05 · pool 0
+[control] P4 tiempo 148 s
+
+Matriz R (acoplado) — filas P0..P4, columnas original, A, B, C:
+  P0: 99.84  70.15  99.75  25.75
+  P1: 99.87  69.05  100.00  24.73
+  P2: 99.89  68.17  99.53  19.13
+  P3: 99.77  68.75  99.67  39.62
+  P4: 99.89  67.88  100.00  48.15
+Matriz R (control):
+  P0: 99.84  70.15  99.75  25.75
+  P1: 99.86  71.45  99.87  35.32
+  P2: 99.92  75.58  99.85  37.98
+  P3: 99.78  69.63  99.65  75.83
+  P4: 99.76  68.70  99.70  74.97
+BWT acoplado 2.61 · control -1.26 | FWT acoplado 60.84 · control 67.08
+FWT_vsP0 acoplado -2.12 · control 4.12
+degradación: atenuaciones 30 · podas 6/6 · gradual true
+verificaciones: P0 iguales true · pool ≤ 24 true · total ≤ 48 true · podas ≤ tope true
+tiempo total 2259.7 s
+resumen: <PROYECTO>\evolutivo\resultados\deg1\resumen.json
+bitácora: <PROYECTO>\evolutivo\resultados\deg1\BITACORA.md

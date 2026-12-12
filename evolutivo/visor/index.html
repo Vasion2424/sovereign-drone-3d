@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visor comparativo: original · acoplado · control</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../web/estilo.css">
+  <link rel="stylesheet" href="visor.css">
+</head>
+<body class="visor">
+  <a class="saltar" href="#controles">Ir a los controles</a>
+
+  <header class="cabecera">
+    <h1>Visor comparativo: original · acoplado · control</h1>
+    <p class="sub">Objetivo P = (0, 10) m · éxito a 1,5 m · una decisión cada 0,1 s · pasadas de <code>evolutivo/modelos/</code></p>
+  </header>
+
+  <div id="aviso" class="aviso aviso-general" role="alert" hidden></div>
+
+  <section id="controles" class="barra" aria-label="Controles del visor">
+    <div class="campo">
+      <label for="bateria">Batería</label>
+      <select id="bateria">
+        <option value="original">Original (30 escenarios)</option>
+        <option value="A">A · carga útil</option>
+        <option value="B">B · motor degradado</option>
+        <option value="C">C · sensores</option>
+      </select>
+    </div>
+    <div class="campo campo-ancho">
+      <label for="escenario">Escenario</label>
+      <select id="escenario"></select>
+    </div>
+    <div class="campo">
+      <label for="pasada">Pasada k del acoplado y control</label>
+      <select id="pasada">
+        <option value="0">P0 · sin acople (= original)</option>
+        <option value="1">P1 · tarea A</option>
+        <option value="2">P2 · tarea B</option>
+        <option value="3">P3 · tarea C</option>
+        <option value="4" selected>P4 · vuelta a original</option>
+      </select>
+    </div>
+    <div class="campo botones">
+      <button type="button" id="reproducir" aria-pressed="false">Reproducir</button>
+      <button type="button" id="reiniciar">Reiniciar</button>
+    </div>
+    <div class="campo velocidad" role="group" aria-labelledby="etiq-vel">
+      <span id="etiq-vel" class="etiqueta">Velocidad</span>
+      <button type="button" data-vel="1" aria-pressed="true">x1</button>
+      <button type="button" data-vel="2" aria-pressed="false">x2</button>
+      <button type="button" data-vel="4" aria-pressed="false">x4</button>
+    </div>
+  </section>
+
+  <main class="drones" aria-label="Tres drones lado a lado">
+    <article class="dron-panel" data-modelo="original">
+      <h2>Original <span class="nota-modelo">modelo/red.json</span></h2>
+      <div class="escena-dron" id="escena-original" role="img" aria-label="Vista 3D del dron original"></div>
+      <dl class="hud">
+        <dt>Distancia al objetivo</dt><dd data-campo="distancia">—</dd>
+        <dt>Acción elegida</dt><dd data-campo="accion">—</dd>
+        <dt>Tiempo dentro (1,5 m)</dt><dd data-campo="pct">—</dd>
+        <dt>Estado</dt><dd data-campo="estado">—</dd>
+      </dl>
+    </article>
+
+    <article class="dron-panel" data-modelo="acoplado">
+      <h2>Acoplado <span class="nota-modelo">pool crecible · P<span id="k-acoplado">4</span></span></h2>
+      <div class="escena-dron" id="escena-acoplado" role="img" aria-label="Vista 3D del dron acoplado"></div>
+      <dl class="hud">
+        <dt>Distancia al objetivo</dt><dd data-campo="distancia">—</dd>
+        <dt>Acción elegida</dt><dd data-campo="accion">—</dd>
+        <dt>Tiempo dentro (1,5 m)</dt><dd data-campo="pct">—</dd>
+        <dt>Estado</dt><dd data-campo="estado">—</dd>
+      </dl>
+    </article>
+
+    <article class="dron-panel" data-modelo="control">
+      <h2>Control <span class="nota-modelo">24 pesos, fine-tune directo · P<span id="k-control">4</span></span></h2>
+      <div class="escena-dron" id="escena-control" role="img" aria-label="Vista 3D del dron de control"></div>
+      <dl class="hud">
+        <dt>Distancia al objetivo</dt><dd data-campo="distancia">—</dd>
+        <dt>Acción elegida</dt><dd data-campo="accion">—</dd>
+        <dt>Tiempo dentro (1,5 m)</dt><dd data-campo="pct">—</dd>
+        <dt>Estado</dt><dd data-campo="estado">—</dd>
+      </dl>
+    </article>
+  </main>
+
+  <section class="bloque-mapa" aria-labelledby="titulo-mapa">
+    <h2 id="titulo-mapa">Activaciones ocultas en vivo</h2>
+    <p class="nota">Tanh racional de cada neurona para la observación de la decisión actual. Azul = negativa, naranja = positiva,
+      opacidad = |valor|. Gris con borde discontinuo = neurona no viva (no aporta).</p>
+    <div class="mapa-fila" data-modelo="original">
+      <h3>Original · 24 neuronas</h3>
+      <div class="celdas" data-celdas="original" role="img" aria-label="Activaciones del original"></div>
+    </div>
+    <div class="mapa-fila" data-modelo="acoplado">
+      <h3>Acoplado · 24 originales (izq.) + pool (der.) · pool habilitado: <span id="pool-hab">—</span></h3>
+      <div class="celdas" data-celdas="acoplado" role="img" aria-label="Activaciones del acoplado: originales y pool"></div>
+    </div>
+    <div class="mapa-fila" data-modelo="control">
+      <h3>Control · 24 neuronas</h3>
+      <div class="celdas" data-celdas="control" role="img" aria-label="Activaciones del control"></div>
+    </div>
+    <p class="leyenda"><span class="muestra pos"></span> positiva <span class="muestra neg"></span> negativa <span class="muestra muerta"></span> no viva</p>
+  </section>
+
+  <section class="bloque-verif" aria-labelledby="titulo-verif">
+    <h2 id="titulo-verif">Comprobación: R del visor frente al JSON de la pasada</h2>
+    <p class="nota">Recalcula el R de cada escenario con el episodio paso a paso de este visor y lo compara con
+      <code>bateria.*.porEscenario</code> de <code>evolutivo/resultados/pasada_k.json</code> (original: <code>pasada_0.json</code>;
+      control: <code>control_pasada_k.json</code>). Coincidencia = mismo valor redondeado a 2 decimales.</p>
+    <div class="fila-verif">
+      <button type="button" id="verificar">Verificar R de la pasada seleccionada</button>
+      <span id="verif-estado" class="nota" aria-live="polite"></span>
+    </div>
+    <p id="veredicto" class="veredicto" aria-live="polite"></p>
+    <table class="tabla" id="tabla-verif" hidden>
+      <caption>R del visor frente al JSON, por batería y dron</caption>
+      <thead>
+        <tr>
+          <th scope="col">Batería</th><th scope="col">Dron</th><th scope="col">Escenarios</th>
+          <th scope="col">Coinciden</th><th scope="col">Máx. |Δ| (pp)</th><th scope="col">R medio visor</th>
+          <th scope="col">R medio JSON</th><th scope="col">Ejemplo (escenario: visor / JSON)</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-verif-cuerpo"></tbody>
+    </table>
+    <p class="nota" id="nota-discrepancias"></p>
+  </section>
+
+  <footer class="pie">
+    <p class="nota">Visor de solo lectura: no modifica <code>web/</code>, <code>sim/</code>, <code>modelo/</code> ni los módulos de
+      <code>evolutivo/</code>. Ver <code>LEEME.md</code> para cómo abrirlo.</p>
+  </footer>
+
+  <!-- Orden fijo. Requiere servir el proyecto (visor/servir.js): fetch de JSON. -->
+  <script src="../../web/vendor/three.min.js"></script>
+  <script src="../fisica_ext.js"></script>
+  <script src="../escenarios_ext.js"></script>
+  <script src="../../sim/bateria.js"></script>
+  <script src="../../sim/red.js"></script>
+  <script src="../red_soberana.js"></script>
+  <script src="../../web/escena.js"></script>
+  <script src="simulacion.js"></script>
+  <script src="modelos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

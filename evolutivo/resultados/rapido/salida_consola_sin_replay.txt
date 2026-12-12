@@ -1,0 +1,42 @@
+experimento.js · modo RÁPIDO · replay NO · gen 10 · pob 16 · K 4 (4+0) · dur 30 s
+salida: <PROYECTO>\evolutivo\resultados\rapido\sin_replay
+[acoplado] P0: original 99.81 · A 80.87 · B 100.00 · C 32.43
+[acoplado] P1 (A) · original 99.81 · A 80.87 · B 100.00 · C 32.43 · choques 2 · L2 0.00 · pool 0
+[acoplado] P1 tiempo 5.9 s
+[acoplado] fase de plasticidad → 1 (tasa originales 0.1)
+[acoplado] P2 (B) · original 99.74 · A 82.23 · B 100.00 · C 29.27 · choques 3 · L2 0.01 · pool 0
+[acoplado] P2 tiempo 7 s
+[acoplado] fase de plasticidad → 2 (tasa originales 0.25)
+[acoplado] P3 (C) · original 99.77 · A 85.23 · B 100.00 · C 26.13 · choques 2 · L2 0.02 · pool 0
+[acoplado] P3 tiempo 7.1 s
+[acoplado] fase de plasticidad → 3 (tasa originales 0.5)
+[acoplado] P4 (original) · original 99.73 · A 83.83 · B 100.00 · C 19.80 · choques 6 · L2 0.02 · pool 4
+[acoplado] P4 tiempo 7.8 s
+[control] P0: original 99.81 · A 80.87 · B 100.00 · C 32.43
+[control] P1 (A) · original 99.82 · A 87.53 · B 100.00 · C 31.30 · choques 4 · L2 0.01 · pool 0
+[control] P1 tiempo 4.1 s
+[control] P2 (B) · original 99.82 · A 83.80 · B 100.00 · C 29.93 · choques 5 · L2 0.02 · pool 0
+[control] P2 tiempo 3 s
+[control] P3 (C) · original 99.81 · A 86.20 · B 100.00 · C 40.87 · choques 2 · L2 0.02 · pool 0
+[control] P3 tiempo 3.7 s
+[control] P4 (original) · original 99.81 · A 86.60 · B 100.00 · C 45.03 · choques 1 · L2 0.02 · pool 0
+[control] P4 tiempo 2.5 s
+
+Matriz R (acoplado) — filas P0..P4, columnas original, A, B, C:
+  P0: 99.81  80.87  100.00  32.43
+  P1: 99.81  80.87  100.00  32.43
+  P2: 99.74  82.23  100.00  29.27
+  P3: 99.77  85.23  100.00  26.13
+  P4: 99.73  83.83  100.00  19.80
+Matriz R (control):
+  P0: 99.81  80.87  100.00  32.43
+  P1: 99.82  87.53  100.00  31.30
+  P2: 99.82  83.80  100.00  29.93
+  P3: 99.81  86.20  100.00  40.87
+  P4: 99.81  86.60  100.00  45.03
+BWT acoplado -1.12 · control 1.08 | FWT acoplado 65.53 · control 65.76
+verificaciones: P0 iguales true · pool ≤ 24 true · total ≤ 48 true · podas ≤ tope true
+tiempo total 42.4 s
+estimación completo: 56 min (0.93 h)
+resumen: <PROYECTO>\evolutivo\resultados\rapido\sin_replay\resumen.json
+bitácora: <PROYECTO>\evolutivo\resultados\rapido\sin_replay\BITACORA.md

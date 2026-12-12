@@ -1,0 +1,1093 @@
+{
+  "tarea": "experimento-interno",
+  "veredicto": "correcto",
+  "veredictoAlcance": "Dentro de los límites listados abajo; no es una demostración general.",
+  "segundos": 78.637,
+  "prueba1_poolVacio": {
+    "entradas": {
+      "aleatorias": 100000,
+      "borde": 48282
+    },
+    "poolInicial": 0,
+    "aleatorias": {
+      "sobVsRef": {
+        "n": 100000,
+        "logitsConDiferenciaDeBits": 0,
+        "accionesDistintas": 0,
+        "maxAbsError": 0,
+        "casosConNaN": 0,
+        "contraejemplos": []
+      },
+      "sobVsSimRed": {
+        "n": 100000,
+        "logitsConDiferenciaDeBits": 0,
+        "accionesDistintas": 0,
+        "maxAbsError": 0,
+        "casosConNaN": 0,
+        "contraejemplos": []
+      }
+    },
+    "borde": {
+      "sobVsRef": {
+        "n": 48282,
+        "logitsConDiferenciaDeBits": 0,
+        "accionesDistintas": 0,
+        "maxAbsError": 0,
+        "casosConNaN": 2,
+        "contraejemplos": []
+      },
+      "sobVsSimRed": {
+        "n": 48282,
+        "logitsConDiferenciaDeBits": 0,
+        "accionesDistintas": 0,
+        "maxAbsError": 0,
+        "casosConNaN": 2,
+        "contraejemplos": []
+      }
+    },
+    "refVsSimRed": {
+      "n": 100000,
+      "logitsConDiferenciaDeBits": 0,
+      "accionesDistintas": 0,
+      "maxAbsError": 0,
+      "casosConNaN": 0,
+      "contraejemplos": []
+    }
+  },
+  "prueba2_crecimiento": {
+    "entradas": 20895,
+    "modelos": [
+      {
+        "modelo": "modelo/red.json (crear fresco)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 28,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      },
+      {
+        "modelo": "evolutivo/modelos/control_pasada_1.json (pesos, crear fresco)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 28,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      },
+      {
+        "modelo": "evolutivo/modelos/control_pasada_2.json (pesos, crear fresco)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 28,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      },
+      {
+        "modelo": "evolutivo/modelos/control_pasada_3.json (pesos, crear fresco)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 28,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      },
+      {
+        "modelo": "evolutivo/modelos/control_pasada_4.json (pesos, crear fresco)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 28,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      },
+      {
+        "modelo": "evolutivo/modelos/pasada_1.json (snapshot acoplado)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": false,
+            "creadas": 0,
+            "total": 48,
+            "motivo": "tope de crecimiento alcanzado (+24)",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      },
+      {
+        "modelo": "evolutivo/modelos/pasada_2.json (snapshot acoplado)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": false,
+            "creadas": 0,
+            "total": 48,
+            "motivo": "tope de crecimiento alcanzado (+24)",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0.027086124182016936
+        }
+      },
+      {
+        "modelo": "evolutivo/modelos/pasada_3.json (snapshot acoplado)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": false,
+            "creadas": 0,
+            "total": 48,
+            "motivo": "tope de crecimiento alcanzado (+24)",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": false,
+            "creadas": 0,
+            "total": 48,
+            "motivo": "tope de crecimiento alcanzado (+24)",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0.03954403927758771
+        }
+      },
+      {
+        "modelo": "evolutivo/modelos/pasada_4.json (snapshot acoplado)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento con presión de capacidad",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": false,
+            "creadas": 0,
+            "total": 48,
+            "motivo": "tope de crecimiento alcanzado (+24)",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": false,
+            "creadas": 0,
+            "total": 48,
+            "motivo": "tope de crecimiento alcanzado (+24)",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 2,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0.0498273612241255
+        }
+      },
+      {
+        "modelo": "sintetica_1 (Xavier, semilla 1001)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 28,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      },
+      {
+        "modelo": "sintetica_2 (Xavier, semilla 1002)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 28,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      },
+      {
+        "modelo": "sintetica_3 (Xavier, semilla 1003)",
+        "creceronAlgunaVez": true,
+        "pasos": [
+          {
+            "paso": 1,
+            "crecio": true,
+            "creadas": 4,
+            "total": 28,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 2,
+            "crecio": true,
+            "creadas": 4,
+            "total": 32,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 3,
+            "crecio": true,
+            "creadas": 4,
+            "total": 36,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 4,
+            "crecio": true,
+            "creadas": 4,
+            "total": 40,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 5,
+            "crecio": true,
+            "creadas": 4,
+            "total": 44,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          },
+          {
+            "paso": 6,
+            "crecio": true,
+            "creadas": 4,
+            "total": 48,
+            "motivo": "estancamiento prolongado sin saturación: expansión exploratoria",
+            "entradasConDiferenciaDeBits": 0,
+            "maxAbsError": 0,
+            "casosConNaN": 0,
+            "contraejemplo": null
+          }
+        ],
+        "estadoFinal": {
+          "totalNeuronas": 48,
+          "poolHabilitado": 24,
+          "crecimientos": 6,
+          "distanciaL2Relativa": 0
+        }
+      }
+    ],
+    "sensibilidad": {
+      "descripcion": "Neurona del pool 24 con W1[0]=0.5 y W2[0]=1e-3 tras crecer; debe cambiar la salida.",
+      "entradasConDiferencia": 20518,
+      "maxAbsCambio": 0.001000000000000334,
+      "detecta": true
+    }
+  },
+  "prueba3_z3": {
+    "herramienta": "z3-solver 5.4.2",
+    "limites": "Reales con entradas y activaciones en [-1,1]; FP64 con |x|<1e300 (C4, C6); timeout 60 s por comprobación.",
+    "todoCorrecto": true,
+    "resumen": "7/7 comprobaciones dan el resultado esperado; ninguna en unknown.",
+    "comprobaciones": [
+      {
+        "nombre": "C1 Real: neurona pool con W1=0, b1=0 da activación 0 para x∈[-1,1]^6",
+        "esperado": "unsat",
+        "resultado": "unsat",
+        "informativo": false,
+        "tiempo_s": 0.002,
+        "nota": "Álgebra exacta: act(0)=0 y la suma de ceros es 0."
+      },
+      {
+        "nombre": "C2 Real: w2 del pool = 0 => salida igual a la de las 24 originales (h∈[-1,1]^48)",
+        "esperado": "unsat",
+        "resultado": "unsat",
+        "informativo": false,
+        "tiempo_s": 0.002,
+        "nota": "Propiedad algebraica del argumento; no depende de la activación."
+      },
+      {
+        "nombre": "C3 Real (no vacuidad): w2 del pool libre => la salida puede cambiar",
+        "esperado": "sat",
+        "resultado": "sat",
+        "informativo": false,
+        "tiempo_s": 0.067,
+        "nota": "Confirma que la C2 no es trivialmente cierta: si w2 del pool ≠ 0 la salida cambia."
+      },
+      {
+        "nombre": "C4 FP64: suma de +0 (b1 y pesos a +0) con x finitos |x|<1e300 da +0 bit a bit",
+        "esperado": "unsat",
+        "resultado": "unsat",
+        "informativo": false,
+        "tiempo_s": 0.702,
+        "nota": "Bit a bit: el 0 de inicialización no introduce −0 ni cambia el acumulador."
+      },
+      {
+        "nombre": "C5 FP64: activación(+0) = +0 bit a bit",
+        "esperado": "unsat",
+        "resultado": "unsat",
+        "informativo": false,
+        "tiempo_s": 0.001,
+        "nota": "Evalúa la tanh racional en +0 en IEEE-754."
+      },
+      {
+        "nombre": "C6 FP64: s + (+0)·h = s bit a bit, para s finito ≠ −0 y h finito",
+        "esperado": "unsat",
+        "resultado": "unsat",
+        "informativo": false,
+        "tiempo_s": 0.177,
+        "nota": "Propiedad que hace bit a bit idéntica la salida tras crecer (salvo signo de cero en s = −0)."
+      },
+      {
+        "nombre": "C7 FP64 (informativo): excepción de signo, −0 + (+0) = +0",
+        "esperado": "sat",
+        "resultado": "sat",
+        "informativo": true,
+        "tiempo_s": 0,
+        "nota": "Única diferencia bit a bit posible: un logit exactamente −0 pasa a +0. Argmax no cambia (usa >)."
+      },
+      {
+        "nombre": "C8 FP64: no vacuidad con peso de salida 1e-3 y x≠0 acotado",
+        "esperado": "sat",
+        "resultado": "sat",
+        "informativo": false,
+        "tiempo_s": 28.576,
+        "nota": "Confirma que una salida con h≠0 y peso no nulo cambia el valor en FP.",
+        "contraejemplo": {
+          "x": "-1*(2**996)"
+        }
+      }
+    ]
+  },
+  "criterios": {
+    "t1_poolVacioBitABit": true,
+    "t2_crecerBitABit": true,
+    "sensibilidadDetecta": true,
+    "t3_z3": true
+  },
+  "limites": [
+    "Solo se verifica forward (logits y acción). ciclo() (conservación, poda, mutación, creación) cambia pesos y vidas y NO está cubierto por \"crecer preserva\".",
+    "Crecimiento forzado con historial plano (plateau persistente). No se ejerce el camino de presión de capacidad por uso ni los rechazos reales por caída de métricas.",
+    "Entradas finitas. NaN e Infinity quedan fuera (0·Inf = NaN). Los casos Number.MAX_VALUE pueden producir NaN; se cuentan aparte.",
+    "Igualdad bit a bit en IEEE-754 doble (Node 22 / V8). Object.is distingue +0 de −0.",
+    "El orden de suma replica el de sim/red.js (imprescindible para bit a bit); la independencia es de implementación, no de orden.",
+    "Pool vacío probado con config.json (poolInicial = 0). Pesos del pool nuevos = 0 por diseño de red_soberana.js."
+  ]
+}

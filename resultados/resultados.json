@@ -1,0 +1,750 @@
+{
+  "objetivo": "P=(0,10 m), radio 1,5 m, 60 s",
+  "controladores": {
+    "red": {
+      "promedio": 99.84,
+      "minimo": 97.17,
+      "choques": 0,
+      "salidas": 0,
+      "escenarios": [
+        {
+          "id": "1",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "2",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "3",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "4",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "5",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "6",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "7",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "8",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "9",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "10",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "11",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "12",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "13",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "14",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "15",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "16",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "17",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "18",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "19",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "20",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "21",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "22",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "23",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "24",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "25",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "26",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "27",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "28",
+          "tipo": "combinado",
+          "pctDentro": 97.17,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "29",
+          "tipo": "combinado",
+          "pctDentro": 98,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "30",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        }
+      ]
+    },
+    "sinControl": {
+      "promedio": 2.95,
+      "minimo": 2,
+      "choques": 15,
+      "salidas": 15,
+      "escenarios": [
+        {
+          "id": "1",
+          "tipo": "viento",
+          "pctDentro": 3.83,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 14
+        },
+        {
+          "id": "2",
+          "tipo": "viento",
+          "pctDentro": 3.17,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 11.4
+        },
+        {
+          "id": "3",
+          "tipo": "viento",
+          "pctDentro": 4.17,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 16.4
+        },
+        {
+          "id": "4",
+          "tipo": "viento",
+          "pctDentro": 3.5,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 10.9
+        },
+        {
+          "id": "5",
+          "tipo": "viento",
+          "pctDentro": 2.67,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 8.7
+        },
+        {
+          "id": "6",
+          "tipo": "viento",
+          "pctDentro": 4.33,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 16.3
+        },
+        {
+          "id": "7",
+          "tipo": "viento",
+          "pctDentro": 3,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 10.8
+        },
+        {
+          "id": "8",
+          "tipo": "viento",
+          "pctDentro": 2.67,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 9.9
+        },
+        {
+          "id": "9",
+          "tipo": "viento",
+          "pctDentro": 3.67,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 8.6
+        },
+        {
+          "id": "10",
+          "tipo": "viento",
+          "pctDentro": 3.5,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 13.9
+        },
+        {
+          "id": "11",
+          "tipo": "rafagas",
+          "pctDentro": 4.67,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 18.1
+        },
+        {
+          "id": "12",
+          "tipo": "rafagas",
+          "pctDentro": 3.5,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 11.4
+        },
+        {
+          "id": "13",
+          "tipo": "rafagas",
+          "pctDentro": 3,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 11.1
+        },
+        {
+          "id": "14",
+          "tipo": "rafagas",
+          "pctDentro": 3.67,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 8.9
+        },
+        {
+          "id": "15",
+          "tipo": "rafagas",
+          "pctDentro": 3,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 11.1
+        },
+        {
+          "id": "16",
+          "tipo": "rafagas",
+          "pctDentro": 2.83,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 10.5
+        },
+        {
+          "id": "17",
+          "tipo": "rafagas",
+          "pctDentro": 2.33,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 7.4
+        },
+        {
+          "id": "18",
+          "tipo": "rafagas",
+          "pctDentro": 3,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 6
+        },
+        {
+          "id": "19",
+          "tipo": "rafagas",
+          "pctDentro": 2.67,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 8.3
+        },
+        {
+          "id": "20",
+          "tipo": "rafagas",
+          "pctDentro": 2.33,
+          "choque": false,
+          "salida": true,
+          "tiempoFallo_s": 9.4
+        },
+        {
+          "id": "21",
+          "tipo": "combinado",
+          "pctDentro": 2.83,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 4.4
+        },
+        {
+          "id": "22",
+          "tipo": "combinado",
+          "pctDentro": 2.5,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 4.5
+        },
+        {
+          "id": "23",
+          "tipo": "combinado",
+          "pctDentro": 2,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 3.6
+        },
+        {
+          "id": "24",
+          "tipo": "combinado",
+          "pctDentro": 2,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 3.3
+        },
+        {
+          "id": "25",
+          "tipo": "combinado",
+          "pctDentro": 2.33,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 3.6
+        },
+        {
+          "id": "26",
+          "tipo": "combinado",
+          "pctDentro": 2.33,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 4.4
+        },
+        {
+          "id": "27",
+          "tipo": "combinado",
+          "pctDentro": 2,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 3.3
+        },
+        {
+          "id": "28",
+          "tipo": "combinado",
+          "pctDentro": 2.33,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 3.9
+        },
+        {
+          "id": "29",
+          "tipo": "combinado",
+          "pctDentro": 2.33,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 3.9
+        },
+        {
+          "id": "30",
+          "tipo": "combinado",
+          "pctDentro": 2.33,
+          "choque": true,
+          "salida": false,
+          "tiempoFallo_s": 4.2
+        }
+      ]
+    },
+    "pd": {
+      "promedio": 98.98,
+      "minimo": 89.83,
+      "choques": 0,
+      "salidas": 0,
+      "escenarios": [
+        {
+          "id": "1",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "2",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "3",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "4",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "5",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "6",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "7",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "8",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "9",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "10",
+          "tipo": "viento",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "11",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "12",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "13",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "14",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "15",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "16",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "17",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "18",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "19",
+          "tipo": "rafagas",
+          "pctDentro": 98.33,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "20",
+          "tipo": "rafagas",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "21",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "22",
+          "tipo": "combinado",
+          "pctDentro": 98.5,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "23",
+          "tipo": "combinado",
+          "pctDentro": 94.33,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "24",
+          "tipo": "combinado",
+          "pctDentro": 96.33,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "25",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "26",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "27",
+          "tipo": "combinado",
+          "pctDentro": 98.17,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "28",
+          "tipo": "combinado",
+          "pctDentro": 93.83,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "29",
+          "tipo": "combinado",
+          "pctDentro": 89.83,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        },
+        {
+          "id": "30",
+          "tipo": "combinado",
+          "pctDentro": 100,
+          "choque": false,
+          "salida": false,
+          "tiempoFallo_s": null
+        }
+      ]
+    }
+  },
+  "cocienteRedSobreSinControl": 33.84
+}

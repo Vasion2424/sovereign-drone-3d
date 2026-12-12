@@ -1,0 +1,223 @@
+{
+  "controlador": "pd",
+  "promedio": 98.98,
+  "minimo": 89.83,
+  "choques": 0,
+  "porGrupo": {
+    "combinado": 97.1,
+    "rafagas": 99.83,
+    "viento": 100
+  },
+  "escenarios": [
+    {
+      "id": "1",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.2
+    },
+    {
+      "id": "2",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.19
+    },
+    {
+      "id": "3",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.16
+    },
+    {
+      "id": "4",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.16
+    },
+    {
+      "id": "5",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.21
+    },
+    {
+      "id": "6",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.21
+    },
+    {
+      "id": "7",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.23
+    },
+    {
+      "id": "8",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.17
+    },
+    {
+      "id": "9",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.19
+    },
+    {
+      "id": "10",
+      "grupo": "viento",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.16
+    },
+    {
+      "id": "11",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.18
+    },
+    {
+      "id": "12",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.23
+    },
+    {
+      "id": "13",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.22
+    },
+    {
+      "id": "14",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.22
+    },
+    {
+      "id": "15",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.21
+    },
+    {
+      "id": "16",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.2
+    },
+    {
+      "id": "17",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.23
+    },
+    {
+      "id": "18",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.22
+    },
+    {
+      "id": "19",
+      "grupo": "rafagas",
+      "pct": 98.33,
+      "choque": false,
+      "distMedia": 0.4
+    },
+    {
+      "id": "20",
+      "grupo": "rafagas",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.32
+    },
+    {
+      "id": "21",
+      "grupo": "combinado",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.23
+    },
+    {
+      "id": "22",
+      "grupo": "combinado",
+      "pct": 98.5,
+      "choque": false,
+      "distMedia": 0.35
+    },
+    {
+      "id": "23",
+      "grupo": "combinado",
+      "pct": 94.33,
+      "choque": false,
+      "distMedia": 0.59
+    },
+    {
+      "id": "24",
+      "grupo": "combinado",
+      "pct": 96.33,
+      "choque": false,
+      "distMedia": 0.74
+    },
+    {
+      "id": "25",
+      "grupo": "combinado",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.44
+    },
+    {
+      "id": "26",
+      "grupo": "combinado",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.28
+    },
+    {
+      "id": "27",
+      "grupo": "combinado",
+      "pct": 98.17,
+      "choque": false,
+      "distMedia": 0.62
+    },
+    {
+      "id": "28",
+      "grupo": "combinado",
+      "pct": 93.83,
+      "choque": false,
+      "distMedia": 0.52
+    },
+    {
+      "id": "29",
+      "grupo": "combinado",
+      "pct": 89.83,
+      "choque": false,
+      "distMedia": 0.83
+    },
+    {
+      "id": "30",
+      "grupo": "combinado",
+      "pct": 100,
+      "choque": false,
+      "distMedia": 0.48
+    }
+  ]
+}

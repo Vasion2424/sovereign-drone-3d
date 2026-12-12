@@ -1,0 +1,416 @@
+{
+  "pasada": 2,
+  "nombre": "P2",
+  "tarea": "B",
+  "modelo": "acoplado",
+  "rapido": true,
+  "sinReplay": true,
+  "hipotesis": "Fase 1 (plasticidad 0,1 en originales) con replay: B debería aprenderse con menos olvido de A y del original en el acople que en el control.",
+  "fasePlasticidad": 1,
+  "tasaOriginales": 0.1,
+  "loteEntrenamiento": {
+    "tareaActual": 4,
+    "replay": 0,
+    "fuentesReplay": [
+      "original",
+      "A"
+    ]
+  },
+  "curvaEntrenamiento": [
+    {
+      "gen": 1,
+      "trainCentro": 99.167,
+      "trainMedia": 98.437,
+      "trainMax": 99.333,
+      "trainChoques": 0,
+      "tiempoMs": 485.5,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 2,
+      "trainCentro": 93,
+      "trainMedia": 93.484,
+      "trainMax": 95.167,
+      "trainChoques": 0,
+      "tiempoMs": 451.2,
+      "valPct": 96.4583,
+      "valMin": 81.6667,
+      "valChoques": 0,
+      "valJitter": 0.8257,
+      "crecio": false
+    },
+    {
+      "gen": 3,
+      "trainCentro": 95.917,
+      "trainMedia": 95.031,
+      "trainMax": 95.917,
+      "trainChoques": 0,
+      "tiempoMs": 723.5,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 4,
+      "trainCentro": 93.5,
+      "trainMedia": 93.776,
+      "trainMax": 94.833,
+      "trainChoques": 0,
+      "tiempoMs": 670.4,
+      "valPct": 96.8333,
+      "valMin": 81.3333,
+      "valChoques": 0,
+      "valJitter": 0.8227,
+      "crecio": false
+    },
+    {
+      "gen": 5,
+      "trainCentro": 94.25,
+      "trainMedia": 95.073,
+      "trainMax": 96,
+      "trainChoques": 0,
+      "tiempoMs": 543.6,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 6,
+      "trainCentro": 95.167,
+      "trainMedia": 94.891,
+      "trainMax": 95.833,
+      "trainChoques": 0,
+      "tiempoMs": 560.4,
+      "valPct": 97,
+      "valMin": 81.3333,
+      "valChoques": 0,
+      "valJitter": 0.8215,
+      "crecio": false
+    },
+    {
+      "gen": 7,
+      "trainCentro": 100,
+      "trainMedia": 100,
+      "trainMax": 100,
+      "trainChoques": 0,
+      "tiempoMs": 749.1,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 8,
+      "trainCentro": 94.75,
+      "trainMedia": 93.823,
+      "trainMax": 95.167,
+      "trainChoques": 1,
+      "tiempoMs": 683.6,
+      "valPct": 96.5833,
+      "valMin": 81.3333,
+      "valChoques": 0,
+      "valJitter": 0.814,
+      "crecio": false
+    },
+    {
+      "gen": 9,
+      "trainCentro": 94.75,
+      "trainMedia": 94.208,
+      "trainMax": 95.25,
+      "trainChoques": 1,
+      "tiempoMs": 508.2,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 10,
+      "trainCentro": 100,
+      "trainMedia": 100,
+      "trainMax": 100,
+      "trainChoques": 0,
+      "tiempoMs": 558.2,
+      "valPct": 96.5417,
+      "valMin": 81.3333,
+      "valChoques": 0,
+      "valJitter": 0.8085,
+      "crecio": false
+    }
+  ],
+  "decisionesCrecimiento": [
+    {
+      "gen": 2,
+      "permitido": false,
+      "motivo": "posponer: las métricas empeoraron de forma marcada",
+      "diagnostico": {
+        "mejoraVal": 0.7058803989469925,
+        "mejoraTrain": -6999999.999999995,
+        "brecha": -0.49404285714285634,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999
+      }
+    },
+    {
+      "gen": 4,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0.7370221812534768,
+        "mejoraTrain": 0.8645833333333335,
+        "brecha": -0.5128153846153825,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 6,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0.7508657415481202,
+        "mejoraTrain": 0.7993079584775086,
+        "brecha": -0.37931034482758574,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999,
+        "mejoraValLarga": 0.7508657415481202,
+        "mejoraTrainLarga": 0.7769230769230769,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 8,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0.035293785470253615,
+        "mejoraTrain": 0.2499999999999996,
+        "brecha": -0.3491999999999988,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999,
+        "mejoraValLarga": 0.7162609930491539,
+        "mejoraTrainLarga": 0.8141592920353983,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 10,
+      "permitido": false,
+      "motivo": "posponer: las métricas empeoraron de forma marcada",
+      "diagnostico": {
+        "mejoraVal": -0.09208324122903329,
+        "mejoraTrain": 1,
+        "brecha": 3458299.999999992,
+        "brechaAlta": true,
+        "evalsDesdeCrecer": 999999
+      }
+    }
+  ],
+  "eventosCrecimiento": [],
+  "contadoresDelta": {
+    "conservados_nodos": 24,
+    "conservados_rutas": 89,
+    "podadas_nodos": 0,
+    "podadas_rutas": 0,
+    "creados_nodos": 0,
+    "creados_rutas": 0,
+    "mutados_nodos": 0,
+    "mutados_rutas": 0
+  },
+  "contadoresAcumulados": {
+    "conservados_nodos": 48,
+    "conservados_rutas": 177,
+    "podadas_nodos": 0,
+    "podadas_rutas": 0,
+    "creados_nodos": 0,
+    "creados_rutas": 0,
+    "mutados_nodos": 0,
+    "mutados_rutas": 0
+  },
+  "neuronas": {
+    "originalesVivas": 24,
+    "originalesTotal": 24,
+    "poolHabilitado": 0,
+    "poolVivas": 0,
+    "totalNeuronas": 24,
+    "activas": 24
+  },
+  "podasOriginales": 0,
+  "topePodasOriginales": 6,
+  "distanciaL2Relativa": 0.011563,
+  "histogramaAcciones": [
+    0.0945,
+    0.3269,
+    0.1301,
+    0.2204,
+    0.228
+  ],
+  "histogramaAccionesNombres": [
+    "mantener",
+    "subir",
+    "bajar",
+    "izquierda",
+    "derecha"
+  ],
+  "choques": 3,
+  "salidas": 0,
+  "errorMedioSimulacion": 0.9759,
+  "jitterSimulacion": 0.6763,
+  "R": [
+    99.7444,
+    82.2333,
+    100,
+    29.2667
+  ],
+  "olvidoTrasPasada": [
+    0.0667,
+    -1.3666,
+    0,
+    3.1666
+  ],
+  "bateria": {
+    "original": {
+      "n": 30,
+      "pctMedio": 99.7444,
+      "pctMinimo": 92.3333,
+      "choques": 0,
+      "salidas": 0,
+      "errorMedio": 0.4543,
+      "jitter": 0.8036,
+      "acciones": [
+        0.1257,
+        0.247,
+        0.1706,
+        0.2303,
+        0.2264
+      ],
+      "porEscenario": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        92.33,
+        100,
+        100
+      ]
+    },
+    "A": {
+      "n": 10,
+      "pctMedio": 82.2333,
+      "pctMinimo": 11.6667,
+      "choques": 1,
+      "salidas": 0,
+      "errorMedio": 0.9616,
+      "jitter": 0.5615,
+      "acciones": [
+        0.0187,
+        0.6177,
+        0,
+        0.1992,
+        0.1643
+      ],
+      "porEscenario": [
+        100,
+        34,
+        100,
+        100,
+        11.67,
+        100,
+        100,
+        100,
+        76.67,
+        100
+      ]
+    },
+    "B": {
+      "n": 10,
+      "pctMedio": 100,
+      "pctMinimo": 100,
+      "choques": 0,
+      "salidas": 0,
+      "errorMedio": 0.4312,
+      "jitter": 0.8194,
+      "acciones": [
+        0.1593,
+        0.2583,
+        0.0947,
+        0.2063,
+        0.2813
+      ],
+      "porEscenario": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "C": {
+      "n": 10,
+      "pctMedio": 29.2667,
+      "pctMinimo": 6.3333,
+      "choques": 2,
+      "salidas": 0,
+      "errorMedio": 3.0998,
+      "jitter": 0.2659,
+      "acciones": [
+        0.012,
+        0.3446,
+        0.1742,
+        0.2262,
+        0.2431
+      ],
+      "porEscenario": [
+        24.67,
+        44.33,
+        6.33,
+        6.67,
+        75.67,
+        29.67,
+        13,
+        14,
+        26.67,
+        51.67
+      ]
+    }
+  },
+  "tiempos": {
+    "generacionMediaMs": 593.4,
+    "pasadaMs": 6950
+  }
+}

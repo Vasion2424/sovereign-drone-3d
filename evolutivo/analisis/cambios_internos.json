@@ -1,0 +1,1844 @@
+{
+  "operacion": "experimento-interno",
+  "tarea": "experimento-interno",
+  "parte": "A · cambios internos por pasada",
+  "referencia": "modelo/red.json (293 parámetros; layout W1 24×6 | b1 24 | W2 5×24 | b2 5)",
+  "comprobaciones": {
+    "maxDiferenciaW0VsRedJson": 0,
+    "estadosFijos": 33960,
+    "notas": "Estados on-policy de cada modelo: cache/eval_*.json. Estados fijos: los de la batería de red.json."
+  },
+  "modelos": {
+    "red": {
+      "tipo": "control",
+      "pasada": 0,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": 0
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": 0
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": 0
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": 0
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 0,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 0,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 17.77304415156114,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 2,
+          "neurona": 1,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 13.593450500310011,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 3,
+          "neurona": 2,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 9.425697604228635,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 4,
+          "neurona": 3,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 17.712414265788347,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 5,
+          "neurona": 4,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 22.88474848882742,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 6,
+          "neurona": 5,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 16.258113039945044,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 7,
+          "neurona": 6,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 8,
+          "neurona": 7,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 9.169040774107188,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 9,
+          "neurona": 8,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 23.2800984638832,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 10,
+          "neurona": 9,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 15.260381759335434,
+          "deltaL2Relativa": 0
+        }
+      ],
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 815040,
+            "saturacion": 0.23285360227718885,
+            "activacionMedia": 0.00265459491296241,
+            "activacionMediaAbs": 0.5625628318465903
+          },
+          "pool": {
+            "paresEstadoNeurona": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.23285360227718885,
+            "activacionMedia": 0.002654594912962558,
+            "activacionMediaAbs": 0.5625628318465954
+          },
+          "pool": {
+            "unidades": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.1892,
+            0.2257,
+            0.1316,
+            0.2278,
+            0.2257
+          ],
+          "A": [
+            0.0232,
+            0.6408,
+            0.0008,
+            0.1856,
+            0.1496
+          ],
+          "B": [
+            0.2175,
+            0.2622,
+            0.0725,
+            0.1837,
+            0.2642
+          ],
+          "C": [
+            0.0134,
+            0.3396,
+            0.1452,
+            0.2467,
+            0.2551
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.14472909305064782,
+          0.310188457008245,
+          0.10323910482921084,
+          0.21051236749116609,
+          0.23133097762073027
+        ]
+      }
+    },
+    "acoplado_P1": {
+      "tipo": "acoplado",
+      "pasada": 1,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": 0
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": 0
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": 0
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": 0
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 0,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 0,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 17.77304415156114,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 2,
+          "neurona": 1,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 13.593450500310011,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 3,
+          "neurona": 2,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 9.425697604228635,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 4,
+          "neurona": 3,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 17.712414265788347,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 5,
+          "neurona": 4,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 22.88474848882742,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 6,
+          "neurona": 5,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 16.258113039945044,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 7,
+          "neurona": 6,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 8,
+          "neurona": 7,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 9.169040774107188,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 9,
+          "neurona": 8,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 23.2800984638832,
+          "deltaL2Relativa": 0
+        },
+        {
+          "rango": 10,
+          "neurona": 9,
+          "deltaL2": 0,
+          "deltaMaxAbs": 0,
+          "w0L2": 15.260381759335434,
+          "deltaL2Relativa": 0
+        }
+      ],
+      "originalesVivas": 24,
+      "poolNodosVivos": 4,
+      "poolRutasVivas": 44,
+      "poolNormaEfectiva": 0.6778667521528611,
+      "poolNormaBruta": 0.6778667521528611,
+      "fase": 0,
+      "tasaOriginales": 0,
+      "crecimientos": 1,
+      "podasOriginales": 0,
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 812664,
+            "saturacion": 0.22910821692606045,
+            "activacionMedia": 0.0018935202100034997,
+            "activacionMediaAbs": 0.560416050405098
+          },
+          "pool": {
+            "paresEstadoNeurona": 135444,
+            "saturacion": 0,
+            "activacionMedia": 0.010840894122931682,
+            "activacionMediaAbs": 0.108564941086515
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.23285360227718885,
+            "activacionMedia": 0.002654594912962558,
+            "activacionMediaAbs": 0.5625628318465954
+          },
+          "pool": {
+            "unidades": 4,
+            "saturacion": 0,
+            "activacionMedia": 0.010578472346614938,
+            "activacionMediaAbs": 0.10858652421347542
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.1862,
+            0.2281,
+            0.1338,
+            0.2268,
+            0.2251
+          ],
+          "A": [
+            0.0232,
+            0.6406,
+            0.0005,
+            0.1856,
+            0.1501
+          ],
+          "B": [
+            0.2272,
+            0.2605,
+            0.0713,
+            0.18,
+            0.261
+          ],
+          "C": [
+            0.0151,
+            0.3419,
+            0.1439,
+            0.2416,
+            0.2575
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.14293286219081272,
+          0.30904004711425204,
+          0.10462308598351001,
+          0.20939340400471143,
+          0.23401060070671378
+        ]
+      }
+    },
+    "control_P1": {
+      "tipo": "control",
+      "pasada": 1,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 1.826613067810399,
+          "deltaMaxAbs": 0.5338601952262036,
+          "deltaL2Relativa": 0.0181498365261852,
+          "parametrosCambiados": 144
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 1.178384567143825,
+          "deltaMaxAbs": 0.4932202793215417,
+          "deltaL2Relativa": 0.4306090712556147,
+          "parametrosCambiados": 24
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 1.796964284683001,
+          "deltaMaxAbs": 0.4726708587015507,
+          "deltaL2Relativa": 0.06466257128927635,
+          "parametrosCambiados": 120
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0.29402019128936274,
+          "deltaMaxAbs": 0.18501038000455342,
+          "deltaL2Relativa": 0.10071403980708246,
+          "parametrosCambiados": 5
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 2.835601170984837,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0.02713916757262161,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 9,
+          "deltaL2": 0.8109694122146118,
+          "deltaMaxAbs": 0.5338601952262036,
+          "w0L2": 15.260381759335434,
+          "deltaL2Relativa": 0.05314214447607163
+        },
+        {
+          "rango": 2,
+          "neurona": 17,
+          "deltaL2": 0.8019622247155876,
+          "deltaMaxAbs": 0.35415275277603653,
+          "w0L2": 17.934642024344164,
+          "deltaL2Relativa": 0.044715820010626274
+        },
+        {
+          "rango": 3,
+          "neurona": 8,
+          "deltaL2": 0.7728764216700892,
+          "deltaMaxAbs": 0.42057932159601225,
+          "w0L2": 23.2800984638832,
+          "deltaL2Relativa": 0.03319901858959624
+        },
+        {
+          "rango": 4,
+          "neurona": 0,
+          "deltaL2": 0.7644249544490107,
+          "deltaMaxAbs": 0.4932202793215417,
+          "w0L2": 17.77304415156114,
+          "deltaL2Relativa": 0.04301035590359829
+        },
+        {
+          "rango": 5,
+          "neurona": 6,
+          "deltaL2": 0.6803478640563084,
+          "deltaMaxAbs": 0.3403542506022345,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0.052341064283054635
+        },
+        {
+          "rango": 6,
+          "neurona": 15,
+          "deltaL2": 0.666210065819925,
+          "deltaMaxAbs": 0.3251576514984089,
+          "w0L2": 11.902197496512553,
+          "deltaL2Relativa": 0.05597370284059985
+        },
+        {
+          "rango": 7,
+          "neurona": 14,
+          "deltaL2": 0.6600051304466096,
+          "deltaMaxAbs": 0.31365939285206235,
+          "w0L2": 33.023659722974614,
+          "deltaL2Relativa": 0.019985826403953737
+        },
+        {
+          "rango": 8,
+          "neurona": 2,
+          "deltaL2": 0.6344593616959298,
+          "deltaMaxAbs": 0.4726708587015507,
+          "w0L2": 9.425697604228635,
+          "deltaL2Relativa": 0.06731166098637552
+        },
+        {
+          "rango": 9,
+          "neurona": 20,
+          "deltaL2": 0.6091619005756631,
+          "deltaMaxAbs": 0.4560265655507428,
+          "w0L2": 20.728171793181254,
+          "deltaL2Relativa": 0.029388115201556424
+        },
+        {
+          "rango": 10,
+          "neurona": 10,
+          "deltaL2": 0.6083117363546975,
+          "deltaMaxAbs": 0.30763815369041636,
+          "w0L2": 32.59129117588409,
+          "deltaL2Relativa": 0.018664855377218608
+        }
+      ],
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 807456,
+            "saturacion": 0.2258909463797408,
+            "activacionMedia": -0.010767266092183607,
+            "activacionMediaAbs": 0.5515907996385788
+          },
+          "pool": {
+            "paresEstadoNeurona": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.23607675696898311,
+            "activacionMedia": 0.0010281508093105695,
+            "activacionMediaAbs": 0.5696712704530521
+          },
+          "pool": {
+            "unidades": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.2195,
+            0.3268,
+            0.2324,
+            0.1116,
+            0.1097
+          ],
+          "A": [
+            0.0973,
+            0.6431,
+            0.0002,
+            0.1462,
+            0.1132
+          ],
+          "B": [
+            0.282,
+            0.35,
+            0.1497,
+            0.069,
+            0.1493
+          ],
+          "C": [
+            0.0193,
+            0.3799,
+            0.1788,
+            0.1989,
+            0.2231
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.027031802120141342,
+          0.8278268551236749,
+          0.020288574793875146,
+          0.030948174322732627,
+          0.09390459363957597
+        ]
+      }
+    },
+    "acoplado_P2": {
+      "tipo": "acoplado",
+      "pasada": 2,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 2.0877150372202022,
+          "deltaMaxAbs": 0.4446503304437099,
+          "deltaL2Relativa": 0.020744232758734674,
+          "parametrosCambiados": 144
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 0.9382526268737406,
+          "deltaMaxAbs": 0.46083055804474765,
+          "deltaL2Relativa": 0.34285928679506417,
+          "parametrosCambiados": 24
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 1.6396760701668847,
+          "deltaMaxAbs": 0.5189146998021252,
+          "deltaL2Relativa": 0.05900265891883904,
+          "parametrosCambiados": 120
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0.2860494036015839,
+          "deltaMaxAbs": 0.1718014400265555,
+          "deltaL2Relativa": 0.09798371633861458,
+          "parametrosCambiados": 5
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 2.83005900024179,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0.027086124182016932,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 7,
+          "deltaL2": 0.738396775668201,
+          "deltaMaxAbs": 0.4209838418997891,
+          "w0L2": 9.169040774107188,
+          "deltaL2Relativa": 0.08053151838449542
+        },
+        {
+          "rango": 2,
+          "neurona": 20,
+          "deltaL2": 0.7196726004107319,
+          "deltaMaxAbs": 0.46083055804474765,
+          "w0L2": 20.728171793181254,
+          "deltaL2Relativa": 0.03471954051671241
+        },
+        {
+          "rango": 3,
+          "neurona": 0,
+          "deltaL2": 0.6959834495955859,
+          "deltaMaxAbs": 0.5189146998021252,
+          "w0L2": 17.77304415156114,
+          "deltaL2Relativa": 0.039159495900675655
+        },
+        {
+          "rango": 4,
+          "neurona": 6,
+          "deltaL2": 0.6908974064820331,
+          "deltaMaxAbs": 0.3180714162958907,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0.05315267009154435
+        },
+        {
+          "rango": 5,
+          "neurona": 17,
+          "deltaL2": 0.6794580954602827,
+          "deltaMaxAbs": 0.310877935014381,
+          "w0L2": 17.934642024344164,
+          "deltaL2Relativa": 0.037885233200528806
+        },
+        {
+          "rango": 6,
+          "neurona": 16,
+          "deltaL2": 0.6327146666871951,
+          "deltaMaxAbs": 0.33365135684024594,
+          "w0L2": 22.50110354375486,
+          "deltaL2Relativa": 0.028119272703973845
+        },
+        {
+          "rango": 7,
+          "neurona": 12,
+          "deltaL2": 0.6237061821993042,
+          "deltaMaxAbs": 0.35214085506481574,
+          "w0L2": 33.824856383530324,
+          "deltaL2Relativa": 0.018439285451127392
+        },
+        {
+          "rango": 8,
+          "neurona": 3,
+          "deltaL2": 0.6199651543381175,
+          "deltaMaxAbs": 0.3208017321859886,
+          "w0L2": 17.712414265788347,
+          "deltaL2Relativa": 0.035001730709041994
+        },
+        {
+          "rango": 9,
+          "neurona": 8,
+          "deltaL2": 0.5928969839220369,
+          "deltaMaxAbs": 0.4446503304437099,
+          "w0L2": 23.2800984638832,
+          "deltaL2Relativa": 0.02546797578377337
+        },
+        {
+          "rango": 10,
+          "neurona": 13,
+          "deltaL2": 0.5778368170721905,
+          "deltaMaxAbs": 0.4002706556533724,
+          "w0L2": 23.155855050072255,
+          "deltaL2Relativa": 0.024954242277932526
+        }
+      ],
+      "originalesVivas": 24,
+      "poolNodosVivos": 4,
+      "poolRutasVivas": 44,
+      "poolNormaEfectiva": 1.3161906837228312,
+      "poolNormaBruta": 1.3161906837228312,
+      "fase": 1,
+      "tasaOriginales": 0.1,
+      "crecimientos": 1,
+      "podasOriginales": 0,
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 819672,
+            "saturacion": 0.2344205975072956,
+            "activacionMedia": -0.0015974928199160247,
+            "activacionMediaAbs": 0.5909996328203015
+          },
+          "pool": {
+            "paresEstadoNeurona": 136612,
+            "saturacion": 0,
+            "activacionMedia": 0.04174116243679077,
+            "activacionMediaAbs": 0.13947444887840107
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.23447315469179428,
+            "activacionMedia": 0.005666446093494621,
+            "activacionMediaAbs": 0.5912765930743856
+          },
+          "pool": {
+            "unidades": 4,
+            "saturacion": 0,
+            "activacionMedia": 0.04101336492565832,
+            "activacionMediaAbs": 0.13837546724820424
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.1447,
+            0.3114,
+            0.2173,
+            0.1642,
+            0.1624
+          ],
+          "A": [
+            0.0526,
+            0.6442,
+            0.005,
+            0.1683,
+            0.1298
+          ],
+          "B": [
+            0.1643,
+            0.3435,
+            0.1472,
+            0.132,
+            0.213
+          ],
+          "C": [
+            0.0163,
+            0.3776,
+            0.1692,
+            0.2138,
+            0.223
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.07494110718492344,
+          0.4050942285041225,
+          0.23563015312131919,
+          0.21625441696113074,
+          0.06808009422850413
+        ]
+      }
+    },
+    "control_P2": {
+      "tipo": "control",
+      "pasada": 2,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 2.629990107406147,
+          "deltaMaxAbs": 0.6667460196595105,
+          "deltaL2Relativa": 0.02613245867781154,
+          "parametrosCambiados": 144
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 1.518467790756205,
+          "deltaMaxAbs": 0.6759682205724723,
+          "deltaL2Relativa": 0.5548833745285197,
+          "parametrosCambiados": 24
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 2.507557959903982,
+          "deltaMaxAbs": 0.5927884642608818,
+          "deltaL2Relativa": 0.09023281471222303,
+          "parametrosCambiados": 120
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0.5281875216972015,
+          "deltaMaxAbs": 0.34557965388120304,
+          "deltaL2Relativa": 0.1809260066546346,
+          "parametrosCambiados": 5
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 3.973590489339921,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0.03803071435385166,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 6,
+          "deltaL2": 1.11090656869731,
+          "deltaMaxAbs": 0.5927884642608818,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0.08546514981024642
+        },
+        {
+          "rango": 2,
+          "neurona": 9,
+          "deltaL2": 1.0826888797753211,
+          "deltaMaxAbs": 0.6667460196595105,
+          "w0L2": 15.260381759335434,
+          "deltaL2Relativa": 0.07094769297714283
+        },
+        {
+          "rango": 3,
+          "neurona": 0,
+          "deltaL2": 1.016397047376192,
+          "deltaMaxAbs": 0.6759682205724723,
+          "w0L2": 17.77304415156114,
+          "deltaL2Relativa": 0.057187561045186186
+        },
+        {
+          "rango": 4,
+          "neurona": 8,
+          "deltaL2": 0.9603470235754258,
+          "deltaMaxAbs": 0.5413618388878874,
+          "w0L2": 23.2800984638832,
+          "deltaL2Relativa": 0.041251845436363184
+        },
+        {
+          "rango": 5,
+          "neurona": 10,
+          "deltaL2": 0.9170180692070324,
+          "deltaMaxAbs": 0.5266844303153877,
+          "w0L2": 32.59129117588409,
+          "deltaL2Relativa": 0.028136905170715654
+        },
+        {
+          "rango": 6,
+          "neurona": 14,
+          "deltaL2": 0.8835261738779144,
+          "deltaMaxAbs": 0.4969281997436603,
+          "w0L2": 33.023659722974614,
+          "deltaL2Relativa": 0.026754338595102584
+        },
+        {
+          "rango": 7,
+          "neurona": 11,
+          "deltaL2": 0.8798100102115458,
+          "deltaMaxAbs": 0.4292254689934079,
+          "w0L2": 21.16112691975967,
+          "deltaL2Relativa": 0.041576708723863084
+        },
+        {
+          "rango": 8,
+          "neurona": 19,
+          "deltaL2": 0.867085255921956,
+          "deltaMaxAbs": 0.4641452145870338,
+          "w0L2": 11.125746445374253,
+          "deltaL2Relativa": 0.07793501857868275
+        },
+        {
+          "rango": 9,
+          "neurona": 4,
+          "deltaL2": 0.8427546450514385,
+          "deltaMaxAbs": 0.4167503337774452,
+          "w0L2": 22.88474848882742,
+          "deltaL2Relativa": 0.03682603920523227
+        },
+        {
+          "rango": 10,
+          "neurona": 20,
+          "deltaL2": 0.8219636174895179,
+          "deltaMaxAbs": 0.45087651119418126,
+          "w0L2": 20.728171793181254,
+          "deltaL2Relativa": 0.03965441939071111
+        }
+      ],
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 823680,
+            "saturacion": 0.2429037975912976,
+            "activacionMedia": -0.03738510311827336,
+            "activacionMediaAbs": 0.5670611144756758
+          },
+          "pool": {
+            "paresEstadoNeurona": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.24028268551236748,
+            "activacionMedia": -0.011648734120221745,
+            "activacionMediaAbs": 0.5794366432496129
+          },
+          "pool": {
+            "unidades": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.2032,
+            0.3335,
+            0.2392,
+            0.1129,
+            0.1113
+          ],
+          "A": [
+            0.1044,
+            0.6464,
+            0.0002,
+            0.1402,
+            0.109
+          ],
+          "B": [
+            0.2753,
+            0.354,
+            0.1518,
+            0.0692,
+            0.1497
+          ],
+          "C": [
+            0.0131,
+            0.3554,
+            0.1452,
+            0.2303,
+            0.256
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.011219081272084805,
+          0.8753239104829211,
+          0.015547703180212015,
+          0.03351001177856301,
+          0.06439929328621909
+        ]
+      }
+    },
+    "acoplado_P3": {
+      "tipo": "acoplado",
+      "pasada": 3,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 3.1887457435130795,
+          "deltaMaxAbs": 0.7271088852886756,
+          "deltaL2Relativa": 0.0316844409953267,
+          "parametrosCambiados": 144
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 1.0828667645137777,
+          "deltaMaxAbs": 0.5213035772389323,
+          "deltaL2Relativa": 0.39570464919703763,
+          "parametrosCambiados": 24
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 2.333192680034972,
+          "deltaMaxAbs": 0.5456030555082068,
+          "deltaL2Relativa": 0.08395839543966999,
+          "parametrosCambiados": 120
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0.5352808592089099,
+          "deltaMaxAbs": 0.3936674139672479,
+          "deltaL2Relativa": 0.18335576725504243,
+          "parametrosCambiados": 5
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 4.1317083061205455,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0.0395440392775877,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 20,
+          "deltaL2": 1.2022764746797638,
+          "deltaMaxAbs": 0.5489407344262542,
+          "w0L2": 20.728171793181254,
+          "deltaL2Relativa": 0.05800205086467226
+        },
+        {
+          "rango": 2,
+          "neurona": 0,
+          "deltaL2": 1.0951712946898684,
+          "deltaMaxAbs": 0.6427490971639241,
+          "w0L2": 17.77304415156114,
+          "deltaL2Relativa": 0.06161979261125457
+        },
+        {
+          "rango": 3,
+          "neurona": 21,
+          "deltaL2": 1.0004659467144905,
+          "deltaMaxAbs": 0.40066119268892236,
+          "w0L2": 21.01338618085787,
+          "deltaL2Relativa": 0.0476108866083594
+        },
+        {
+          "rango": 4,
+          "neurona": 13,
+          "deltaL2": 0.9517736439772954,
+          "deltaMaxAbs": 0.7271088852886756,
+          "w0L2": 23.155855050072255,
+          "deltaL2Relativa": 0.04110293668358083
+        },
+        {
+          "rango": 5,
+          "neurona": 7,
+          "deltaL2": 0.9269961338587588,
+          "deltaMaxAbs": 0.5364911984303125,
+          "w0L2": 9.169040774107188,
+          "deltaL2Relativa": 0.10110066654698922
+        },
+        {
+          "rango": 6,
+          "neurona": 17,
+          "deltaL2": 0.8988919455230198,
+          "deltaMaxAbs": 0.45228936565380096,
+          "w0L2": 17.934642024344164,
+          "deltaL2Relativa": 0.05012042862650282
+        },
+        {
+          "rango": 7,
+          "neurona": 12,
+          "deltaL2": 0.8865945993705172,
+          "deltaMaxAbs": 0.49435512247959346,
+          "w0L2": 33.824856383530324,
+          "deltaL2Relativa": 0.026211333739829548
+        },
+        {
+          "rango": 8,
+          "neurona": 6,
+          "deltaL2": 0.876542502610933,
+          "deltaMaxAbs": 0.6016027390114737,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0.06743486663197826
+        },
+        {
+          "rango": 9,
+          "neurona": 15,
+          "deltaL2": 0.8727959593553025,
+          "deltaMaxAbs": 0.4550856693847676,
+          "w0L2": 11.902197496512553,
+          "deltaL2Relativa": 0.07333065676410086
+        },
+        {
+          "rango": 10,
+          "neurona": 9,
+          "deltaL2": 0.8619175801654426,
+          "deltaMaxAbs": 0.45690315268891635,
+          "w0L2": 15.260381759335434,
+          "deltaL2Relativa": 0.056480735132210594
+        }
+      ],
+      "originalesVivas": 24,
+      "poolNodosVivos": 8,
+      "poolRutasVivas": 88,
+      "poolNormaEfectiva": 2.2716779124694666,
+      "poolNormaBruta": 2.2716779124694666,
+      "fase": 2,
+      "tasaOriginales": 0.25,
+      "crecimientos": 2,
+      "podasOriginales": 0,
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 829656,
+            "saturacion": 0.21824949135545335,
+            "activacionMedia": -0.029017843924474988,
+            "activacionMediaAbs": 0.5652179862566197
+          },
+          "pool": {
+            "paresEstadoNeurona": 276552,
+            "saturacion": 0,
+            "activacionMedia": 0.004592390508943573,
+            "activacionMediaAbs": 0.17862810594744688
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.23868031016882607,
+            "activacionMedia": -0.0293499179407605,
+            "activacionMediaAbs": 0.5797148408255984
+          },
+          "pool": {
+            "unidades": 8,
+            "saturacion": 0,
+            "activacionMedia": 0.004162237503579294,
+            "activacionMediaAbs": 0.18644873239725487
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.2197,
+            0.2594,
+            0.1652,
+            0.1787,
+            0.1771
+          ],
+          "A": [
+            0.0499,
+            0.6442,
+            0.0024,
+            0.1681,
+            0.1354
+          ],
+          "B": [
+            0.151,
+            0.3272,
+            0.1353,
+            0.1533,
+            0.2332
+          ],
+          "C": [
+            0.0303,
+            0.3323,
+            0.1186,
+            0.2451,
+            0.2737
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.15173733804475853,
+          0.23380447585394581,
+          0.192962308598351,
+          0.24994110718492343,
+          0.1715547703180212
+        ]
+      }
+    },
+    "control_P3": {
+      "tipo": "control",
+      "pasada": 3,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 3.8895191988959885,
+          "deltaMaxAbs": 0.8066594988366802,
+          "deltaL2Relativa": 0.03864755972103262,
+          "parametrosCambiados": 144
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 1.5703814579536093,
+          "deltaMaxAbs": 0.6565883085168387,
+          "deltaL2Relativa": 0.5738538334437533,
+          "parametrosCambiados": 24
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 3.530700457320768,
+          "deltaMaxAbs": 0.8133393624072993,
+          "deltaL2Relativa": 0.1270499207850753,
+          "parametrosCambiados": 120
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0.35296986381848106,
+          "deltaMaxAbs": 0.28665061724889584,
+          "deltaL2Relativa": 0.12090673351181203,
+          "parametrosCambiados": 5
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 5.4940778085274795,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0.052583099424685024,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 10,
+          "deltaL2": 1.447778846932941,
+          "deltaMaxAbs": 0.7322809103058832,
+          "w0L2": 32.59129117588409,
+          "deltaL2Relativa": 0.04442226112245053
+        },
+        {
+          "rango": 2,
+          "neurona": 6,
+          "deltaL2": 1.3991159292497206,
+          "deltaMaxAbs": 0.6502766106225168,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0.10763790211038926
+        },
+        {
+          "rango": 3,
+          "neurona": 17,
+          "deltaL2": 1.3677782432808203,
+          "deltaMaxAbs": 0.7160390497556783,
+          "w0L2": 17.934642024344164,
+          "deltaL2Relativa": 0.07626459683021397
+        },
+        {
+          "rango": 4,
+          "neurona": 11,
+          "deltaL2": 1.3410151838692983,
+          "deltaMaxAbs": 0.6582670534150781,
+          "w0L2": 21.16112691975967,
+          "deltaL2Relativa": 0.06337163370146869
+        },
+        {
+          "rango": 5,
+          "neurona": 21,
+          "deltaL2": 1.3201244122183498,
+          "deltaMaxAbs": 0.7152798220205874,
+          "w0L2": 21.01338618085787,
+          "deltaL2Relativa": 0.062823021518584
+        },
+        {
+          "rango": 6,
+          "neurona": 9,
+          "deltaL2": 1.2705375407613915,
+          "deltaMaxAbs": 0.8133393624072993,
+          "w0L2": 15.260381759335434,
+          "deltaL2Relativa": 0.08325725796369077
+        },
+        {
+          "rango": 7,
+          "neurona": 4,
+          "deltaL2": 1.2589385942127562,
+          "deltaMaxAbs": 0.6324099730967624,
+          "w0L2": 22.88474848882742,
+          "deltaL2Relativa": 0.05501212280429403
+        },
+        {
+          "rango": 8,
+          "neurona": 8,
+          "deltaL2": 1.2437975407628625,
+          "deltaMaxAbs": 0.8066594988366802,
+          "w0L2": 23.2800984638832,
+          "deltaL2Relativa": 0.053427503440008774
+        },
+        {
+          "rango": 9,
+          "neurona": 12,
+          "deltaL2": 1.2062160884118842,
+          "deltaMaxAbs": 0.6993024425369505,
+          "w0L2": 33.824856383530324,
+          "deltaL2Relativa": 0.03566064182904272
+        },
+        {
+          "rango": 10,
+          "neurona": 0,
+          "deltaL2": 1.1956301375187728,
+          "deltaMaxAbs": 0.6565883085168387,
+          "w0L2": 17.77304415156114,
+          "deltaL2Relativa": 0.06727210754235095
+        }
+      ],
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 840312,
+            "saturacion": 0.21829748950389855,
+            "activacionMedia": -0.04479499541735563,
+            "activacionMediaAbs": 0.561539946018701
+          },
+          "pool": {
+            "paresEstadoNeurona": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.24088265606595996,
+            "activacionMedia": -0.054002746079404904,
+            "activacionMediaAbs": 0.5851953831153093
+          },
+          "pool": {
+            "unidades": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.0521,
+            0.4318,
+            0.3376,
+            0.0901,
+            0.0884
+          ],
+          "A": [
+            0.0606,
+            0.6593,
+            0.0148,
+            0.1475,
+            0.1177
+          ],
+          "B": [
+            0.0302,
+            0.4745,
+            0.2757,
+            0.0687,
+            0.151
+          ],
+          "C": [
+            0.0195,
+            0.3727,
+            0.1437,
+            0.214,
+            0.2502
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.010041224970553592,
+          0.4428150765606596,
+          0.150736160188457,
+          0.052179034157832746,
+          0.34422850412249706
+        ]
+      }
+    },
+    "acoplado_P4": {
+      "tipo": "acoplado",
+      "pasada": 4,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 4.008530714527289,
+          "deltaMaxAbs": 0.8089176240787793,
+          "deltaL2Relativa": 0.039830097824754246,
+          "parametrosCambiados": 144
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 1.2946430549735546,
+          "deltaMaxAbs": 0.5328020525597694,
+          "deltaL2Relativa": 0.47309262107949146,
+          "parametrosCambiados": 24
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 2.9918889709104515,
+          "deltaMaxAbs": 0.7006505280244377,
+          "deltaL2Relativa": 0.1076611458113789,
+          "parametrosCambiados": 120
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0.6388728999804574,
+          "deltaMaxAbs": 0.4297906525296423,
+          "deltaL2Relativa": 0.2188403129667165,
+          "parametrosCambiados": 5
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 5.206148031480179,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0.04982736122412549,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 0,
+          "deltaL2": 1.3974565468378601,
+          "deltaMaxAbs": 0.8089176240787793,
+          "w0L2": 17.77304415156114,
+          "deltaL2Relativa": 0.07862786672451444
+        },
+        {
+          "rango": 2,
+          "neurona": 13,
+          "deltaL2": 1.3352741433938466,
+          "deltaMaxAbs": 0.8081000624492987,
+          "w0L2": 23.155855050072255,
+          "deltaL2Relativa": 0.0576646442338859
+        },
+        {
+          "rango": 3,
+          "neurona": 20,
+          "deltaL2": 1.290692006565637,
+          "deltaMaxAbs": 0.7151134577122394,
+          "w0L2": 20.728171793181254,
+          "deltaL2Relativa": 0.06226752747148803
+        },
+        {
+          "rango": 4,
+          "neurona": 14,
+          "deltaL2": 1.2713792644832709,
+          "deltaMaxAbs": 0.6043355680271469,
+          "w0L2": 33.023659722974614,
+          "deltaL2Relativa": 0.038499042054953414
+        },
+        {
+          "rango": 5,
+          "neurona": 11,
+          "deltaL2": 1.2093912926780341,
+          "deltaMaxAbs": 0.6091332045481688,
+          "w0L2": 21.16112691975967,
+          "deltaL2Relativa": 0.05715155422789597
+        },
+        {
+          "rango": 6,
+          "neurona": 15,
+          "deltaL2": 1.1867394344888205,
+          "deltaMaxAbs": 0.6684323928994087,
+          "w0L2": 11.902197496512553,
+          "deltaL2Relativa": 0.09970759053834768
+        },
+        {
+          "rango": 7,
+          "neurona": 19,
+          "deltaL2": 1.1486140555159183,
+          "deltaMaxAbs": 0.6119033693323299,
+          "w0L2": 11.125746445374253,
+          "deltaL2Relativa": 0.10323928027260383
+        },
+        {
+          "rango": 8,
+          "neurona": 6,
+          "deltaL2": 1.0966409239713033,
+          "deltaMaxAbs": 0.6025024209378769,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0.08436765385693899
+        },
+        {
+          "rango": 9,
+          "neurona": 21,
+          "deltaL2": 1.0953099353470968,
+          "deltaMaxAbs": 0.5543062318497871,
+          "w0L2": 21.01338618085787,
+          "deltaL2Relativa": 0.05212438994458059
+        },
+        {
+          "rango": 10,
+          "neurona": 7,
+          "deltaL2": 1.0690828565144739,
+          "deltaMaxAbs": 0.6337016658696588,
+          "w0L2": 9.169040774107188,
+          "deltaL2Relativa": 0.11659702283509292
+        }
+      ],
+      "originalesVivas": 24,
+      "poolNodosVivos": 8,
+      "poolRutasVivas": 88,
+      "poolNormaEfectiva": 2.905692435927788,
+      "poolNormaBruta": 2.905692435927788,
+      "fase": 3,
+      "tasaOriginales": 0.5,
+      "crecimientos": 2,
+      "podasOriginales": 0,
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 840408,
+            "saturacion": 0.21788345660679098,
+            "activacionMedia": -0.059706363445824896,
+            "activacionMediaAbs": 0.5638723586779318
+          },
+          "pool": {
+            "paresEstadoNeurona": 280136,
+            "saturacion": 0,
+            "activacionMedia": 0.10664797978030788,
+            "activacionMediaAbs": 0.209409614026099
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.23550991362387122,
+            "activacionMedia": -0.07347546683549042,
+            "activacionMediaAbs": 0.5796132203225957
+          },
+          "pool": {
+            "unidades": 8,
+            "saturacion": 0,
+            "activacionMedia": 0.10561030479613608,
+            "activacionMediaAbs": 0.22171029955474436
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.1863,
+            0.2773,
+            0.1833,
+            0.1773,
+            0.1758
+          ],
+          "A": [
+            0.0502,
+            0.6428,
+            0.0007,
+            0.1693,
+            0.137
+          ],
+          "B": [
+            0.1203,
+            0.3312,
+            0.1417,
+            0.1633,
+            0.2435
+          ],
+          "C": [
+            0.0483,
+            0.3335,
+            0.1072,
+            0.2393,
+            0.2717
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.11012956419316844,
+          0.25753828032979975,
+          0.1549469964664311,
+          0.20980565371024734,
+          0.26757950530035335
+        ]
+      }
+    },
+    "control_P4": {
+      "tipo": "control",
+      "pasada": 4,
+      "cambioPorCapa": {
+        "W1": {
+          "parametros": 144,
+          "deltaL2": 4.629504082533529,
+          "deltaMaxAbs": 0.9849772426638879,
+          "deltaL2Relativa": 0.04600029627293362,
+          "parametrosCambiados": 144
+        },
+        "b1": {
+          "parametros": 24,
+          "deltaL2": 1.6140278122195446,
+          "deltaMaxAbs": 0.9141244947750199,
+          "deltaL2Relativa": 0.589803224328685,
+          "parametrosCambiados": 24
+        },
+        "W2": {
+          "parametros": 120,
+          "deltaL2": 3.910744796292616,
+          "deltaMaxAbs": 0.9191194084289962,
+          "deltaL2Relativa": 0.1407255649652757,
+          "parametrosCambiados": 120
+        },
+        "b2": {
+          "parametros": 5,
+          "deltaL2": 0.47604810561977445,
+          "deltaMaxAbs": 0.26013946925099773,
+          "deltaL2Relativa": 0.1630661066140553,
+          "parametrosCambiados": 5
+        },
+        "total": {
+          "parametros": 293,
+          "deltaL2": 6.289510353708527,
+          "deltaMaxAbs": null,
+          "deltaL2Relativa": 0.060196080177153756,
+          "parametrosCambiados": null
+        }
+      },
+      "neuronasConMasCambio": [
+        {
+          "rango": 1,
+          "neurona": 10,
+          "deltaL2": 1.8738593812513642,
+          "deltaMaxAbs": 0.9141244947750199,
+          "w0L2": 32.59129117588409,
+          "deltaL2Relativa": 0.05749570862776758
+        },
+        {
+          "rango": 2,
+          "neurona": 17,
+          "deltaL2": 1.662648854242712,
+          "deltaMaxAbs": 0.879810128102712,
+          "w0L2": 17.934642024344164,
+          "deltaL2Relativa": 0.09270599613785778
+        },
+        {
+          "rango": 3,
+          "neurona": 21,
+          "deltaL2": 1.6015845595683038,
+          "deltaMaxAbs": 0.7804821890217974,
+          "w0L2": 21.01338618085787,
+          "deltaL2Relativa": 0.0762173476365873
+        },
+        {
+          "rango": 4,
+          "neurona": 4,
+          "deltaL2": 1.5500835006050808,
+          "deltaMaxAbs": 0.7030920872803528,
+          "w0L2": 22.88474848882742,
+          "deltaL2Relativa": 0.06773434723837356
+        },
+        {
+          "rango": 5,
+          "neurona": 23,
+          "deltaL2": 1.4675003067095074,
+          "deltaMaxAbs": 0.8765606069242218,
+          "w0L2": 16.87606538109182,
+          "deltaL2Relativa": 0.08695749119067264
+        },
+        {
+          "rango": 6,
+          "neurona": 8,
+          "deltaL2": 1.4652670483729924,
+          "deltaMaxAbs": 0.9849772426638879,
+          "w0L2": 23.2800984638832,
+          "deltaL2Relativa": 0.06294075820367388
+        },
+        {
+          "rango": 7,
+          "neurona": 6,
+          "deltaL2": 1.4356413650141702,
+          "deltaMaxAbs": 0.7189648373671478,
+          "w0L2": 12.998357472768667,
+          "deltaL2Relativa": 0.11044790605442371
+        },
+        {
+          "rango": 8,
+          "neurona": 11,
+          "deltaL2": 1.3717184514626946,
+          "deltaMaxAbs": 0.8301800729564599,
+          "w0L2": 21.16112691975967,
+          "deltaL2Relativa": 0.06482256151404782
+        },
+        {
+          "rango": 9,
+          "neurona": 14,
+          "deltaL2": 1.3652649995660882,
+          "deltaMaxAbs": 0.9403406915649342,
+          "w0L2": 33.023659722974614,
+          "deltaL2Relativa": 0.04134202602070391
+        },
+        {
+          "rango": 10,
+          "neurona": 16,
+          "deltaL2": 1.3431732008490143,
+          "deltaMaxAbs": 0.7062823875059467,
+          "w0L2": 22.50110354375486,
+          "deltaL2Relativa": 0.05969365894597688
+        }
+      ],
+      "activacion": {
+        "onPolicy": {
+          "originales": {
+            "paresEstadoNeurona": 841200,
+            "saturacion": 0.22605801236329054,
+            "activacionMedia": -0.05547138598707887,
+            "activacionMediaAbs": 0.5620810552175
+          },
+          "pool": {
+            "paresEstadoNeurona": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        },
+        "estadosFijos": {
+          "estados": 33960,
+          "originales": {
+            "unidades": 24,
+            "saturacion": 0.24075628190027484,
+            "activacionMedia": -0.06061598137550766,
+            "activacionMediaAbs": 0.5779456033620658
+          },
+          "pool": {
+            "unidades": 0,
+            "saturacion": null,
+            "activacionMedia": null,
+            "activacionMediaAbs": null
+          }
+        }
+      },
+      "histogramaAcciones": {
+        "bateriasMediaPorEpisodio": {
+          "original": [
+            0.0037,
+            0.4542,
+            0.36,
+            0.0919,
+            0.0902
+          ],
+          "A": [
+            0.0059,
+            0.6714,
+            0.0245,
+            0.1636,
+            0.1347
+          ],
+          "B": [
+            0.0013,
+            0.4903,
+            0.2905,
+            0.0682,
+            0.1497
+          ],
+          "C": [
+            0.0083,
+            0.3925,
+            0.1643,
+            0.2002,
+            0.2347
+          ]
+        },
+        "estadosFijosArgmax": [
+          0.0009717314487632509,
+          0.47785630153121317,
+          0.14004711425206126,
+          0.0625736160188457,
+          0.3185512367491166
+        ]
+      }
+    }
+  },
+  "cruceConResultados": {
+    "P1": {
+      "distanciaL2Relativa_experimento_acoplado": 0,
+      "distanciaL2Relativa_calculada_acoplado": 0,
+      "distanciaL2Relativa_experimento_control": 0.027139,
+      "distanciaL2Relativa_calculada_control": 0.02713916757262161,
+      "neuronas_experimento": {
+        "originalesVivas": 24,
+        "originalesTotal": 24,
+        "poolHabilitado": 4,
+        "poolVivas": 4,
+        "totalNeuronas": 28,
+        "activas": 28
+      }
+    },
+    "P2": {
+      "distanciaL2Relativa_experimento_acoplado": 0.027086,
+      "distanciaL2Relativa_calculada_acoplado": 0.027086124182016932,
+      "distanciaL2Relativa_experimento_control": 0.038031,
+      "distanciaL2Relativa_calculada_control": 0.03803071435385166,
+      "neuronas_experimento": {
+        "originalesVivas": 24,
+        "originalesTotal": 24,
+        "poolHabilitado": 4,
+        "poolVivas": 4,
+        "totalNeuronas": 28,
+        "activas": 28
+      }
+    },
+    "P3": {
+      "distanciaL2Relativa_experimento_acoplado": 0.039544,
+      "distanciaL2Relativa_calculada_acoplado": 0.0395440392775877,
+      "distanciaL2Relativa_experimento_control": 0.052583,
+      "distanciaL2Relativa_calculada_control": 0.052583099424685024,
+      "neuronas_experimento": {
+        "originalesVivas": 24,
+        "originalesTotal": 24,
+        "poolHabilitado": 8,
+        "poolVivas": 8,
+        "totalNeuronas": 32,
+        "activas": 32
+      }
+    },
+    "P4": {
+      "distanciaL2Relativa_experimento_acoplado": 0.049827,
+      "distanciaL2Relativa_calculada_acoplado": 0.04982736122412549,
+      "distanciaL2Relativa_experimento_control": 0.060196,
+      "distanciaL2Relativa_calculada_control": 0.060196080177153756,
+      "neuronas_experimento": {
+        "originalesVivas": 24,
+        "originalesTotal": 24,
+        "poolHabilitado": 8,
+        "poolVivas": 8,
+        "totalNeuronas": 32,
+        "activas": 32
+      }
+    }
+  }
+}

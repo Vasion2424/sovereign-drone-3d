@@ -1,0 +1,97 @@
+{
+  "_descripcion": "Configuración de evolutivo/red_soberana.js (pool crecible sobre modelo/red.json). Valores de sovereign_growing_subword.py salvo donde se indica.",
+  "red": {
+    "ocultasOriginales": 24,
+    "poolInicial": 0
+  },
+  "limites": {
+    "maxNuevas": 24,
+    "paso": 4,
+    "_nota": "total máximo = ocultasOriginales + maxNuevas = 48. Crecimiento de 4 en 4 solo con consider_growth permitido."
+  },
+  "reglas": {
+    "ventana": 200,
+    "umbralUsoRelativo": 0.10,
+    "minActive": 4,
+    "conservacion": { "intervalo": 10, "usosMinimos": 8 },
+    "poda": { "probabilidad": 0.25, "desdeFase": 2 },
+    "creacion": { "intervalo": 50, "vidaNodo": 6, "vidaRuta": 11 },
+    "vidaInicial": { "nodoOriginal": 5, "rutaOriginal": 10 },
+    "mutacion": { "activa": true, "umbralUsos": 120, "bonoNodo": 30, "bonoRuta": 60 }
+  },
+  "crecimiento": {
+    "estancamientoEvals": 4,
+    "toleranciaPlateau": 0.01,
+    "plateauLargo": 8,
+    "graciaTrasCrecer": 8,
+    "caidaValMax": -0.02,
+    "caidaTrainMax": -0.05,
+    "brechaAviso": 0.30,
+    "umbralActivo": 0.85,
+    "umbralUsado": 0.70
+  },
+  "fases": {
+    "faseInicial": 0,
+    "topeOriginalesPodadasFrac": 0.25,
+    "_nota": "fase 0 = originales protegidas; 1, 2, 3 = plasticidad 0,1 / 0,25 / 0,5 del pool. Poda de originales desde fase 2."
+  },
+  "degradacion": {
+    "_nota": "Solo con experimento.js --degradacion (acoplado). Desde desdePasada, en cada evaluación se atenúa la original viva de menor utilidad (|w_salida| · media|activación| sobre las baterías de replay de la pasada). Al bajar la norma de salida de umbralNormaRelativa de la inicial, se poda con el contador de red_soberana.js. Tope total: fases.topeOriginalesPodadasFrac × 24 = 6.",
+    "desdePasada": 2,
+    "factor": 0.5,
+    "umbralNormaRelativa": 0.05,
+    "maxOriginalesPorPasada": 2
+  },
+  "tasas": {
+    "pool": 1.0,
+    "originalesPorFase": [0, 0.1, 0.25, 0.5],
+    "_nota": "tasa efectiva de una original = pool × originalesPorFase[fase]. Pool vivo = pool. Pool muerto = 0."
+  },
+  "semillas": {
+    "red": 42,
+    "offsetReglas": 77777,
+    "es": 7,
+    "bateriaEntreno": 20261204,
+    "bateriaValidacion": 20261205
+  },
+  "es": {
+    "poblacion": 64,
+    "sigma": 0.1,
+    "lr": 0.02,
+    "escenariosPorGeneracion": 10,
+    "escenariosEntrenamiento": 40,
+    "escenariosValidacion": 24,
+    "penalizacionChoque": 20,
+    "evalCada": 5,
+    "generaciones": 50,
+    "_nota": "Igual que sim/entrenar.js (DEF). Al perturbar pesos plásticos, multiplicar el ruido por tasasPlasticas()."
+  },
+  "baterias": {
+    "duracionSeg": 60,
+    "objetivo": { "x": 0, "y": 10 },
+    "radioExito": 1.5,
+    "vientoAbsMin": 6,
+    "vientoAbsMax": 14,
+    "vientoYMin": -6,
+    "vientoYMax": 6,
+    "turbulenciaMin": 0.3,
+    "turbulenciaMax": 2.0,
+    "rafagas": {
+      "probSinRafagas": 0.3,
+      "tasaMin": 0.1,
+      "tasaMax": 0.6,
+      "ampMin": 5,
+      "ampMax": 12,
+      "durMin": 0.3,
+      "durMax": 3
+    },
+    "lluvia": { "probSinLluvia": 0.4, "min": 0.5, "max": 1.0 },
+    "_nota": "Rangos de generarEscenarios() en sim/entrenar.js."
+  },
+  "modo_rapido": {
+    "activo": false,
+    "_nota": "Propuesta de configuración para pruebas rápidas. No existe todavía en el proyecto; no calibrada.",
+    "es": { "generaciones": 10, "poblacion": 16, "escenariosPorGeneracion": 4, "escenariosEntrenamiento": 12, "escenariosValidacion": 8, "evalCada": 2 },
+    "baterias": { "duracionSeg": 30 }
+  }
+}

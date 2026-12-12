@@ -1,0 +1,90 @@
+=== Comando 1: tools/node/node.exe sim/evaluar.js --ctrl red ===
+Controlador: red
+
+id  grupo      % dentro  choque  dist.media
+--  ---------  --------  ------  ----------
+1   viento     100 %     no      0.47      
+2   viento     100 %     no      0.48      
+3   viento     100 %     no      0.44      
+4   viento     100 %     no      0.47      
+5   viento     100 %     no      0.41      
+6   viento     100 %     no      0.48      
+7   viento     100 %     no      0.44      
+8   viento     100 %     no      0.51      
+9   viento     100 %     no      0.43      
+10  viento     100 %     no      0.49      
+11  rafagas    100 %     no      0.43      
+12  rafagas    100 %     no      0.5       
+13  rafagas    100 %     no      0.41      
+14  rafagas    100 %     no      0.47      
+15  rafagas    100 %     no      0.43      
+16  rafagas    100 %     no      0.5       
+17  rafagas    100 %     no      0.45      
+18  rafagas    100 %     no      0.46      
+19  rafagas    100 %     no      0.39      
+20  rafagas    100 %     no      0.54      
+21  combinado  100 %     no      0.38      
+22  combinado  100 %     no      0.44      
+23  combinado  100 %     no      0.33      
+24  combinado  100 %     no      0.38      
+25  combinado  100 %     no      0.33      
+26  combinado  100 %     no      0.44      
+27  combinado  100 %     no      0.32      
+28  combinado  97.17 %   no      0.48      
+29  combinado  98 %      no      0.35      
+30  combinado  100 %     no      0.41      
+
+Promedio total: 99.84 %   Mínimo: 97.17 %   Choques: 0
+Promedio por grupo:
+  combinado: 99.52 %
+  rafagas: 100 %
+  viento: 100 %
+
+Criterio del PLAN:
+  (a) promedio ≥80 % y mínimo ≥60 % (promedio = 99.84 %, mínimo = 97.17 %): APRUEBA
+  (b) 0 choques (choques = 0): APRUEBA
+  (c) sinControl ≤25 % y red ≥3× sinControl (sinControl = 2.95 %, red = 99.84 %): APRUEBA
+=== Comando 2: tools/node/node.exe sim/evaluar.js --ctrl sinControl ===
+Controlador: sinControl
+
+id  grupo      % dentro  choque  dist.media
+--  ---------  --------  ------  ----------
+1   viento     3.83 %    no      14.71     
+2   viento     3.17 %    no      14.88     
+3   viento     4.17 %    no      15.13     
+4   viento     3.5 %     sí      12.08     
+5   viento     2.67 %    sí      12.09     
+6   viento     4.33 %    no      15.39     
+7   viento     3 %       no      15.42     
+8   viento     2.67 %    no      14.84     
+9   viento     3.67 %    sí      6.59      
+10  viento     3.5 %     no      15.09     
+11  rafagas    4.67 %    no      14.77     
+12  rafagas    3.5 %     no      12.67     
+13  rafagas    3 %       no      15.03     
+14  rafagas    3.67 %    sí      7.57      
+15  rafagas    3 %       no      15.02     
+16  rafagas    2.83 %    no      14.87     
+17  rafagas    2.33 %    no      15.99     
+18  rafagas    3 %       sí      4.95      
+19  rafagas    2.67 %    no      14.29     
+20  rafagas    2.33 %    no      17.57     
+21  combinado  2.83 %    sí      3.7       
+22  combinado  2.5 %     sí      4.14      
+23  combinado  2 %       sí      4.26      
+24  combinado  2 %       sí      3.54      
+25  combinado  2.33 %    sí      3.5       
+26  combinado  2.33 %    sí      4.83      
+27  combinado  2 %       sí      3.48      
+28  combinado  2.33 %    sí      3.95      
+29  combinado  2.33 %    sí      3.82      
+30  combinado  2.33 %    sí      5.25      
+
+Promedio total: 2.95 %   Mínimo: 2 %   Choques: 15
+Promedio por grupo:
+  combinado: 2.3 %
+  rafagas: 3.1 %
+  viento: 3.45 %
+
+Criterio del PLAN:
+  (c) sinControl ≤25 % de promedio (sinControl = 2.95 %): APRUEBA

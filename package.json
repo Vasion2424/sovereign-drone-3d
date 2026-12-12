@@ -1,0 +1,23 @@
+{
+  "name": "sovereign-drone-3d",
+  "version": "1.0.0",
+  "description": "Dron 3D soberano: red acoplada con crecimiento (pool crecible sobre la red entrenada) frente a un control convencional de fine-tuning, con olvido catastrófico, baterías A/B/C y aterrizaje suave. Reproducible con semillas y flags fijos.",
+  "author": "vasion2424",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vasion2424/sovereign-drone-3d"
+  },
+  "bugs": {
+    "url": "https://github.com/vasion2424/sovereign-drone-3d/issues"
+  },
+  "private": true,
+  "engines": {
+    "node": "22.23.5"
+  },
+  "scripts": {
+    "test": "node evolutivo/test_red_soberana.js && node evolutivo/test_escenarios.js && node evolutivo/test_errores_e1_e3.js",
+    "reproduce": "node reproduce.js",
+    "verify": "node verify.js"
+  }
+}

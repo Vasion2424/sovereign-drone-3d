@@ -1,0 +1,1001 @@
+{
+  "pasada": 3,
+  "nombre": "L3",
+  "tarea": "aterrizaje",
+  "modelo": "acoplado",
+  "sinReplay": true,
+  "fasePlasticidad": 2,
+  "loteEntrenamiento": {
+    "tareaActual": 4,
+    "replay": 0,
+    "fuentesReplay": []
+  },
+  "curvaEntrenamiento": [
+    {
+      "gen": 1,
+      "trainCentro": 6.5,
+      "trainMedia": 5.932,
+      "trainMax": 6.333,
+      "trainChoques": 0,
+      "tiempoMs": 1282.5,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 2,
+      "trainCentro": 3.25,
+      "trainMedia": 3.156,
+      "trainMax": 3.75,
+      "trainChoques": 0,
+      "tiempoMs": 1132.9,
+      "valPct": 4.0833,
+      "valMin": 2,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 3,
+      "trainCentro": 4.417,
+      "trainMedia": 4.76,
+      "trainMax": 5.667,
+      "trainChoques": 0,
+      "tiempoMs": 922.8,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 4,
+      "trainCentro": 5.833,
+      "trainMedia": 5.615,
+      "trainMax": 6.417,
+      "trainChoques": 0,
+      "tiempoMs": 1344.2,
+      "valPct": 4.4583,
+      "valMin": 2,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 5,
+      "trainCentro": 5.167,
+      "trainMedia": 5.083,
+      "trainMax": 6,
+      "trainChoques": 0,
+      "tiempoMs": 1132.4,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 6,
+      "trainCentro": 7.167,
+      "trainMedia": 5.984,
+      "trainMax": 6.75,
+      "trainChoques": 0,
+      "tiempoMs": 1079.4,
+      "valPct": 4.6667,
+      "valMin": 1.6667,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 7,
+      "trainCentro": 4.833,
+      "trainMedia": 5.063,
+      "trainMax": 5.667,
+      "trainChoques": 0,
+      "tiempoMs": 1144.6,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 8,
+      "trainCentro": 5.25,
+      "trainMedia": 5.802,
+      "trainMax": 6.333,
+      "trainChoques": 0,
+      "tiempoMs": 1358.6,
+      "valPct": 4.7917,
+      "valMin": 2.3333,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 9,
+      "trainCentro": 4.667,
+      "trainMedia": 4.052,
+      "trainMax": 4.75,
+      "trainChoques": 0,
+      "tiempoMs": 1121.2,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 10,
+      "trainCentro": 3.833,
+      "trainMedia": 4.427,
+      "trainMax": 5.5,
+      "trainChoques": 0,
+      "tiempoMs": 1316.7,
+      "valPct": 5.2917,
+      "valMin": 2.3333,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 11,
+      "trainCentro": 5,
+      "trainMedia": 4.906,
+      "trainMax": 6.083,
+      "trainChoques": 0,
+      "tiempoMs": 932.8,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 12,
+      "trainCentro": 7.25,
+      "trainMedia": 6.995,
+      "trainMax": 7.833,
+      "trainChoques": 0,
+      "tiempoMs": 1129,
+      "valPct": 5.25,
+      "valMin": 2.3333,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 13,
+      "trainCentro": 5.083,
+      "trainMedia": 5.495,
+      "trainMax": 6.417,
+      "trainChoques": 0,
+      "tiempoMs": 862,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 14,
+      "trainCentro": 7.583,
+      "trainMedia": 7.063,
+      "trainMax": 7.667,
+      "trainChoques": 0,
+      "tiempoMs": 968.4,
+      "valPct": 5.2917,
+      "valMin": 1.6667,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 15,
+      "trainCentro": 4.583,
+      "trainMedia": 4.505,
+      "trainMax": 5.417,
+      "trainChoques": 0,
+      "tiempoMs": 1026.7,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 16,
+      "trainCentro": 5.667,
+      "trainMedia": 4.521,
+      "trainMax": 5.75,
+      "trainChoques": 0,
+      "tiempoMs": 829.7,
+      "valPct": 5.6667,
+      "valMin": 2.3333,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 17,
+      "trainCentro": 5.083,
+      "trainMedia": 5.599,
+      "trainMax": 6.417,
+      "trainChoques": 0,
+      "tiempoMs": 776.1,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 18,
+      "trainCentro": 5.417,
+      "trainMedia": 5.094,
+      "trainMax": 6.833,
+      "trainChoques": 0,
+      "tiempoMs": 911.5,
+      "valPct": 5.7083,
+      "valMin": 3.3333,
+      "valChoques": 0,
+      "crecio": true
+    },
+    {
+      "gen": 19,
+      "trainCentro": 5.167,
+      "trainMedia": 4.667,
+      "trainMax": 5.083,
+      "trainChoques": 0,
+      "tiempoMs": 987.7,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 20,
+      "trainCentro": 6.417,
+      "trainMedia": 6.021,
+      "trainMax": 6.917,
+      "trainChoques": 0,
+      "tiempoMs": 792.3,
+      "valPct": 5.625,
+      "valMin": 2,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 21,
+      "trainCentro": 6.5,
+      "trainMedia": 6.599,
+      "trainMax": 7.667,
+      "trainChoques": 0,
+      "tiempoMs": 1300.5,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 22,
+      "trainCentro": 5.75,
+      "trainMedia": 5.646,
+      "trainMax": 6.5,
+      "trainChoques": 0,
+      "tiempoMs": 1324.5,
+      "valPct": 6.0833,
+      "valMin": 1.6667,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 23,
+      "trainCentro": 6.75,
+      "trainMedia": 6.323,
+      "trainMax": 7.25,
+      "trainChoques": 0,
+      "tiempoMs": 1097.1,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 24,
+      "trainCentro": 5,
+      "trainMedia": 4.724,
+      "trainMax": 6,
+      "trainChoques": 0,
+      "tiempoMs": 1658.4,
+      "valPct": 5.375,
+      "valMin": 1.6667,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 25,
+      "trainCentro": 6.083,
+      "trainMedia": 6.036,
+      "trainMax": 6.833,
+      "trainChoques": 0,
+      "tiempoMs": 1520.5,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 26,
+      "trainCentro": 5.333,
+      "trainMedia": 5.87,
+      "trainMax": 6.75,
+      "trainChoques": 0,
+      "tiempoMs": 1587.4,
+      "valPct": 5.8333,
+      "valMin": 1.6667,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 27,
+      "trainCentro": 5.667,
+      "trainMedia": 5.641,
+      "trainMax": 6.833,
+      "trainChoques": 0,
+      "tiempoMs": 1073,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 28,
+      "trainCentro": 4.667,
+      "trainMedia": 4.932,
+      "trainMax": 6,
+      "trainChoques": 0,
+      "tiempoMs": 1190.8,
+      "valPct": 5.6667,
+      "valMin": 1.3333,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 29,
+      "trainCentro": 4.167,
+      "trainMedia": 4.073,
+      "trainMax": 5.167,
+      "trainChoques": 0,
+      "tiempoMs": 886.4,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 30,
+      "trainCentro": 3.75,
+      "trainMedia": 4.37,
+      "trainMax": 5.167,
+      "trainChoques": 0,
+      "tiempoMs": 993.8,
+      "valPct": 5.5417,
+      "valMin": 1.3333,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 31,
+      "trainCentro": 4.333,
+      "trainMedia": 5.422,
+      "trainMax": 6.667,
+      "trainChoques": 0,
+      "tiempoMs": 1031.9,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 32,
+      "trainCentro": 4.5,
+      "trainMedia": 5.578,
+      "trainMax": 6.417,
+      "trainChoques": 0,
+      "tiempoMs": 946.2,
+      "valPct": 6.2917,
+      "valMin": 2,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 33,
+      "trainCentro": 4.083,
+      "trainMedia": 4.214,
+      "trainMax": 4.917,
+      "trainChoques": 0,
+      "tiempoMs": 864.6,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 34,
+      "trainCentro": 4.083,
+      "trainMedia": 4.781,
+      "trainMax": 5.583,
+      "trainChoques": 0,
+      "tiempoMs": 832.4,
+      "valPct": 6.2083,
+      "valMin": 1.6667,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 35,
+      "trainCentro": 5,
+      "trainMedia": 4.667,
+      "trainMax": 5.25,
+      "trainChoques": 0,
+      "tiempoMs": 823.3,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 36,
+      "trainCentro": 5.5,
+      "trainMedia": 6.026,
+      "trainMax": 6.667,
+      "trainChoques": 0,
+      "tiempoMs": 802,
+      "valPct": 6.2083,
+      "valMin": 2,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 37,
+      "trainCentro": 5.833,
+      "trainMedia": 6.021,
+      "trainMax": 6.333,
+      "trainChoques": 0,
+      "tiempoMs": 812.3,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 38,
+      "trainCentro": 7.833,
+      "trainMedia": 8.031,
+      "trainMax": 9.25,
+      "trainChoques": 0,
+      "tiempoMs": 997,
+      "valPct": 6.2917,
+      "valMin": 3,
+      "valChoques": 0,
+      "crecio": false
+    },
+    {
+      "gen": 39,
+      "trainCentro": 5.75,
+      "trainMedia": 5.693,
+      "trainMax": 6.333,
+      "trainChoques": 0,
+      "tiempoMs": 659.6,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null,
+      "crecio": null
+    },
+    {
+      "gen": 40,
+      "trainCentro": 4.583,
+      "trainMedia": 4.625,
+      "trainMax": 5.5,
+      "trainChoques": 0,
+      "tiempoMs": 991.5,
+      "valPct": 5.6667,
+      "valMin": 2.6667,
+      "valChoques": 0,
+      "crecio": false
+    }
+  ],
+  "decisionesCrecimiento": [
+    {
+      "gen": 2,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 2/8",
+      "diagnostico": {
+        "mejoraVal": 0.004755382619974063,
+        "mejoraTrain": -0.001725625539258021,
+        "brecha": -0.008612919896640862,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 2,
+        "mejoraValLarga": 0.017078741956871677,
+        "mejoraTrainLarga": 0.011914893617021211,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 4,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0.007358961038961102,
+        "mejoraTrain": 0.01739130434782614,
+        "brecha": 0.014602123893805285,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 3,
+        "mejoraValLarga": 0.018827214377406976,
+        "mejoraTrainLarga": 0.03665814151747661,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 6,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0.004351958224543114,
+        "mejoraTrain": 0.029616724738675947,
+        "brecha": 0.02692962298025132,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 4,
+        "mejoraValLarga": 0.016337741586331368,
+        "mejoraTrainLarga": 0.03716508210890227,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 8,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0.007385575191807036,
+        "mejoraTrain": 0.020671834625323016,
+        "brecha": 0.004836939313984173,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 5,
+        "mejoraValLarga": 0.009966027741411566,
+        "mejoraTrainLarga": 0.021514629948364925,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 10,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 6/8",
+      "diagnostico": {
+        "mejoraVal": 0.008722892726422026,
+        "mejoraTrain": -0.021238938053097366,
+        "brecha": -0.01516499133448873,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 6,
+        "mejoraValLarga": 0.017293904020752256,
+        "mejoraTrainLarga": 0.004314063848144937,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 12,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 7/8",
+      "diagnostico": {
+        "mejoraVal": 0.00611853360787886,
+        "mejoraTrain": 0.0008976660682226419,
+        "brecha": 0.021563342318059318,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 7,
+        "mejoraValLarga": 0.015584415584415598,
+        "mejoraTrainLarga": 0.03217391304347831,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 14,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0.005251642976505204,
+        "mejoraTrain": 0.024626209322779227,
+        "brecha": 0.024796753832281315,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 8,
+        "mejoraValLarga": 0.010879373368146223,
+        "mejoraTrainLarga": 0.03397212543554004,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 16,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0.0039595262506032,
+        "mejoraTrain": 0.019064124783362196,
+        "brecha": -3.5335689050875544e-7,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 9,
+        "mejoraValLarga": 0.01650807419354504,
+        "mejoraTrainLarga": 0.024978466838931956,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 18,
+      "permitido": true,
+      "motivo": "estancamiento con presión de capacidad",
+      "diagnostico": {
+        "mejoraVal": 0.004836939313984173,
+        "mejoraTrain": -0.019766397124887668,
+        "brecha": -0.0030833480176211086,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 10,
+        "mejoraValLarga": 0.013083292426238968,
+        "mejoraTrainLarga": -0.004424778761061931,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 20,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 1/8",
+      "diagnostico": {
+        "mejoraVal": 0.0035192269315361276,
+        "mejoraTrain": -0.012623985572587848,
+        "brecha": 0.00845948352626894,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 1,
+        "mejoraValLarga": 0.010052101416818686,
+        "mejoraTrainLarga": -0.008078994614003538,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 22,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 2/8",
+      "diagnostico": {
+        "mejoraVal": 0.0044162559774756135,
+        "mejoraTrain": 0.0008833922261484303,
+        "brecha": -0.0035363395225464513,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 2,
+        "mejoraValLarga": 0.013566044136908272,
+        "mejoraTrainLarga": 0.0052770448548812715,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 24,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 3/8",
+      "diagnostico": {
+        "mejoraVal": -0.003534775595306936,
+        "mejoraTrain": -0.00440528634361232,
+        "brecha": -0.003947368421052548,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 3,
+        "mejoraValLarga": 0.0008795427644672882,
+        "mejoraTrainLarga": 0.012131715771230551,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 26,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 4/8",
+      "diagnostico": {
+        "mejoraVal": 0.0022071523178807373,
+        "mejoraTrain": -0.01157613535173645,
+        "brecha": -0.00528133802816897,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 4,
+        "mejoraValLarga": 0.006156200527704461,
+        "mejoraTrainLarga": -0.020664869721473494,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": true
+      }
+    },
+    {
+      "gen": 28,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 5/8",
+      "diagnostico": {
+        "mejoraVal": -0.004435845808040533,
+        "mejoraTrain": -0.011494252873563248,
+        "brecha": -0.010489860139860198,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 5,
+        "mejoraValLarga": 0.0039595262506032,
+        "mejoraTrainLarga": -0.0315599639314698,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": true
+      }
+    },
+    {
+      "gen": 30,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 6/8",
+      "diagnostico": {
+        "mejoraVal": 0.0017616908850727451,
+        "mejoraTrain": -0.013157894736842176,
+        "brecha": -0.01861506493506501,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 6,
+        "mejoraValLarga": -0.0013250888074518472,
+        "mejoraTrainLarga": -0.020318021201413426,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": true
+      }
+    },
+    {
+      "gen": 32,
+      "permitido": false,
+      "motivo": "gracia tras crecer: 7/8",
+      "diagnostico": {
+        "mejoraVal": 0.004867962878597245,
+        "mejoraTrain": -0.00880281690140842,
+        "brecha": -0.01876125654450258,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 7,
+        "mejoraValLarga": 0.00618718296520267,
+        "mejoraTrainLarga": -0.009691629955947125,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": true
+      }
+    },
+    {
+      "gen": 34,
+      "permitido": true,
+      "motivo": "estancamiento con presión de capacidad",
+      "diagnostico": {
+        "mejoraVal": 0.005741344784927461,
+        "mejoraTrain": -0.006118881118881143,
+        "brecha": -0.02215430060816687,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 8,
+        "mejoraValLarga": 0.006180662251655605,
+        "mejoraTrainLarga": -0.024933214603740084,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": true
+      }
+    },
+    {
+      "gen": 36,
+      "permitido": true,
+      "motivo": "estancamiento con presión de capacidad",
+      "diagnostico": {
+        "mejoraVal": 0.00705708233156848,
+        "mejoraTrain": 0.018181818181818254,
+        "brecha": -0.007495238095238044,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 9,
+        "mejoraValLarga": 0.0013309666970836638,
+        "mejoraTrainLarga": -0.0026525198938991477,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": true
+      }
+    },
+    {
+      "gen": 38,
+      "permitido": false,
+      "motivo": "mantener estructura: hay progreso o el estancamiento es reciente",
+      "diagnostico": {
+        "mejoraVal": 0,
+        "mejoraTrain": 0.03490401396160558,
+        "brecha": 0.016726582278481048,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 10,
+        "mejoraValLarga": 0.009687714663144028,
+        "mejoraTrainLarga": 0.02982456140350876,
+        "estancado": false,
+        "presion": true,
+        "plateauPersistente": false
+      }
+    },
+    {
+      "gen": 40,
+      "permitido": true,
+      "motivo": "estancamiento con presión de capacidad",
+      "diagnostico": {
+        "mejoraVal": -0.005774498169880678,
+        "mejoraTrain": 0.005212858384013906,
+        "brecha": -0.011354061135371256,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 11,
+        "mejoraValLarga": -0.0017692029135564326,
+        "mejoraTrainLarga": -0.007922535211267671,
+        "estancado": true,
+        "presion": true,
+        "plateauPersistente": true
+      }
+    }
+  ],
+  "eventosCrecimiento": [
+    {
+      "gen": 18,
+      "creadas": 4,
+      "total": 48,
+      "motivo": "estancamiento con presión de capacidad"
+    }
+  ],
+  "contadoresDelta": {
+    "conservados_nodos": 145,
+    "conservados_rutas": 323,
+    "podadas_nodos": 0,
+    "podadas_rutas": 0,
+    "creados_nodos": 4,
+    "creados_rutas": 44,
+    "mutados_nodos": 0,
+    "mutados_rutas": 0
+  },
+  "contadoresAcumulados": {
+    "conservados_nodos": 368,
+    "conservados_rutas": 1022,
+    "podadas_nodos": 0,
+    "podadas_rutas": 0,
+    "creados_nodos": 24,
+    "creados_rutas": 264,
+    "mutados_nodos": 0,
+    "mutados_rutas": 0
+  },
+  "neuronas": {
+    "originalesVivas": 24,
+    "originalesTotal": 24,
+    "poolHabilitado": 24,
+    "poolVivas": 24,
+    "totalNeuronas": 48,
+    "activas": 48
+  },
+  "distanciaL2Relativa": 0.036862,
+  "R_antes": {
+    "original": 99.7667,
+    "aterrizaje": 5.1333
+  },
+  "R_despues": {
+    "original": 99.7556,
+    "aterrizaje": 6
+  },
+  "olvidoOriginal": 0.0555,
+  "bateria": {
+    "original": {
+      "n": 30,
+      "pctMedio": 99.7556,
+      "pctMinimo": 92.6667,
+      "choques": 0,
+      "salidas": 0,
+      "porEscenario": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        92.67,
+        100,
+        100
+      ]
+    },
+    "aterrizaje": {
+      "n": 10,
+      "pctMedio": 6,
+      "pctMinimo": 3.6667,
+      "descensoMedio": 6,
+      "posadoMedio": 0,
+      "contactos": 0,
+      "sinContacto": 10,
+      "golpes": 0,
+      "choques": 0,
+      "salidas": 0,
+      "vzContactoMedio": null,
+      "porEscenario": [
+        7.67,
+        5.67,
+        7,
+        3.67,
+        6.33,
+        4.67,
+        5.67,
+        7,
+        6.67,
+        5.67
+      ]
+    }
+  },
+  "R_porEscenario": {
+    "original": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      92.67,
+      100,
+      100
+    ],
+    "aterrizaje": [
+      7.67,
+      5.67,
+      7,
+      3.67,
+      6.33,
+      4.67,
+      5.67,
+      7,
+      6.67,
+      5.67
+    ]
+  },
+  "choques": 0,
+  "salidas": 0,
+  "tiempos": {
+    "generacionMediaMs": 1061.1,
+    "pasadaMs": 45514
+  }
+}

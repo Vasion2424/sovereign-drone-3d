@@ -1,0 +1,404 @@
+{
+  "pasada": 3,
+  "nombre": "P3",
+  "tarea": "C",
+  "modelo": "acoplado",
+  "rapido": true,
+  "sinReplay": true,
+  "hipotesis": "Fase 2 (plasticidad 0,25; poda de originales permitida con tope de 6): el acople puede perder en el original pero no más allá del tope. C (sensores) es la tarea más difícil.",
+  "fasePlasticidad": 2,
+  "tasaOriginales": 0.25,
+  "loteEntrenamiento": {
+    "tareaActual": 4,
+    "replay": 0,
+    "fuentesReplay": [
+      "original",
+      "A",
+      "B"
+    ]
+  },
+  "curvaEntrenamiento": [
+    {
+      "gen": 1,
+      "trainCentro": 35.667,
+      "trainMedia": 34.484,
+      "trainMax": 41.167,
+      "trainChoques": 0,
+      "tiempoMs": 523.5,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 2,
+      "trainCentro": 34.25,
+      "trainMedia": 35.359,
+      "trainMax": 43.167,
+      "trainChoques": 2,
+      "tiempoMs": 390.4,
+      "valPct": 26.5,
+      "valMin": 6.3333,
+      "valChoques": 4,
+      "valJitter": 0.2712,
+      "crecio": false
+    },
+    {
+      "gen": 3,
+      "trainCentro": 30.5,
+      "trainMedia": 31,
+      "trainMax": 38.333,
+      "trainChoques": 1,
+      "tiempoMs": 881.7,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 4,
+      "trainCentro": 33.25,
+      "trainMedia": 30.411,
+      "trainMax": 38.333,
+      "trainChoques": 1,
+      "tiempoMs": 694.3,
+      "valPct": 29.875,
+      "valMin": 6.3333,
+      "valChoques": 2,
+      "valJitter": 0.2645,
+      "crecio": false
+    },
+    {
+      "gen": 5,
+      "trainCentro": 27,
+      "trainMedia": 25.469,
+      "trainMax": 35.75,
+      "trainChoques": 0,
+      "tiempoMs": 657.5,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 6,
+      "trainCentro": 39.917,
+      "trainMedia": 40.479,
+      "trainMax": 50.25,
+      "trainChoques": 1,
+      "tiempoMs": 930.2,
+      "valPct": 32.875,
+      "valMin": 11.6667,
+      "valChoques": 0,
+      "valJitter": 0.2663,
+      "crecio": false
+    },
+    {
+      "gen": 7,
+      "trainCentro": 20,
+      "trainMedia": 22.714,
+      "trainMax": 28.333,
+      "trainChoques": 0,
+      "tiempoMs": 577.9,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 8,
+      "trainCentro": 23.417,
+      "trainMedia": 23.813,
+      "trainMax": 29.25,
+      "trainChoques": 1,
+      "tiempoMs": 552,
+      "valPct": 25.3333,
+      "valMin": 6.6667,
+      "valChoques": 2,
+      "valJitter": 0.2592,
+      "crecio": false
+    },
+    {
+      "gen": 9,
+      "trainCentro": 37.25,
+      "trainMedia": 39.167,
+      "trainMax": 46.417,
+      "trainChoques": 1,
+      "tiempoMs": 650.3,
+      "valPct": null,
+      "valMin": null,
+      "valChoques": null
+    },
+    {
+      "gen": 10,
+      "trainCentro": 37.75,
+      "trainMedia": 37.958,
+      "trainMax": 46.833,
+      "trainChoques": 0,
+      "tiempoMs": 610.4,
+      "valPct": 25.7917,
+      "valMin": 6.6667,
+      "valChoques": 2,
+      "valJitter": 0.2599,
+      "crecio": false
+    }
+  ],
+  "decisionesCrecimiento": [
+    {
+      "gen": 2,
+      "permitido": false,
+      "motivo": "posponer: las métricas empeoraron de forma marcada",
+      "diagnostico": {
+        "mejoraVal": -23.49999999999998,
+        "mejoraTrain": -12.603448275862068,
+        "brecha": 0.1178707224334601,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999
+      }
+    },
+    {
+      "gen": 4,
+      "permitido": false,
+      "motivo": "posponer: las métricas empeoraron de forma marcada",
+      "diagnostico": {
+        "mejoraVal": -19.524190007902323,
+        "mejoraTrain": -11.714285714285715,
+        "brecha": 0.05056179775280891,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999
+      }
+    },
+    {
+      "gen": 6,
+      "permitido": false,
+      "motivo": "posponer: las métricas empeoraron de forma marcada",
+      "diagnostico": {
+        "mejoraVal": -18.409825636873656,
+        "mejoraTrain": -60083333.33333333,
+        "brecha": 0.11719833564493762,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999
+      }
+    },
+    {
+      "gen": 8,
+      "permitido": false,
+      "motivo": "posponer: las métricas empeoraron de forma marcada",
+      "diagnostico": {
+        "mejoraVal": -0.01587346938775508,
+        "mejoraTrain": -0.1647655259822561,
+        "brecha": -0.02502676822633305,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999
+      }
+    },
+    {
+      "gen": 10,
+      "permitido": false,
+      "motivo": "posponer: las métricas empeoraron de forma marcada",
+      "diagnostico": {
+        "mejoraVal": -0.05822887700534777,
+        "mejoraTrain": 0.06741573033707855,
+        "brecha": 0.1921012048192771,
+        "brechaAlta": false,
+        "evalsDesdeCrecer": 999999
+      }
+    }
+  ],
+  "eventosCrecimiento": [],
+  "contadoresDelta": {
+    "conservados_nodos": 24,
+    "conservados_rutas": 167,
+    "podadas_nodos": 0,
+    "podadas_rutas": 0,
+    "creados_nodos": 0,
+    "creados_rutas": 0,
+    "mutados_nodos": 0,
+    "mutados_rutas": 0
+  },
+  "contadoresAcumulados": {
+    "conservados_nodos": 72,
+    "conservados_rutas": 344,
+    "podadas_nodos": 0,
+    "podadas_rutas": 0,
+    "creados_nodos": 0,
+    "creados_rutas": 0,
+    "mutados_nodos": 0,
+    "mutados_rutas": 0
+  },
+  "neuronas": {
+    "originalesVivas": 24,
+    "originalesTotal": 24,
+    "poolHabilitado": 0,
+    "poolVivas": 0,
+    "totalNeuronas": 24,
+    "activas": 24
+  },
+  "podasOriginales": 0,
+  "topePodasOriginales": 6,
+  "distanciaL2Relativa": 0.01617,
+  "histogramaAcciones": [
+    0.0752,
+    0.2978,
+    0.0997,
+    0.2577,
+    0.2696
+  ],
+  "histogramaAccionesNombres": [
+    "mantener",
+    "subir",
+    "bajar",
+    "izquierda",
+    "derecha"
+  ],
+  "choques": 2,
+  "salidas": 0,
+  "errorMedioSimulacion": 0.9789,
+  "jitterSimulacion": 0.6381,
+  "R": [
+    99.7667,
+    85.2333,
+    100,
+    26.1333
+  ],
+  "olvidoTrasPasada": [
+    0.0444,
+    -3,
+    0,
+    6.3
+  ],
+  "bateria": {
+    "original": {
+      "n": 30,
+      "pctMedio": 99.7667,
+      "pctMinimo": 93,
+      "choques": 0,
+      "salidas": 0,
+      "errorMedio": 0.4155,
+      "jitter": 0.7664,
+      "acciones": [
+        0.1017,
+        0.2037,
+        0.1273,
+        0.2858,
+        0.2816
+      ],
+      "porEscenario": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        93,
+        100,
+        100
+      ]
+    },
+    "A": {
+      "n": 10,
+      "pctMedio": 85.2333,
+      "pctMinimo": 11.6667,
+      "choques": 1,
+      "salidas": 0,
+      "errorMedio": 0.9787,
+      "jitter": 0.5288,
+      "acciones": [
+        0.0097,
+        0.6156,
+        0,
+        0.2048,
+        0.17
+      ],
+      "porEscenario": [
+        100,
+        68.67,
+        96.67,
+        100,
+        11.67,
+        100,
+        100,
+        100,
+        75.33,
+        100
+      ]
+    },
+    "B": {
+      "n": 10,
+      "pctMedio": 100,
+      "pctMinimo": 100,
+      "choques": 0,
+      "salidas": 0,
+      "errorMedio": 0.3799,
+      "jitter": 0.7508,
+      "acciones": [
+        0.1273,
+        0.2193,
+        0.0653,
+        0.2567,
+        0.3313
+      ],
+      "porEscenario": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "C": {
+      "n": 10,
+      "pctMedio": 26.1333,
+      "pctMinimo": 7.6667,
+      "choques": 1,
+      "salidas": 0,
+      "errorMedio": 3.2684,
+      "jitter": 0.2498,
+      "acciones": [
+        0.0091,
+        0.3409,
+        0.1512,
+        0.2274,
+        0.2714
+      ],
+      "porEscenario": [
+        11.33,
+        60.33,
+        7.67,
+        10.33,
+        46.67,
+        14.67,
+        29,
+        14.67,
+        21,
+        45.67
+      ]
+    }
+  },
+  "tiempos": {
+    "generacionMediaMs": 646.8,
+    "pasadaMs": 7107
+  }
+}

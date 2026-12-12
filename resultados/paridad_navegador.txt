@@ -1,0 +1,29 @@
+URL: file:///<PROYECTO>/index.html
+Navegador: Edge headless (CDP)
+three.js REVISION: 152
+Modo inicial: red
+HUD t0: 0,2 s | 0,08 m | 100,0 %
+HUD +6 s: 6,5 s | 0,43 m | 100,0 % | ok
+Avisos: ||hidden=true
+FPS aprox (rAF, 3 s, render por software SwiftShader): 3.1
+
+--- Consola ---
+[console.warning] Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
+[log.warning] [.WebGL-0x23ec003c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels file:///<PROYECTO>/index.html
+[log.warning] [.WebGL-0x23ec003c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels file:///<PROYECTO>/index.html
+[log.warning] [.WebGL-0x23ec003c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels file:///<PROYECTO>/index.html
+[log.warning] [.WebGL-0x23ec003c7c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat) file:///<PROYECTO>/index.html
+
+--- Paridad ---
+Mensaje: Constantes de física: coinciden con la referencia.
+caso ; huella esperada ; huella obtenida ; resultado
+esc 1 · red ; 3533882441 ; 3533882441 ; OK
+esc 1 · pd ; 3238573927 ; 3238573927 ; OK
+esc 1 · sinControl ; 1846818080 ; 1846818080 ; OK
+esc 11 · red ; 2578175037 ; 2578175037 ; OK
+esc 11 · pd ; 944321496 ; 944321496 ; OK
+esc 11 · sinControl ; 1948192454 ; 1948192454 ; OK
+esc 21 · red ; 4181431971 ; 4181431971 ; OK
+esc 21 · pd ; 2307141372 ; 2307141372 ; OK
+esc 21 · sinControl ; 1386083107 ; 1386083107 ; OK
+RESULTADO: 9/9 OK

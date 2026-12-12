@@ -1,0 +1,41 @@
+experimento.js · modo COMPLETO · replay SÍ · gen 50 · pob 64 · K 10 (5+5) · dur 60 s
+salida: <PROYECTO>\evolutivo\resultados
+[acoplado] P0: original 99.84 · A 70.15 · B 99.75 · C 25.75
+[acoplado] P1 (A) · original 99.88 · A 72.18 · B 99.80 · C 27.42 · choques 8 · L2 0.00 · pool 4
+[acoplado] P1 tiempo 485 s
+[acoplado] fase de plasticidad → 1 (tasa originales 0.1)
+[acoplado] P2 (B) · original 99.79 · A 73.18 · B 99.97 · C 20.37 · choques 7 · L2 0.03 · pool 4
+[acoplado] P2 tiempo 498.9 s
+[acoplado] fase de plasticidad → 2 (tasa originales 0.25)
+[acoplado] P3 (C) · original 99.73 · A 69.65 · B 99.42 · C 48.08 · choques 6 · L2 0.04 · pool 8
+[acoplado] P3 tiempo 543.3 s
+[acoplado] fase de plasticidad → 3 (tasa originales 0.5)
+[acoplado] P4 (original) · original 99.68 · A 69.03 · B 99.27 · C 56.03 · choques 5 · L2 0.05 · pool 8
+[acoplado] P4 tiempo 552.5 s
+[control] P0: original 99.84 · A 70.15 · B 99.75 · C 25.75
+[control] P1 (A) · original 99.84 · A 74.28 · B 99.85 · C 27.48 · choques 11 · L2 0.03 · pool 0
+[control] P1 tiempo 176.1 s
+[control] P2 (B) · original 99.82 · A 74.77 · B 99.88 · C 29.93 · choques 7 · L2 0.04 · pool 0
+[control] P2 tiempo 191.5 s
+[control] P3 (C) · original 99.72 · A 70.65 · B 99.30 · C 75.88 · choques 5 · L2 0.05 · pool 0
+[control] P3 tiempo 210 s
+[control] P4 (original) · original 99.69 · A 71.15 · B 99.85 · C 70.98 · choques 5 · L2 0.06 · pool 0
+[control] P4 tiempo 202.3 s
+
+Matriz R (acoplado) — filas P0..P4, columnas original, A, B, C:
+  P0: 99.84  70.15  99.75  25.75
+  P1: 99.88  72.18  99.80  27.42
+  P2: 99.79  73.18  99.97  20.37
+  P3: 99.73  69.65  99.42  48.08
+  P4: 99.68  69.03  99.27  56.03
+Matriz R (control):
+  P0: 99.84  70.15  99.75  25.75
+  P1: 99.84  74.28  99.85  27.48
+  P2: 99.82  74.77  99.88  29.93
+  P3: 99.72  70.65  99.30  75.88
+  P4: 99.69  71.15  99.85  70.98
+BWT acoplado 1.37 · control -2.69 | FWT acoplado 61.18 · control 64.39
+verificaciones: P0 iguales true · pool ≤ 24 true · total ≤ 48 true · podas ≤ tope true
+tiempo total 2861.8 s
+resumen: <PROYECTO>\evolutivo\resultados\resumen.json
+bitácora: <PROYECTO>\evolutivo\BITACORA.md

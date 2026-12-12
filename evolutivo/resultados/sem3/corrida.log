@@ -1,0 +1,42 @@
+experimento.js · modo COMPLETO · replay SÍ · gen 50 · pob 64 · K 10 (5+5) · dur 60 s
+salida: <PROYECTO>\evolutivo\resultados\sem3
+[acoplado] P0: original 99.84 · A 70.15 · B 99.75 · C 25.75
+[acoplado] P1 (A) · original 99.84 · A 70.15 · B 99.75 · C 25.75 · choques 10 · L2 0.00 · pool 0
+[acoplado] P1 tiempo 323.3 s
+[acoplado] fase de plasticidad → 1 (tasa originales 0.1)
+[acoplado] P2 (B) · original 99.86 · A 72.92 · B 99.58 · C 25.07 · choques 10 · L2 0.02 · pool 0
+[acoplado] P2 tiempo 336.7 s
+[acoplado] fase de plasticidad → 2 (tasa originales 0.25)
+[acoplado] P3 (C) · original 99.82 · A 73.67 · B 99.63 · C 47.35 · choques 5 · L2 0.04 · pool 4
+[acoplado] P3 tiempo 381.7 s
+[acoplado] fase de plasticidad → 3 (tasa originales 0.5)
+[acoplado] P4 (original) · original 99.84 · A 72.02 · B 99.83 · C 61.22 · choques 7 · L2 0.05 · pool 4
+[acoplado] P4 tiempo 383.1 s
+[control] P0: original 99.84 · A 70.15 · B 99.75 · C 25.75
+[control] P1 (A) · original 99.84 · A 74.97 · B 99.85 · C 26.70 · choques 8 · L2 0.03 · pool 0
+[control] P1 tiempo 131.2 s
+[control] P2 (B) · original 99.78 · A 70.72 · B 99.88 · C 23.00 · choques 8 · L2 0.04 · pool 0
+[control] P2 tiempo 135.7 s
+[control] P3 (C) · original 99.78 · A 69.43 · B 99.58 · C 74.63 · choques 5 · L2 0.05 · pool 0
+[control] P3 tiempo 155.5 s
+[control] P4 (original) · original 99.69 · A 71.45 · B 99.22 · C 73.13 · choques 5 · L2 0.05 · pool 0
+[control] P4 tiempo 142.7 s
+
+Matriz R (acoplado) — filas P0..P4, columnas original, A, B, C:
+  P0: 99.84  70.15  99.75  25.75
+  P1: 99.84  70.15  99.75  25.75
+  P2: 99.86  72.92  99.58  25.07
+  P3: 99.82  73.67  99.63  47.35
+  P4: 99.84  72.02  99.83  61.22
+Matriz R (control):
+  P0: 99.84  70.15  99.75  25.75
+  P1: 99.84  74.97  99.85  26.70
+  P2: 99.78  70.72  99.88  23.00
+  P3: 99.78  69.43  99.58  74.63
+  P4: 99.69  71.45  99.22  73.13
+BWT acoplado 5.33 · control -1.89 | FWT acoplado 62.73 · control 62.08
+FWT_vsP0 acoplado -0.23 · control -0.88
+verificaciones: P0 iguales true · pool ≤ 24 true · total ≤ 48 true · podas ≤ tope true
+tiempo total 1993.4 s
+resumen: <PROYECTO>\evolutivo\resultados\sem3\resumen.json
+bitácora: <PROYECTO>\evolutivo\resultados\sem3\BITACORA.md

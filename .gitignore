@@ -1,0 +1,22 @@
+# Salida de reproduce.js y directorios temporales de ejecución
+salida_repro/
+evolutivo/resultados/_repro_tmp_*/
+
+# Dependencias (el proyecto no tiene ninguna, pero npm puede crear la carpeta)
+node_modules/
+
+# Caché de Python y pesos de modelos binarios
+__pycache__/
+*.pyc
+*.pt
+*.pth
+
+# Secretos locales
+.env
+
+# Temporal de trabajo: no forma parte del repo
+_estado_prog.md
+
+# Sistema
+Thumbs.db
+desktop.ini

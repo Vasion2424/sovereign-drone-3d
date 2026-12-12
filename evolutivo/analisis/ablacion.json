@@ -1,0 +1,2409 @@
+{
+  "operacion": "experimento-interno",
+  "tarea": "experimento-interno",
+  "parte": "B · ablación pool / originales (acoplados P1–P4, 4 baterías, 3 condiciones + referencia red.json)",
+  "definiciones": {
+    "completo": "pool cambiado + originales cambiadas (acoplado_Pk)",
+    "pool_anulado": "pool a cero (pesos y sesgos de neuronas 24..47 a 0) + originales cambiadas",
+    "solo_pool": "pool cambiado + originales (W1, b1, W2, b2) congeladas a modelo/red.json",
+    "referencia": "modelo/red.json (pool vacío, originales de red.json)"
+  },
+  "unidades": "pctMedio = % del tiempo a <= 1,5 m del objetivo (media por batería); efectos en puntos porcentuales",
+  "verificacion": {
+    "P1_completo_vs_R_experimento": {
+      "R_experimento": [
+        99.8778,
+        72.1833,
+        99.8,
+        27.4167
+      ],
+      "R_recalculado": [
+        99.8778,
+        72.1833,
+        99.8,
+        27.4167
+      ],
+      "maxDif": 0
+    },
+    "P2_completo_vs_R_experimento": {
+      "R_experimento": [
+        99.7944,
+        73.1833,
+        99.9667,
+        20.3667
+      ],
+      "R_recalculado": [
+        99.7944,
+        73.1833,
+        99.9667,
+        20.3667
+      ],
+      "maxDif": 0
+    },
+    "P3_completo_vs_R_experimento": {
+      "R_experimento": [
+        99.7333,
+        69.65,
+        99.4167,
+        48.0833
+      ],
+      "R_recalculado": [
+        99.7333,
+        69.65,
+        99.4167,
+        48.0833
+      ],
+      "maxDif": 0
+    },
+    "P4_completo_vs_R_experimento": {
+      "R_experimento": [
+        99.6778,
+        69.0333,
+        99.2667,
+        56.0333
+      ],
+      "R_recalculado": [
+        99.6778,
+        69.0333,
+        99.2667,
+        56.0333
+      ],
+      "maxDif": 0
+    },
+    "referencia_vs_R_P0_experimento": {
+      "R_experimento": [
+        99.8389,
+        70.15,
+        99.75,
+        25.75
+      ],
+      "R_recalculado": [
+        99.8389,
+        70.15,
+        99.75,
+        25.75
+      ],
+      "maxDif": 0
+    },
+    "paridadAcciones": {
+      "acoplado_P1": {
+        "decisiones": 33861,
+        "discrepancias": 0
+      },
+      "acoplado_P2": {
+        "decisiones": 34153,
+        "discrepancias": 0
+      },
+      "acoplado_P3": {
+        "decisiones": 34569,
+        "discrepancias": 0
+      },
+      "acoplado_P4": {
+        "decisiones": 35017,
+        "discrepancias": 0
+      },
+      "control_P1": {
+        "decisiones": 33644,
+        "discrepancias": 0
+      },
+      "control_P2": {
+        "decisiones": 34320,
+        "discrepancias": 0
+      },
+      "control_P3": {
+        "decisiones": 35013,
+        "discrepancias": 0
+      },
+      "control_P4": {
+        "decisiones": 35050,
+        "discrepancias": 0
+      },
+      "P1_pool_anulado": {
+        "decisiones": 33960,
+        "discrepancias": 0
+      },
+      "P1_solo_pool": {
+        "decisiones": 33861,
+        "discrepancias": 0
+      },
+      "P2_pool_anulado": {
+        "decisiones": 34367,
+        "discrepancias": 0
+      },
+      "P2_solo_pool": {
+        "decisiones": 33789,
+        "discrepancias": 0
+      },
+      "P3_pool_anulado": {
+        "decisiones": 34475,
+        "discrepancias": 0
+      },
+      "P3_solo_pool": {
+        "decisiones": 33664,
+        "discrepancias": 0
+      },
+      "P4_pool_anulado": {
+        "decisiones": 34884,
+        "discrepancias": 0
+      },
+      "P4_solo_pool": {
+        "decisiones": 34172,
+        "discrepancias": 0
+      },
+      "red": {
+        "decisiones": 33960,
+        "discrepancias": 0
+      }
+    }
+  },
+  "pasadas": {
+    "P1": {
+      "celdas": {
+        "completo": {
+          "original": {
+            "pctMedio": 99.8778,
+            "pctMinimo": 96.3333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1862,
+              0.2281,
+              0.1338,
+              0.2268,
+              0.2251
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              96.33,
+              100,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 72.1833,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0232,
+              0.6406,
+              0.0005,
+              0.1856,
+              0.1501
+            ],
+            "porEscenario": [
+              97.83,
+              30.17,
+              74.33,
+              90.83,
+              5.83,
+              99.83,
+              62.33,
+              100,
+              60.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.8,
+            "pctMinimo": 98.8333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2272,
+              0.2605,
+              0.0713,
+              0.18,
+              0.261
+            ],
+            "porEscenario": [
+              100,
+              100,
+              99.17,
+              100,
+              100,
+              100,
+              98.83,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 27.4167,
+            "pctMinimo": 3.1667,
+            "choques": 3,
+            "salidas": 0,
+            "acciones": [
+              0.0151,
+              0.3419,
+              0.1439,
+              0.2416,
+              0.2575
+            ],
+            "porEscenario": [
+              15,
+              59,
+              3.17,
+              15.83,
+              66.17,
+              18.83,
+              18.17,
+              14.33,
+              5.83,
+              57.83
+            ]
+          }
+        },
+        "pool_anulado": {
+          "original": {
+            "pctMedio": 99.8389,
+            "pctMinimo": 97.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1892,
+              0.2257,
+              0.1316,
+              0.2278,
+              0.2257
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              97.17,
+              98,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 70.15,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0232,
+              0.6408,
+              0.0008,
+              0.1856,
+              0.1496
+            ],
+            "porEscenario": [
+              100,
+              5.83,
+              75.17,
+              91.83,
+              5.83,
+              99.83,
+              62.33,
+              100,
+              60.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.75,
+            "pctMinimo": 98.6667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2175,
+              0.2622,
+              0.0725,
+              0.1837,
+              0.2642
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.67,
+              100,
+              100,
+              100,
+              98.83,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 25.75,
+            "pctMinimo": 3.1667,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0134,
+              0.3396,
+              0.1452,
+              0.2467,
+              0.2551
+            ],
+            "porEscenario": [
+              15,
+              50.33,
+              3.17,
+              12,
+              65.5,
+              18,
+              18.17,
+              8.5,
+              12.5,
+              54.33
+            ]
+          }
+        },
+        "solo_pool": {
+          "original": {
+            "pctMedio": 99.8778,
+            "pctMinimo": 96.3333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1862,
+              0.2281,
+              0.1338,
+              0.2268,
+              0.2251
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              96.33,
+              100,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 72.1833,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0232,
+              0.6406,
+              0.0005,
+              0.1856,
+              0.1501
+            ],
+            "porEscenario": [
+              97.83,
+              30.17,
+              74.33,
+              90.83,
+              5.83,
+              99.83,
+              62.33,
+              100,
+              60.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.8,
+            "pctMinimo": 98.8333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2272,
+              0.2605,
+              0.0713,
+              0.18,
+              0.261
+            ],
+            "porEscenario": [
+              100,
+              100,
+              99.17,
+              100,
+              100,
+              100,
+              98.83,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 27.4167,
+            "pctMinimo": 3.1667,
+            "choques": 3,
+            "salidas": 0,
+            "acciones": [
+              0.0151,
+              0.3419,
+              0.1439,
+              0.2416,
+              0.2575
+            ],
+            "porEscenario": [
+              15,
+              59,
+              3.17,
+              15.83,
+              66.17,
+              18.83,
+              18.17,
+              14.33,
+              5.83,
+              57.83
+            ]
+          }
+        },
+        "referencia": {
+          "original": {
+            "pctMedio": 99.8389,
+            "pctMinimo": 97.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1892,
+              0.2257,
+              0.1316,
+              0.2278,
+              0.2257
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              97.17,
+              98,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 70.15,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0232,
+              0.6408,
+              0.0008,
+              0.1856,
+              0.1496
+            ],
+            "porEscenario": [
+              100,
+              5.83,
+              75.17,
+              91.83,
+              5.83,
+              99.83,
+              62.33,
+              100,
+              60.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.75,
+            "pctMinimo": 98.6667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2175,
+              0.2622,
+              0.0725,
+              0.1837,
+              0.2642
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.67,
+              100,
+              100,
+              100,
+              98.83,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 25.75,
+            "pctMinimo": 3.1667,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0134,
+              0.3396,
+              0.1452,
+              0.2467,
+              0.2551
+            ],
+            "porEscenario": [
+              15,
+              50.33,
+              3.17,
+              12,
+              65.5,
+              18,
+              18.17,
+              8.5,
+              12.5,
+              54.33
+            ]
+          }
+        }
+      },
+      "efectos": {
+        "original": {
+          "completo": 99.8778,
+          "pool_anulado": 99.8389,
+          "solo_pool": 99.8778,
+          "referencia": 99.8389,
+          "aporte_pool_dado_originales_cambiadas": 0.0389,
+          "aporte_pool_dado_originales_red": 0.0389,
+          "aporte_originales_dado_pool": 0,
+          "aporte_originales_sin_pool": 0,
+          "interaccion": 0,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 0,
+            "solo_pool": 0,
+            "referencia": 0
+          }
+        },
+        "A": {
+          "completo": 72.1833,
+          "pool_anulado": 70.15,
+          "solo_pool": 72.1833,
+          "referencia": 70.15,
+          "aporte_pool_dado_originales_cambiadas": 2.0333,
+          "aporte_pool_dado_originales_red": 2.0333,
+          "aporte_originales_dado_pool": 0,
+          "aporte_originales_sin_pool": 0,
+          "interaccion": 0,
+          "choques": {
+            "completo": 5,
+            "pool_anulado": 5,
+            "solo_pool": 5,
+            "referencia": 5
+          }
+        },
+        "B": {
+          "completo": 99.8,
+          "pool_anulado": 99.75,
+          "solo_pool": 99.8,
+          "referencia": 99.75,
+          "aporte_pool_dado_originales_cambiadas": 0.05,
+          "aporte_pool_dado_originales_red": 0.05,
+          "aporte_originales_dado_pool": 0,
+          "aporte_originales_sin_pool": 0,
+          "interaccion": 0,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 0,
+            "solo_pool": 0,
+            "referencia": 0
+          }
+        },
+        "C": {
+          "completo": 27.4167,
+          "pool_anulado": 25.75,
+          "solo_pool": 27.4167,
+          "referencia": 25.75,
+          "aporte_pool_dado_originales_cambiadas": 1.6667,
+          "aporte_pool_dado_originales_red": 1.6667,
+          "aporte_originales_dado_pool": 0,
+          "aporte_originales_sin_pool": 0,
+          "interaccion": 0,
+          "choques": {
+            "completo": 3,
+            "pool_anulado": 5,
+            "solo_pool": 3,
+            "referencia": 5
+          }
+        }
+      }
+    },
+    "P2": {
+      "celdas": {
+        "completo": {
+          "original": {
+            "pctMedio": 99.7944,
+            "pctMinimo": 95.5,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1447,
+              0.3114,
+              0.2173,
+              0.1642,
+              0.1624
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              95.5,
+              98.33,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 73.1833,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0526,
+              0.6442,
+              0.005,
+              0.1683,
+              0.1298
+            ],
+            "porEscenario": [
+              100,
+              40,
+              71.83,
+              91.5,
+              5.83,
+              90.33,
+              62.83,
+              100,
+              69.5,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.9667,
+            "pctMinimo": 99.6667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1643,
+              0.3435,
+              0.1472,
+              0.132,
+              0.213
+            ],
+            "porEscenario": [
+              100,
+              100,
+              99.67,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 20.3667,
+            "pctMinimo": 3.8333,
+            "choques": 2,
+            "salidas": 0,
+            "acciones": [
+              0.0163,
+              0.3776,
+              0.1692,
+              0.2138,
+              0.223
+            ],
+            "porEscenario": [
+              24,
+              27.83,
+              3.83,
+              9.17,
+              30.83,
+              17.17,
+              15.67,
+              5.67,
+              23.67,
+              45.83
+            ]
+          }
+        },
+        "pool_anulado": {
+          "original": {
+            "pctMedio": 99.8389,
+            "pctMinimo": 96.8333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1417,
+              0.3117,
+              0.2178,
+              0.1652,
+              0.1636
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              96.83,
+              98.33,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 73.3167,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.056,
+              0.6415,
+              0.0044,
+              0.169,
+              0.1291
+            ],
+            "porEscenario": [
+              97.83,
+              38,
+              67.83,
+              91,
+              5.83,
+              100,
+              63,
+              100,
+              69.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.9,
+            "pctMinimo": 99,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1607,
+              0.3465,
+              0.1497,
+              0.1308,
+              0.2123
+            ],
+            "porEscenario": [
+              100,
+              100,
+              99,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 21.9167,
+            "pctMinimo": 3.8333,
+            "choques": 3,
+            "salidas": 0,
+            "acciones": [
+              0.0147,
+              0.3701,
+              0.1609,
+              0.2214,
+              0.2329
+            ],
+            "porEscenario": [
+              23.17,
+              39.83,
+              3.83,
+              14.33,
+              35.5,
+              6.17,
+              15.33,
+              18.67,
+              26.33,
+              36
+            ]
+          }
+        },
+        "solo_pool": {
+          "original": {
+            "pctMedio": 99.8,
+            "pctMinimo": 96.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1902,
+              0.2242,
+              0.1302,
+              0.2286,
+              0.2268
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              96.17,
+              97.83,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 70.15,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.024,
+              0.6394,
+              0.0007,
+              0.185,
+              0.1509
+            ],
+            "porEscenario": [
+              100,
+              29.83,
+              66.33,
+              91.83,
+              5.83,
+              100,
+              62.33,
+              100,
+              45.33,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.8333,
+            "pctMinimo": 98.5,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.219,
+              0.2595,
+              0.0703,
+              0.1845,
+              0.2667
+            ],
+            "porEscenario": [
+              100,
+              100,
+              99.83,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              98.5
+            ]
+          },
+          "C": {
+            "pctMedio": 24.0667,
+            "pctMinimo": 3.1667,
+            "choques": 4,
+            "salidas": 0,
+            "acciones": [
+              0.0149,
+              0.3482,
+              0.1531,
+              0.2382,
+              0.2455
+            ],
+            "porEscenario": [
+              15,
+              57.33,
+              3.17,
+              12.17,
+              52.5,
+              11.33,
+              7,
+              14.33,
+              10.5,
+              57.33
+            ]
+          }
+        },
+        "referencia": {
+          "original": {
+            "pctMedio": 99.8389,
+            "pctMinimo": 97.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1892,
+              0.2257,
+              0.1316,
+              0.2278,
+              0.2257
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              97.17,
+              98,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 70.15,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0232,
+              0.6408,
+              0.0008,
+              0.1856,
+              0.1496
+            ],
+            "porEscenario": [
+              100,
+              5.83,
+              75.17,
+              91.83,
+              5.83,
+              99.83,
+              62.33,
+              100,
+              60.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.75,
+            "pctMinimo": 98.6667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2175,
+              0.2622,
+              0.0725,
+              0.1837,
+              0.2642
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.67,
+              100,
+              100,
+              100,
+              98.83,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 25.75,
+            "pctMinimo": 3.1667,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0134,
+              0.3396,
+              0.1452,
+              0.2467,
+              0.2551
+            ],
+            "porEscenario": [
+              15,
+              50.33,
+              3.17,
+              12,
+              65.5,
+              18,
+              18.17,
+              8.5,
+              12.5,
+              54.33
+            ]
+          }
+        }
+      },
+      "efectos": {
+        "original": {
+          "completo": 99.7944,
+          "pool_anulado": 99.8389,
+          "solo_pool": 99.8,
+          "referencia": 99.8389,
+          "aporte_pool_dado_originales_cambiadas": -0.0445,
+          "aporte_pool_dado_originales_red": -0.0389,
+          "aporte_originales_dado_pool": -0.0056,
+          "aporte_originales_sin_pool": 0,
+          "interaccion": -0.0056,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 0,
+            "solo_pool": 0,
+            "referencia": 0
+          }
+        },
+        "A": {
+          "completo": 73.1833,
+          "pool_anulado": 73.3167,
+          "solo_pool": 70.15,
+          "referencia": 70.15,
+          "aporte_pool_dado_originales_cambiadas": -0.1334,
+          "aporte_pool_dado_originales_red": 0,
+          "aporte_originales_dado_pool": 3.0333,
+          "aporte_originales_sin_pool": 3.1667,
+          "interaccion": -0.1334,
+          "choques": {
+            "completo": 5,
+            "pool_anulado": 5,
+            "solo_pool": 5,
+            "referencia": 5
+          }
+        },
+        "B": {
+          "completo": 99.9667,
+          "pool_anulado": 99.9,
+          "solo_pool": 99.8333,
+          "referencia": 99.75,
+          "aporte_pool_dado_originales_cambiadas": 0.0667,
+          "aporte_pool_dado_originales_red": 0.0833,
+          "aporte_originales_dado_pool": 0.1334,
+          "aporte_originales_sin_pool": 0.15,
+          "interaccion": -0.0166,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 0,
+            "solo_pool": 0,
+            "referencia": 0
+          }
+        },
+        "C": {
+          "completo": 20.3667,
+          "pool_anulado": 21.9167,
+          "solo_pool": 24.0667,
+          "referencia": 25.75,
+          "aporte_pool_dado_originales_cambiadas": -1.55,
+          "aporte_pool_dado_originales_red": -1.6833,
+          "aporte_originales_dado_pool": -3.7,
+          "aporte_originales_sin_pool": -3.8333,
+          "interaccion": 0.1333,
+          "choques": {
+            "completo": 2,
+            "pool_anulado": 3,
+            "solo_pool": 4,
+            "referencia": 5
+          }
+        }
+      }
+    },
+    "P3": {
+      "celdas": {
+        "completo": {
+          "original": {
+            "pctMedio": 99.7333,
+            "pctMinimo": 97,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2197,
+              0.2594,
+              0.1652,
+              0.1787,
+              0.1771
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              99.67,
+              98.33,
+              100,
+              100,
+              100,
+              100,
+              97,
+              97,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 69.65,
+            "pctMinimo": 3.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0499,
+              0.6442,
+              0.0024,
+              0.1681,
+              0.1354
+            ],
+            "porEscenario": [
+              96.83,
+              26.83,
+              74.83,
+              92.83,
+              3.83,
+              83.67,
+              52.83,
+              100,
+              66,
+              98.83
+            ]
+          },
+          "B": {
+            "pctMedio": 99.4167,
+            "pctMinimo": 97.3333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.151,
+              0.3272,
+              0.1353,
+              0.1533,
+              0.2332
+            ],
+            "porEscenario": [
+              100,
+              100,
+              99.33,
+              100,
+              100,
+              100,
+              97.33,
+              100,
+              100,
+              97.5
+            ]
+          },
+          "C": {
+            "pctMedio": 48.0833,
+            "pctMinimo": 4.3333,
+            "choques": 1,
+            "salidas": 0,
+            "acciones": [
+              0.0303,
+              0.3323,
+              0.1186,
+              0.2451,
+              0.2737
+            ],
+            "porEscenario": [
+              59.5,
+              55.17,
+              4.33,
+              40.5,
+              79.5,
+              44.67,
+              30.17,
+              59.33,
+              37.17,
+              70.5
+            ]
+          }
+        },
+        "pool_anulado": {
+          "original": {
+            "pctMedio": 99.7389,
+            "pctMinimo": 95.8333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2201,
+              0.2603,
+              0.1661,
+              0.1776,
+              0.1759
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              95.83,
+              96.33,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 69.05,
+            "pctMinimo": 4,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0412,
+              0.6439,
+              0.0039,
+              0.1726,
+              0.1384
+            ],
+            "porEscenario": [
+              96.67,
+              27.17,
+              62,
+              91.17,
+              4,
+              100,
+              46.83,
+              100,
+              66.33,
+              96.33
+            ]
+          },
+          "B": {
+            "pctMedio": 99.0667,
+            "pctMinimo": 95.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.153,
+              0.3288,
+              0.1362,
+              0.1507,
+              0.2313
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.67,
+              100,
+              100,
+              100,
+              96.83,
+              100,
+              100,
+              95.17
+            ]
+          },
+          "C": {
+            "pctMedio": 51.4,
+            "pctMinimo": 6.1667,
+            "choques": 1,
+            "salidas": 0,
+            "acciones": [
+              0.0288,
+              0.3358,
+              0.1178,
+              0.2517,
+              0.2659
+            ],
+            "porEscenario": [
+              38.17,
+              80.17,
+              6.17,
+              53,
+              79.17,
+              58.67,
+              35.17,
+              69.33,
+              37,
+              57.17
+            ]
+          }
+        },
+        "solo_pool": {
+          "original": {
+            "pctMedio": 99.8278,
+            "pctMinimo": 97.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1949,
+              0.2228,
+              0.1287,
+              0.2277,
+              0.2259
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              97.17,
+              97.67,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 71.4167,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0257,
+              0.6407,
+              0.0005,
+              0.1831,
+              0.15
+            ],
+            "porEscenario": [
+              97.83,
+              28.83,
+              66.33,
+              92,
+              5.83,
+              100,
+              53.33,
+              100,
+              70,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.6667,
+            "pctMinimo": 98.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2192,
+              0.2557,
+              0.0682,
+              0.1877,
+              0.2693
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              98.5,
+              100,
+              100,
+              98.17
+            ]
+          },
+          "C": {
+            "pctMedio": 22.6833,
+            "pctMinimo": 3.1667,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0138,
+              0.3445,
+              0.1554,
+              0.2375,
+              0.2488
+            ],
+            "porEscenario": [
+              10.67,
+              45.33,
+              3.17,
+              17.83,
+              45.67,
+              4.33,
+              12.33,
+              7,
+              15.83,
+              64.67
+            ]
+          }
+        },
+        "referencia": {
+          "original": {
+            "pctMedio": 99.8389,
+            "pctMinimo": 97.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1892,
+              0.2257,
+              0.1316,
+              0.2278,
+              0.2257
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              97.17,
+              98,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 70.15,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0232,
+              0.6408,
+              0.0008,
+              0.1856,
+              0.1496
+            ],
+            "porEscenario": [
+              100,
+              5.83,
+              75.17,
+              91.83,
+              5.83,
+              99.83,
+              62.33,
+              100,
+              60.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.75,
+            "pctMinimo": 98.6667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2175,
+              0.2622,
+              0.0725,
+              0.1837,
+              0.2642
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.67,
+              100,
+              100,
+              100,
+              98.83,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 25.75,
+            "pctMinimo": 3.1667,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0134,
+              0.3396,
+              0.1452,
+              0.2467,
+              0.2551
+            ],
+            "porEscenario": [
+              15,
+              50.33,
+              3.17,
+              12,
+              65.5,
+              18,
+              18.17,
+              8.5,
+              12.5,
+              54.33
+            ]
+          }
+        }
+      },
+      "efectos": {
+        "original": {
+          "completo": 99.7333,
+          "pool_anulado": 99.7389,
+          "solo_pool": 99.8278,
+          "referencia": 99.8389,
+          "aporte_pool_dado_originales_cambiadas": -0.0056,
+          "aporte_pool_dado_originales_red": -0.0111,
+          "aporte_originales_dado_pool": -0.0945,
+          "aporte_originales_sin_pool": -0.1,
+          "interaccion": 0.0055,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 0,
+            "solo_pool": 0,
+            "referencia": 0
+          }
+        },
+        "A": {
+          "completo": 69.65,
+          "pool_anulado": 69.05,
+          "solo_pool": 71.4167,
+          "referencia": 70.15,
+          "aporte_pool_dado_originales_cambiadas": 0.6,
+          "aporte_pool_dado_originales_red": 1.2667,
+          "aporte_originales_dado_pool": -1.7667,
+          "aporte_originales_sin_pool": -1.1,
+          "interaccion": -0.6667,
+          "choques": {
+            "completo": 5,
+            "pool_anulado": 5,
+            "solo_pool": 5,
+            "referencia": 5
+          }
+        },
+        "B": {
+          "completo": 99.4167,
+          "pool_anulado": 99.0667,
+          "solo_pool": 99.6667,
+          "referencia": 99.75,
+          "aporte_pool_dado_originales_cambiadas": 0.35,
+          "aporte_pool_dado_originales_red": -0.0833,
+          "aporte_originales_dado_pool": -0.25,
+          "aporte_originales_sin_pool": -0.6833,
+          "interaccion": 0.4333,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 0,
+            "solo_pool": 0,
+            "referencia": 0
+          }
+        },
+        "C": {
+          "completo": 48.0833,
+          "pool_anulado": 51.4,
+          "solo_pool": 22.6833,
+          "referencia": 25.75,
+          "aporte_pool_dado_originales_cambiadas": -3.3167,
+          "aporte_pool_dado_originales_red": -3.0667,
+          "aporte_originales_dado_pool": 25.4,
+          "aporte_originales_sin_pool": 25.65,
+          "interaccion": -0.25,
+          "choques": {
+            "completo": 1,
+            "pool_anulado": 1,
+            "solo_pool": 5,
+            "referencia": 5
+          }
+        }
+      }
+    },
+    "P4": {
+      "celdas": {
+        "completo": {
+          "original": {
+            "pctMedio": 99.6778,
+            "pctMinimo": 95.6667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1863,
+              0.2773,
+              0.1833,
+              0.1773,
+              0.1758
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              98,
+              100,
+              100,
+              100,
+              100,
+              95.67,
+              96.67,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 69.0333,
+            "pctMinimo": 4.3333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0502,
+              0.6428,
+              0.0007,
+              0.1693,
+              0.137
+            ],
+            "porEscenario": [
+              96.17,
+              29,
+              68.17,
+              90.5,
+              4.33,
+              91,
+              45,
+              98,
+              72.17,
+              96
+            ]
+          },
+          "B": {
+            "pctMedio": 99.2667,
+            "pctMinimo": 96.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1203,
+              0.3312,
+              0.1417,
+              0.1633,
+              0.2435
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.67,
+              100,
+              100,
+              100,
+              96.17,
+              100,
+              100,
+              97.83
+            ]
+          },
+          "C": {
+            "pctMedio": 56.0333,
+            "pctMinimo": 19.8333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.0483,
+              0.3335,
+              0.1072,
+              0.2393,
+              0.2717
+            ],
+            "porEscenario": [
+              61.33,
+              67.83,
+              19.83,
+              56,
+              73,
+              60,
+              55.33,
+              73,
+              28.5,
+              65.5
+            ]
+          }
+        },
+        "pool_anulado": {
+          "original": {
+            "pctMedio": 99.7333,
+            "pctMinimo": 96.6667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1882,
+              0.2789,
+              0.1846,
+              0.175,
+              0.1733
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              98.33,
+              100,
+              100,
+              100,
+              100,
+              97,
+              96.67,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 69.0167,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0418,
+              0.6436,
+              0.0011,
+              0.1728,
+              0.1408
+            ],
+            "porEscenario": [
+              99,
+              36.83,
+              68.33,
+              91.67,
+              5.83,
+              91,
+              45.67,
+              100,
+              57,
+              94.83
+            ]
+          },
+          "B": {
+            "pctMedio": 99.6667,
+            "pctMinimo": 98,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1145,
+              0.3395,
+              0.1493,
+              0.1582,
+              0.2385
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.67,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              98
+            ]
+          },
+          "C": {
+            "pctMedio": 61.4,
+            "pctMinimo": 14.6667,
+            "choques": 1,
+            "salidas": 0,
+            "acciones": [
+              0.047,
+              0.3356,
+              0.1114,
+              0.2357,
+              0.2703
+            ],
+            "porEscenario": [
+              67.17,
+              73.83,
+              14.67,
+              59.33,
+              81.83,
+              81.33,
+              54.67,
+              76,
+              31.17,
+              74
+            ]
+          }
+        },
+        "solo_pool": {
+          "original": {
+            "pctMedio": 99.8389,
+            "pctMinimo": 97.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2014,
+              0.2196,
+              0.1253,
+              0.2277,
+              0.2259
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              97.17,
+              98,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 69.3,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0241,
+              0.64,
+              0.0005,
+              0.1842,
+              0.1512
+            ],
+            "porEscenario": [
+              100,
+              27.17,
+              67.33,
+              91.83,
+              5.83,
+              99.83,
+              53.33,
+              100,
+              47.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.7167,
+            "pctMinimo": 98.3333,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2308,
+              0.2547,
+              0.0675,
+              0.183,
+              0.264
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.83,
+              100,
+              100,
+              100,
+              98.33,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 26.6167,
+            "pctMinimo": 3.1667,
+            "choques": 3,
+            "salidas": 0,
+            "acciones": [
+              0.0146,
+              0.3528,
+              0.1482,
+              0.2388,
+              0.2457
+            ],
+            "porEscenario": [
+              33.5,
+              48.33,
+              3.17,
+              8.67,
+              45.67,
+              18.33,
+              18.5,
+              7.83,
+              18.67,
+              63.5
+            ]
+          }
+        },
+        "referencia": {
+          "original": {
+            "pctMedio": 99.8389,
+            "pctMinimo": 97.1667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.1892,
+              0.2257,
+              0.1316,
+              0.2278,
+              0.2257
+            ],
+            "porEscenario": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              97.17,
+              98,
+              100
+            ]
+          },
+          "A": {
+            "pctMedio": 70.15,
+            "pctMinimo": 5.8333,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0232,
+              0.6408,
+              0.0008,
+              0.1856,
+              0.1496
+            ],
+            "porEscenario": [
+              100,
+              5.83,
+              75.17,
+              91.83,
+              5.83,
+              99.83,
+              62.33,
+              100,
+              60.67,
+              100
+            ]
+          },
+          "B": {
+            "pctMedio": 99.75,
+            "pctMinimo": 98.6667,
+            "choques": 0,
+            "salidas": 0,
+            "acciones": [
+              0.2175,
+              0.2622,
+              0.0725,
+              0.1837,
+              0.2642
+            ],
+            "porEscenario": [
+              100,
+              100,
+              98.67,
+              100,
+              100,
+              100,
+              98.83,
+              100,
+              100,
+              100
+            ]
+          },
+          "C": {
+            "pctMedio": 25.75,
+            "pctMinimo": 3.1667,
+            "choques": 5,
+            "salidas": 0,
+            "acciones": [
+              0.0134,
+              0.3396,
+              0.1452,
+              0.2467,
+              0.2551
+            ],
+            "porEscenario": [
+              15,
+              50.33,
+              3.17,
+              12,
+              65.5,
+              18,
+              18.17,
+              8.5,
+              12.5,
+              54.33
+            ]
+          }
+        }
+      },
+      "efectos": {
+        "original": {
+          "completo": 99.6778,
+          "pool_anulado": 99.7333,
+          "solo_pool": 99.8389,
+          "referencia": 99.8389,
+          "aporte_pool_dado_originales_cambiadas": -0.0555,
+          "aporte_pool_dado_originales_red": 0,
+          "aporte_originales_dado_pool": -0.1611,
+          "aporte_originales_sin_pool": -0.1056,
+          "interaccion": -0.0555,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 0,
+            "solo_pool": 0,
+            "referencia": 0
+          }
+        },
+        "A": {
+          "completo": 69.0333,
+          "pool_anulado": 69.0167,
+          "solo_pool": 69.3,
+          "referencia": 70.15,
+          "aporte_pool_dado_originales_cambiadas": 0.0166,
+          "aporte_pool_dado_originales_red": -0.85,
+          "aporte_originales_dado_pool": -0.2667,
+          "aporte_originales_sin_pool": -1.1333,
+          "interaccion": 0.8666,
+          "choques": {
+            "completo": 5,
+            "pool_anulado": 5,
+            "solo_pool": 5,
+            "referencia": 5
+          }
+        },
+        "B": {
+          "completo": 99.2667,
+          "pool_anulado": 99.6667,
+          "solo_pool": 99.7167,
+          "referencia": 99.75,
+          "aporte_pool_dado_originales_cambiadas": -0.4,
+          "aporte_pool_dado_originales_red": -0.0333,
+          "aporte_originales_dado_pool": -0.45,
+          "aporte_originales_sin_pool": -0.0833,
+          "interaccion": -0.3667,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 0,
+            "solo_pool": 0,
+            "referencia": 0
+          }
+        },
+        "C": {
+          "completo": 56.0333,
+          "pool_anulado": 61.4,
+          "solo_pool": 26.6167,
+          "referencia": 25.75,
+          "aporte_pool_dado_originales_cambiadas": -5.3667,
+          "aporte_pool_dado_originales_red": 0.8667,
+          "aporte_originales_dado_pool": 29.4166,
+          "aporte_originales_sin_pool": 35.65,
+          "interaccion": -6.2334,
+          "choques": {
+            "completo": 0,
+            "pool_anulado": 1,
+            "solo_pool": 3,
+            "referencia": 5
+          }
+        }
+      }
+    }
+  }
+}

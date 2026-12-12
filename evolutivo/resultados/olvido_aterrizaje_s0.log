@@ -1,0 +1,30 @@
+olvido_aterrizaje.js · objetivo de observación original (10 m) · modo RÁPIDO · pasadas 5 · gen 40 · pob 16 · lr 0.02 · K 4 · dur 30 s · semilla +0 · sin replay
+salida: <PROYECTO>\evolutivo\resultados\olvido_aterrizaje_s0
+[acoplado] P0: R original 99.81 · R aterrizaje 0.17
+[acoplado] L1: R original 99.77 (olvido 0.04 pp) · R aterrizaje 0.17 · contactos 0/10 · choques 0 · L2 0.00 · pool 12
+[acoplado] fase de plasticidad → 1 (tasa originales 0.1)
+[acoplado] L2: R original 99.77 (olvido 0.04 pp) · R aterrizaje 5.13 · contactos 0/10 · choques 0 · L2 0.03 · pool 20
+[acoplado] fase de plasticidad → 2 (tasa originales 0.25)
+[acoplado] L3: R original 99.76 (olvido 0.06 pp) · R aterrizaje 6.00 · contactos 0/10 · choques 0 · L2 0.04 · pool 24
+[acoplado] fase de plasticidad → 3 (tasa originales 0.5)
+[acoplado] L4: R original 99.74 (olvido 0.07 pp) · R aterrizaje 7.23 · contactos 0/10 · choques 0 · L2 0.04 · pool 24
+[acoplado] fase de plasticidad → 3 (tasa originales 0.5)
+[acoplado] L5: R original 99.54 (olvido 0.27 pp) · R aterrizaje 8.53 · contactos 0/10 · choques 0 · L2 0.05 · pool 24
+[control] P0: R original 99.81 · R aterrizaje 0.17
+[control] L1: R original 99.67 (olvido 0.14 pp) · R aterrizaje 5.57 · contactos 0/10 · choques 0 · L2 0.02 · pool 0
+[control] L2: R original 99.56 (olvido 0.26 pp) · R aterrizaje 8.43 · contactos 0/10 · choques 0 · L2 0.03 · pool 0
+[control] L3: R original 98.12 (olvido 1.69 pp) · R aterrizaje 10.90 · contactos 0/10 · choques 0 · L2 0.04 · pool 0
+[control] L4: R original 84.18 (olvido 15.63 pp) · R aterrizaje 14.63 · contactos 0/10 · choques 0 · L2 0.05 · pool 0
+[control] L5: R original 74.64 (olvido 25.17 pp) · R aterrizaje 17.83 · contactos 0/10 · choques 0 · L2 0.06 · pool 0
+
+R original y aterrizaje (acoplado / control):
+  P0: orig 99.81 / 99.81 · aterr 0.17 / 0.17
+  P1: orig 99.77 / 99.67 · aterr 0.17 / 5.57 · olvido orig 0.04 / 0.14 pp
+  P2: orig 99.77 / 99.56 · aterr 5.13 / 8.43 · olvido orig 0.04 / 0.26 pp
+  P3: orig 99.76 / 98.12 · aterr 6.00 / 10.90 · olvido orig 0.06 / 1.69 pp
+  P4: orig 99.74 / 84.18 · aterr 7.23 / 14.63 · olvido orig 0.07 / 15.63 pp
+  P5: orig 99.54 / 74.64 · aterr 8.53 / 17.83 · olvido orig 0.27 / 25.17 pp
+confirmación del olvido (control, P5): 25.17 pp → CUMPLE (≥ 10)
+verificaciones: P0 iguales true · pool ≤ 24 true · total ≤ 48 true
+tiempo total 249.3 s
+resumen: <PROYECTO>\evolutivo\resultados\olvido_aterrizaje_s0\resumen.json

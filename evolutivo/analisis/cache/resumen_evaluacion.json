@@ -1,0 +1,226 @@
+{
+  "configuraciones": [
+    {
+      "nombre": "red",
+      "R": [
+        99.8389,
+        70.15,
+        99.75,
+        25.75
+      ],
+      "paridad": {
+        "decisiones": 33960,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "acoplado_P1",
+      "R": [
+        99.8778,
+        72.1833,
+        99.8,
+        27.4167
+      ],
+      "paridad": {
+        "decisiones": 33861,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "control_P1",
+      "R": [
+        99.8444,
+        74.2833,
+        99.85,
+        27.4833
+      ],
+      "paridad": {
+        "decisiones": 33644,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "P1_pool_anulado",
+      "R": [
+        99.8389,
+        70.15,
+        99.75,
+        25.75
+      ],
+      "paridad": {
+        "decisiones": 33960,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "P1_solo_pool",
+      "R": [
+        99.8778,
+        72.1833,
+        99.8,
+        27.4167
+      ],
+      "paridad": {
+        "decisiones": 33861,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "acoplado_P2",
+      "R": [
+        99.7944,
+        73.1833,
+        99.9667,
+        20.3667
+      ],
+      "paridad": {
+        "decisiones": 34153,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "control_P2",
+      "R": [
+        99.8222,
+        74.7667,
+        99.8833,
+        29.9333
+      ],
+      "paridad": {
+        "decisiones": 34320,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "P2_pool_anulado",
+      "R": [
+        99.8389,
+        73.3167,
+        99.9,
+        21.9167
+      ],
+      "paridad": {
+        "decisiones": 34367,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "P2_solo_pool",
+      "R": [
+        99.8,
+        70.15,
+        99.8333,
+        24.0667
+      ],
+      "paridad": {
+        "decisiones": 33789,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "acoplado_P3",
+      "R": [
+        99.7333,
+        69.65,
+        99.4167,
+        48.0833
+      ],
+      "paridad": {
+        "decisiones": 34569,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "control_P3",
+      "R": [
+        99.7167,
+        70.65,
+        99.3,
+        75.8833
+      ],
+      "paridad": {
+        "decisiones": 35013,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "P3_pool_anulado",
+      "R": [
+        99.7389,
+        69.05,
+        99.0667,
+        51.4
+      ],
+      "paridad": {
+        "decisiones": 34475,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "P3_solo_pool",
+      "R": [
+        99.8278,
+        71.4167,
+        99.6667,
+        22.6833
+      ],
+      "paridad": {
+        "decisiones": 33664,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "acoplado_P4",
+      "R": [
+        99.6778,
+        69.0333,
+        99.2667,
+        56.0333
+      ],
+      "paridad": {
+        "decisiones": 35017,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "control_P4",
+      "R": [
+        99.6944,
+        71.15,
+        99.85,
+        70.9833
+      ],
+      "paridad": {
+        "decisiones": 35050,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "P4_pool_anulado",
+      "R": [
+        99.7333,
+        69.0167,
+        99.6667,
+        61.4
+      ],
+      "paridad": {
+        "decisiones": 34884,
+        "discrepancias": 0
+      }
+    },
+    {
+      "nombre": "P4_solo_pool",
+      "R": [
+        99.8389,
+        69.3,
+        99.7167,
+        26.6167
+      ],
+      "paridad": {
+        "decisiones": 34172,
+        "discrepancias": 0
+      }
+    }
+  ],
+  "segundos": 39.126
+}

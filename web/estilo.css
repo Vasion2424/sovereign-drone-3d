@@ -1,0 +1,264 @@
+/* estilo.css — tema oscuro del simulador de dron. Contraste WCAG AA (texto ≥ 4,5:1). */
+
+:root {
+  color-scheme: dark;
+  --fondo: #0d1016;
+  --panel: #161b24;
+  --panel-2: #1d2430;
+  --borde: #3a4558;
+  --texto: #eef2f7;        /* sobre --panel ≈ 16:1 */
+  --suave: #b8c3d1;        /* sobre --panel ≈ 9:1 */
+  --acento: #6cc0ff;       /* fondo de botón activo; texto oscuro encima ≈ 9:1 */
+  --acento-texto: #06121c;
+  --ok: #86e6a8;           /* sobre --panel ≈ 10:1 */
+  --malo: #ff9a9a;         /* sobre --panel ≈ 8:1 */
+  --aviso: #ffd672;
+  --foco: #ffd672;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 2px;
+}
+
+.saltar {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 10;
+  background: var(--aviso);
+  color: #000;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+.saltar:focus { left: 8px; }
+
+/* ---- Cabecera ---- */
+.cabecera {
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--borde);
+}
+.cabecera h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+.sub {
+  margin: 4px 0 0;
+  color: var(--suave);
+  font-size: 0.9rem;
+}
+
+/* ---- Disposición ---- */
+.principal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+.zona-escena {
+  position: relative;
+  min-height: 55vh;
+}
+.escena {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: #070a0f;
+}
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.panel:focus { outline: none; }
+
+@media (min-width: 900px) {
+  .principal {
+    grid-template-columns: minmax(0, 1fr) 340px;
+    height: calc(100vh - 84px);
+    min-height: 520px;
+  }
+  .zona-escena { min-height: 0; height: 100%; }
+  .panel { overflow-y: auto; height: 100%; }
+}
+
+/* ---- Bloques del panel ---- */
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+.panel h3 {
+  margin: 12px 0 6px;
+  font-size: 0.95rem;
+  color: var(--suave);
+}
+.bloque {
+  border-top: 1px solid var(--borde);
+  padding: 12px 0;
+}
+.bloque:first-of-type { border-top: 0; padding-top: 0; }
+
+label,
+.etiqueta {
+  display: block;
+  margin: 8px 0 4px;
+  color: var(--suave);
+  font-size: 0.9rem;
+}
+
+select,
+button {
+  font: inherit;
+  min-height: 40px;
+}
+
+select {
+  width: 100%;
+  padding: 6px 8px;
+  background: var(--panel-2);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+}
+
+button {
+  padding: 8px 12px;
+  background: var(--panel-2);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--acento); }
+button[aria-pressed="true"] {
+  background: var(--acento);
+  color: var(--acento-texto);
+  border-color: var(--acento);
+  font-weight: 600;
+}
+button:disabled,
+select:disabled,
+input:disabled + label {
+  cursor: not-allowed;
+  color: #8a94a6;   /* elementos deshabilitados: WCAG exime de contraste; se mantiene legible */
+}
+
+.fila-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.fila-check label { margin: 0; color: var(--texto); }
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--acento);
+}
+
+.botones,
+.velocidad {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.botones { margin-bottom: 10px; }
+.botones button { flex: 1 1 110px; }
+.velocidad .etiqueta { margin: 0 6px 0 0; }
+
+/* ---- HUD ---- */
+.hud {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 12px;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.hud dt { color: var(--suave); }
+.hud dd { margin: 0; text-align: right; font-weight: 600; }
+.hud dd.bueno { color: var(--ok); }
+.hud dd.malo { color: var(--malo); }
+
+.fantasma {
+  margin-top: 12px;
+  padding: 8px 10px;
+  background: var(--panel-2);
+  border-radius: 6px;
+}
+
+.mensaje {
+  min-height: 1.4em;
+  margin: 10px 0 0;
+  color: var(--aviso);
+}
+
+.nota {
+  color: var(--suave);
+  font-size: 0.88rem;
+  margin: 6px 0;
+}
+
+/* ---- Avisos ---- */
+.aviso {
+  margin: 0;
+  padding: 10px 12px;
+  color: var(--aviso);
+  background: #2a2410;
+  border: 1px solid var(--aviso);
+  border-radius: 6px;
+}
+.aviso-general {
+  margin: 12px;
+}
+.aviso-escena {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  font-size: 0.9rem;
+}
+
+/* ---- Tabla de paridad ---- */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.tabla caption {
+  text-align: left;
+  color: var(--suave);
+  padding-bottom: 4px;
+}
+.tabla th,
+.tabla td {
+  text-align: left;
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--borde);
+  word-break: break-all;
+}
+.tabla th { color: var(--suave); font-weight: 600; }
+.tabla td.bueno { color: var(--ok); font-weight: 700; }
+.tabla td.fallo { color: var(--malo); font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

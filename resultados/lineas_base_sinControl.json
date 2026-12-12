@@ -1,0 +1,223 @@
+{
+  "controlador": "sinControl",
+  "promedio": 2.95,
+  "minimo": 2,
+  "choques": 15,
+  "porGrupo": {
+    "combinado": 2.3,
+    "rafagas": 3.1,
+    "viento": 3.45
+  },
+  "escenarios": [
+    {
+      "id": "1",
+      "grupo": "viento",
+      "pct": 3.83,
+      "choque": false,
+      "distMedia": 14.71
+    },
+    {
+      "id": "2",
+      "grupo": "viento",
+      "pct": 3.17,
+      "choque": false,
+      "distMedia": 14.88
+    },
+    {
+      "id": "3",
+      "grupo": "viento",
+      "pct": 4.17,
+      "choque": false,
+      "distMedia": 15.13
+    },
+    {
+      "id": "4",
+      "grupo": "viento",
+      "pct": 3.5,
+      "choque": true,
+      "distMedia": 12.08
+    },
+    {
+      "id": "5",
+      "grupo": "viento",
+      "pct": 2.67,
+      "choque": true,
+      "distMedia": 12.09
+    },
+    {
+      "id": "6",
+      "grupo": "viento",
+      "pct": 4.33,
+      "choque": false,
+      "distMedia": 15.39
+    },
+    {
+      "id": "7",
+      "grupo": "viento",
+      "pct": 3,
+      "choque": false,
+      "distMedia": 15.42
+    },
+    {
+      "id": "8",
+      "grupo": "viento",
+      "pct": 2.67,
+      "choque": false,
+      "distMedia": 14.84
+    },
+    {
+      "id": "9",
+      "grupo": "viento",
+      "pct": 3.67,
+      "choque": true,
+      "distMedia": 6.59
+    },
+    {
+      "id": "10",
+      "grupo": "viento",
+      "pct": 3.5,
+      "choque": false,
+      "distMedia": 15.09
+    },
+    {
+      "id": "11",
+      "grupo": "rafagas",
+      "pct": 4.67,
+      "choque": false,
+      "distMedia": 14.77
+    },
+    {
+      "id": "12",
+      "grupo": "rafagas",
+      "pct": 3.5,
+      "choque": false,
+      "distMedia": 12.67
+    },
+    {
+      "id": "13",
+      "grupo": "rafagas",
+      "pct": 3,
+      "choque": false,
+      "distMedia": 15.03
+    },
+    {
+      "id": "14",
+      "grupo": "rafagas",
+      "pct": 3.67,
+      "choque": true,
+      "distMedia": 7.57
+    },
+    {
+      "id": "15",
+      "grupo": "rafagas",
+      "pct": 3,
+      "choque": false,
+      "distMedia": 15.02
+    },
+    {
+      "id": "16",
+      "grupo": "rafagas",
+      "pct": 2.83,
+      "choque": false,
+      "distMedia": 14.87
+    },
+    {
+      "id": "17",
+      "grupo": "rafagas",
+      "pct": 2.33,
+      "choque": false,
+      "distMedia": 15.99
+    },
+    {
+      "id": "18",
+      "grupo": "rafagas",
+      "pct": 3,
+      "choque": true,
+      "distMedia": 4.95
+    },
+    {
+      "id": "19",
+      "grupo": "rafagas",
+      "pct": 2.67,
+      "choque": false,
+      "distMedia": 14.29
+    },
+    {
+      "id": "20",
+      "grupo": "rafagas",
+      "pct": 2.33,
+      "choque": false,
+      "distMedia": 17.57
+    },
+    {
+      "id": "21",
+      "grupo": "combinado",
+      "pct": 2.83,
+      "choque": true,
+      "distMedia": 3.7
+    },
+    {
+      "id": "22",
+      "grupo": "combinado",
+      "pct": 2.5,
+      "choque": true,
+      "distMedia": 4.14
+    },
+    {
+      "id": "23",
+      "grupo": "combinado",
+      "pct": 2,
+      "choque": true,
+      "distMedia": 4.26
+    },
+    {
+      "id": "24",
+      "grupo": "combinado",
+      "pct": 2,
+      "choque": true,
+      "distMedia": 3.54
+    },
+    {
+      "id": "25",
+      "grupo": "combinado",
+      "pct": 2.33,
+      "choque": true,
+      "distMedia": 3.5
+    },
+    {
+      "id": "26",
+      "grupo": "combinado",
+      "pct": 2.33,
+      "choque": true,
+      "distMedia": 4.83
+    },
+    {
+      "id": "27",
+      "grupo": "combinado",
+      "pct": 2,
+      "choque": true,
+      "distMedia": 3.48
+    },
+    {
+      "id": "28",
+      "grupo": "combinado",
+      "pct": 2.33,
+      "choque": true,
+      "distMedia": 3.95
+    },
+    {
+      "id": "29",
+      "grupo": "combinado",
+      "pct": 2.33,
+      "choque": true,
+      "distMedia": 3.82
+    },
+    {
+      "id": "30",
+      "grupo": "combinado",
+      "pct": 2.33,
+      "choque": true,
+      "distMedia": 5.25
+    }
+  ]
+}

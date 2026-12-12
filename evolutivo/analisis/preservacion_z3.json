@@ -1,0 +1,75 @@
+{
+  "herramienta": "z3-solver 5.4.2",
+  "limites": "Reales con entradas y activaciones en [-1,1]; FP64 con |x|<1e300 (C4, C6); timeout 60 s por comprobación.",
+  "todoCorrecto": true,
+  "resumen": "7/7 comprobaciones dan el resultado esperado; ninguna en unknown.",
+  "comprobaciones": [
+    {
+      "nombre": "C1 Real: neurona pool con W1=0, b1=0 da activación 0 para x∈[-1,1]^6",
+      "esperado": "unsat",
+      "resultado": "unsat",
+      "informativo": false,
+      "tiempo_s": 0.002,
+      "nota": "Álgebra exacta: act(0)=0 y la suma de ceros es 0."
+    },
+    {
+      "nombre": "C2 Real: w2 del pool = 0 => salida igual a la de las 24 originales (h∈[-1,1]^48)",
+      "esperado": "unsat",
+      "resultado": "unsat",
+      "informativo": false,
+      "tiempo_s": 0.002,
+      "nota": "Propiedad algebraica del argumento; no depende de la activación."
+    },
+    {
+      "nombre": "C3 Real (no vacuidad): w2 del pool libre => la salida puede cambiar",
+      "esperado": "sat",
+      "resultado": "sat",
+      "informativo": false,
+      "tiempo_s": 0.067,
+      "nota": "Confirma que la C2 no es trivialmente cierta: si w2 del pool ≠ 0 la salida cambia."
+    },
+    {
+      "nombre": "C4 FP64: suma de +0 (b1 y pesos a +0) con x finitos |x|<1e300 da +0 bit a bit",
+      "esperado": "unsat",
+      "resultado": "unsat",
+      "informativo": false,
+      "tiempo_s": 0.702,
+      "nota": "Bit a bit: el 0 de inicialización no introduce −0 ni cambia el acumulador."
+    },
+    {
+      "nombre": "C5 FP64: activación(+0) = +0 bit a bit",
+      "esperado": "unsat",
+      "resultado": "unsat",
+      "informativo": false,
+      "tiempo_s": 0.001,
+      "nota": "Evalúa la tanh racional en +0 en IEEE-754."
+    },
+    {
+      "nombre": "C6 FP64: s + (+0)·h = s bit a bit, para s finito ≠ −0 y h finito",
+      "esperado": "unsat",
+      "resultado": "unsat",
+      "informativo": false,
+      "tiempo_s": 0.177,
+      "nota": "Propiedad que hace bit a bit idéntica la salida tras crecer (salvo signo de cero en s = −0)."
+    },
+    {
+      "nombre": "C7 FP64 (informativo): excepción de signo, −0 + (+0) = +0",
+      "esperado": "sat",
+      "resultado": "sat",
+      "informativo": true,
+      "tiempo_s": 0.0,
+      "nota": "Única diferencia bit a bit posible: un logit exactamente −0 pasa a +0. Argmax no cambia (usa >)."
+    },
+    {
+      "nombre": "C8 FP64: no vacuidad con peso de salida 1e-3 y x≠0 acotado",
+      "esperado": "sat",
+      "resultado": "sat",
+      "informativo": false,
+      "tiempo_s": 28.576,
+      "nota": "Confirma que una salida con h≠0 y peso no nulo cambia el valor en FP.",
+      "contraejemplo": {
+        "x": "-1*(2**996)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "operacion": "experimento-interno",
+  "tarea": "experimento-interno",
+  "tipo": "olvido_aterrizaje_sin_replay",
+  "modo": {
+    "rapido": true,
+    "sinReplay": true,
+    "replayRatio": 0,
+    "pasadas": 5,
+    "semilla": 1,
+    "salida": "olvido_aterrizaje_s1"
+  },
+  "tareaNueva": {
+    "nombre": "aterrizaje suave",
+    "objetivoObservacion": {
+      "modo": "original",
+      "y": 10
+    },
+    "referenciaDescenso": "vz_ref(h) = −min(vRef, kRef·h), h = y − yObjetivo",
+    "metrica": "R por escenario (%): descenso progresivo, contacto suave |vz|<0,5 m/s, posado sin golpe; N = duración/0,1 s",
+    "constantes": {
+      "yObservacion": 10,
+      "yObjetivo": 0.1,
+      "yPosado": 0.2,
+      "vSuave": 0.5,
+      "vMax": 1,
+      "vMin": 0.05,
+      "vRef": 0.5,
+      "kRef": 0.25,
+      "semillasEntreno": {
+        "base": 7000000,
+        "rango": 1000000
+      },
+      "semillasValidacion": {
+        "base": 9000000,
+        "rango": 1000000
+      },
+      "semillasBateria": {
+        "base": 8100000,
+        "paso": 101,
+        "n": 10
+      }
+    },
+    "duracionSeg": 30,
+    "bateriaSeeds": [
+      8100101,
+      8100202,
+      8100303,
+      8100404,
+      8100505,
+      8100606,
+      8100707,
+      8100808,
+      8100909,
+      8101010
+    ],
+    "entrenoRango": [
+      7000000,
+      7999999
+    ],
+    "validacionRango": [
+      9000000,
+      9999999
+    ]
+  },
+  "config": {
+    "generaciones": 40,
+    "poblacion": 16,
+    "sigma": 0.1,
+    "lr": 0.02,
+    "escenariosPorGeneracion": 4,
+    "escenariosEntrenamiento": 12,
+    "escenariosValidacion": 8,
+    "evalCada": 2,
+    "penalizacionChoque": 20,
+    "overrides": {
+      "generaciones": 40,
+      "lr": null,
+      "pasadas": 5
+    },
+    "semillas": {
+      "red": 43,
+      "es": 8,
+      "entreno": 20261204,
+      "validacion": 20261205,
+      "desplazamiento": 1
+    }
+  },
+  "baselineOriginalPorBateria": 99.8111,
+  "acoplado": {
+    "R": [
+      {
+        "pasada": 0,
+        "original": 99.8111,
+        "aterrizaje": 0.1667,
+        "olvidoOriginal": null
+      },
+      {
+        "pasada": 1,
+        "original": 99.8222,
+        "aterrizaje": 0.1667,
+        "olvidoOriginal": -0.0111
+      },
+      {
+        "pasada": 2,
+        "original": 99.3111,
+        "aterrizaje": 2.2,
+        "olvidoOriginal": 0.5
+      },
+      {
+        "pasada": 3,
+        "original": 99.4,
+        "aterrizaje": 3.5,
+        "olvidoOriginal": 0.4111
+      },
+      {
+        "pasada": 4,
+        "original": 99.7333,
+        "aterrizaje": 7.1667,
+        "olvidoOriginal": 0.0778
+      },
+      {
+        "pasada": 5,
+        "original": 99.5667,
+        "aterrizaje": 8.1667,
+        "olvidoOriginal": 0.2444
+      }
+    ]
+  },
+  "control": {
+    "R": [
+      {
+        "pasada": 0,
+        "original": 99.8111,
+        "aterrizaje": 0.1667,
+        "olvidoOriginal": null
+      },
+      {
+        "pasada": 1,
+        "original": 99.8111,
+        "aterrizaje": 6.4667,
+        "olvidoOriginal": 0
+      },
+      {
+        "pasada": 2,
+        "original": 99.7,
+        "aterrizaje": 8.8333,
+        "olvidoOriginal": 0.1111
+      },
+      {
+        "pasada": 3,
+        "original": 93.8667,
+        "aterrizaje": 11.5333,
+        "olvidoOriginal": 5.9444
+      },
+      {
+        "pasada": 4,
+        "original": 85.9333,
+        "aterrizaje": 12.8333,
+        "olvidoOriginal": 13.8778
+      },
+      {
+        "pasada": 5,
+        "original": 76.4444,
+        "aterrizaje": 15.8333,
+        "olvidoOriginal": 23.3667
+      }
+    ]
+  },
+  "confirmacionOlvido": {
+    "criterio": "control: olvido de la original en la última pasada ≥ 10 pp (semilla 1)",
+    "olvidoControlFinal": 23.3667,
+    "olvidoControlMaximo": 23.3667,
+    "cumple": true,
+    "olvidoAcopladoFinal": 0.2444
+  },
+  "verificaciones": {
+    "p0AcopladoIgualControl": true,
+    "limitePool": {
+      "maxPoolHabilitado": 24,
+      "limite": 24,
+      "cumple": true
+    },
+    "limiteTotal": {
+      "maxTotal": 48,
+      "limite": 48,
+      "cumple": true
+    },
+    "semillasSeparadas": true,
+    "sinMathRandom": true
+  },
+  "tiempos": {
+    "acoplado": {
+      "totalMs": 190599
+    },
+    "control": {
+      "totalMs": 59322
+    },
+    "totalSeg": 250
+  }
+}

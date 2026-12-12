@@ -1,0 +1,424 @@
+{
+  "operacion": "experimento-interno",
+  "tarea": "experimento-interno",
+  "parte": "C · bootstrap y prueba pareada acoplado vs control (A y C), y ablación en C",
+  "configuracion": {
+    "semilla_bootstrap": 20261204,
+    "remuestreos": 10000,
+    "nivel": 0.95,
+    "escenarios_por_bateria": 10,
+    "unidad": "puntos porcentuales de % del tiempo a <= 1,5 m (porEscenario de resultados/)",
+    "pareo": "mismo escenario (mismo índice) en acoplado y control"
+  },
+  "acoplado_vs_control": {
+    "bateria_A_P1": {
+      "n_escenarios": 10,
+      "media_acoplado": 72.18199999999999,
+      "media_control": 74.28200000000001,
+      "diferencia_media_pp": -2.1,
+      "IC95_bootstrap_pp": [
+        -5.5649999999999995,
+        0.8319999999999993
+      ],
+      "d_de": 5.3929892762116,
+      "d_cohen_pareado": -0.38939443274309304,
+      "p_t_pareada": 0.24938865657276252,
+      "p_permutacion_signo_exacta": 0.265625,
+      "combinaciones_permutacion": 1024,
+      "p_wilcoxon_exacto": 0.21875,
+      "estadistico_t": -1.2313733156574216,
+      "significativa_IC95_y_p_perm_005": false,
+      "diferencias_por_escenario_pp": [
+        -2.1700000000000017,
+        -14.329999999999998,
+        -3.5,
+        -1.0,
+        0.0,
+        0.5,
+        6.159999999999997,
+        0.0,
+        -6.659999999999997,
+        0.0
+      ],
+      "p_permutacion_holm_8_pruebas": 1.0,
+      "significativa_holm_005": false
+    },
+    "bateria_A_P2": {
+      "n_escenarios": 10,
+      "media_acoplado": 73.18199999999999,
+      "media_control": 74.76599999999999,
+      "diferencia_media_pp": -1.5840000000000003,
+      "IC95_bootstrap_pp": [
+        -3.8853500000000003,
+        0.297999999999999
+      ],
+      "d_de": 3.5928701000113477,
+      "d_cohen_pareado": -0.44087316154152006,
+      "p_t_pareada": 0.19672623329886638,
+      "p_permutacion_signo_exacta": 0.21875,
+      "combinaciones_permutacion": 1024,
+      "p_wilcoxon_exacto": 0.21875,
+      "estadistico_t": -1.3941633497105541,
+      "significativa_IC95_y_p_perm_005": false,
+      "diferencias_por_escenario_pp": [
+        0.0,
+        -5.329999999999998,
+        2.0,
+        -2.0,
+        0.0,
+        -2.3400000000000034,
+        1.6599999999999966,
+        0.0,
+        -9.829999999999998,
+        0.0
+      ],
+      "p_permutacion_holm_8_pruebas": 1.0,
+      "significativa_holm_005": false
+    },
+    "bateria_A_P3": {
+      "n_escenarios": 10,
+      "media_acoplado": 69.648,
+      "media_control": 70.651,
+      "diferencia_media_pp": -1.0030000000000014,
+      "IC95_bootstrap_pp": [
+        -5.187400000000002,
+        2.8309999999999986
+      ],
+      "d_de": 6.852584346231882,
+      "d_cohen_pareado": -0.146368136358881,
+      "p_t_pareada": 0.6544546785944027,
+      "p_permutacion_signo_exacta": 0.609375,
+      "combinaciones_permutacion": 1024,
+      "p_wilcoxon_exacto": 0.640625,
+      "estadistico_t": -0.46285668776816846,
+      "significativa_IC95_y_p_perm_005": false,
+      "diferencias_por_escenario_pp": [
+        0.1599999999999966,
+        -16.340000000000003,
+        7.659999999999997,
+        -0.3400000000000034,
+        -0.5,
+        -7.0,
+        7.5,
+        0.0,
+        0.0,
+        -1.1700000000000017
+      ],
+      "p_permutacion_holm_8_pruebas": 1.0,
+      "significativa_holm_005": false
+    },
+    "bateria_A_P4": {
+      "n_escenarios": 10,
+      "media_acoplado": 69.034,
+      "media_control": 71.15,
+      "diferencia_media_pp": -2.1159999999999997,
+      "IC95_bootstrap_pp": [
+        -6.465999999999999,
+        3.235399999999995
+      ],
+      "d_de": 8.164005280634147,
+      "d_cohen_pareado": -0.2591865055525341,
+      "p_t_pareada": 0.43360114110653913,
+      "p_permutacion_signo_exacta": 0.455078125,
+      "combinaciones_permutacion": 1024,
+      "p_wilcoxon_exacto": 0.083984375,
+      "estadistico_t": -0.819619696325886,
+      "significativa_IC95_y_p_perm_005": false,
+      "diferencias_por_escenario_pp": [
+        -0.3299999999999983,
+        -13.829999999999998,
+        -6.329999999999998,
+        -2.6700000000000017,
+        -1.5,
+        -1.5,
+        -7.170000000000002,
+        -2.0,
+        18.17,
+        -4.0
+      ],
+      "p_permutacion_holm_8_pruebas": 1.0,
+      "significativa_holm_005": false
+    },
+    "bateria_C_P1": {
+      "n_escenarios": 10,
+      "media_acoplado": 27.416000000000004,
+      "media_control": 27.482999999999997,
+      "diferencia_media_pp": -0.06700000000000017,
+      "IC95_bootstrap_pp": [
+        -5.715999999999999,
+        5.733
+      ],
+      "d_de": 9.65710682462518,
+      "d_cohen_pareado": -0.006937895709008131,
+      "p_t_pareada": 0.9829748929745128,
+      "p_permutacion_signo_exacta": 0.986328125,
+      "combinaciones_permutacion": 1024,
+      "p_wilcoxon_exacto": 0.845703125,
+      "estadistico_t": -0.021939552609174472,
+      "significativa_IC95_y_p_perm_005": false,
+      "diferencias_por_escenario_pp": [
+        -17.0,
+        1.5,
+        0.8399999999999999,
+        -1.17,
+        -4.5,
+        14.999999999999998,
+        14.000000000000002,
+        -4.17,
+        -8.67,
+        3.5
+      ],
+      "p_permutacion_holm_8_pruebas": 1.0,
+      "significativa_holm_005": false
+    },
+    "bateria_C_P2": {
+      "n_escenarios": 10,
+      "media_acoplado": 20.367,
+      "media_control": 29.933,
+      "diferencia_media_pp": -9.565999999999999,
+      "IC95_bootstrap_pp": [
+        -16.551425,
+        -2.75
+      ],
+      "d_de": 11.761534480387043,
+      "d_cohen_pareado": -0.813329248488094,
+      "p_t_pareada": 0.030090249770563834,
+      "p_permutacion_signo_exacta": 0.029296875,
+      "combinaciones_permutacion": 1024,
+      "p_wilcoxon_exacto": 0.02734375,
+      "estadistico_t": -2.5719729128554363,
+      "significativa_IC95_y_p_perm_005": true,
+      "diferencias_por_escenario_pp": [
+        8.67,
+        -28.5,
+        -0.33999999999999986,
+        -11.500000000000002,
+        -19.67,
+        -5.829999999999998,
+        5.17,
+        -20.159999999999997,
+        -9.5,
+        -14.0
+      ],
+      "p_permutacion_holm_8_pruebas": 0.17578125,
+      "significativa_holm_005": false
+    },
+    "bateria_C_P3": {
+      "n_escenarios": 10,
+      "media_acoplado": 48.084,
+      "media_control": 75.88399999999999,
+      "diferencia_media_pp": -27.8,
+      "IC95_bootstrap_pp": [
+        -36.699025,
+        -18.798600000000004
+      ],
+      "d_de": 15.331280297338365,
+      "d_cohen_pareado": -1.8132862657808368,
+      "p_t_pareada": 0.0002818858531966896,
+      "p_permutacion_signo_exacta": 0.001953125,
+      "combinaciones_permutacion": 1024,
+      "p_wilcoxon_exacto": 0.001953125,
+      "estadistico_t": -5.734114649768883,
+      "significativa_IC95_y_p_perm_005": true,
+      "diferencias_por_escenario_pp": [
+        -17.0,
+        -31.83,
+        -44.67,
+        -42.5,
+        -5.329999999999998,
+        -26.0,
+        -52.83,
+        -28.17,
+        -12.5,
+        -17.17
+      ],
+      "p_permutacion_holm_8_pruebas": 0.015625,
+      "significativa_holm_005": true
+    },
+    "bateria_C_P4": {
+      "n_escenarios": 10,
+      "media_acoplado": 56.032,
+      "media_control": 70.98400000000001,
+      "diferencia_media_pp": -14.952000000000002,
+      "IC95_bootstrap_pp": [
+        -18.853350000000002,
+        -11.035
+      ],
+      "d_de": 6.649694729835348,
+      "d_cohen_pareado": -2.2485242717856653,
+      "p_t_pareada": 5.602559172303064e-05,
+      "p_permutacion_signo_exacta": 0.001953125,
+      "combinaciones_permutacion": 1024,
+      "p_wilcoxon_exacto": 0.001953125,
+      "estadistico_t": -7.110458073014182,
+      "significativa_IC95_y_p_perm_005": true,
+      "diferencias_por_escenario_pp": [
+        -14.840000000000003,
+        -20.5,
+        -23.67,
+        -24.5,
+        -19.0,
+        -11.0,
+        -9.340000000000003,
+        -12.170000000000002,
+        -9.5,
+        -5.0
+      ],
+      "p_permutacion_holm_8_pruebas": 0.015625,
+      "significativa_holm_005": true
+    }
+  },
+  "ablacion_C": {
+    "P1": {
+      "aporte_pool_dado_originales_cambiadas": {
+        "media_pp": 1.6660000000000004,
+        "IC95_bootstrap_pp": [
+          -0.835,
+          4.067
+        ],
+        "p_permutacion_signo_exacta": 0.25,
+        "p_wilcoxon_exacto": 0.21875
+      },
+      "aporte_originales_dado_pool": {
+        "media_pp": 0.0,
+        "IC95_bootstrap_pp": [
+          0.0,
+          0.0
+        ],
+        "p_permutacion_signo_exacta": 1.0,
+        "p_wilcoxon_exacto": 1.0
+      },
+      "aporte_originales_sin_pool": {
+        "media_pp": 0.0,
+        "IC95_bootstrap_pp": [
+          0.0,
+          0.0
+        ],
+        "p_permutacion_signo_exacta": 1.0,
+        "p_wilcoxon_exacto": 1.0
+      }
+    },
+    "P2": {
+      "aporte_pool_dado_originales_cambiadas": {
+        "media_pp": -1.5490000000000002,
+        "IC95_bootstrap_pp": [
+          -6.081025,
+          3.1490249999999995
+        ],
+        "p_permutacion_signo_exacta": 0.5546875,
+        "p_wilcoxon_exacto": 0.49609375
+      },
+      "aporte_originales_dado_pool": {
+        "media_pp": -3.6989999999999994,
+        "IC95_bootstrap_pp": [
+          -12.367025000000002,
+          4.152025000000001
+        ],
+        "p_permutacion_signo_exacta": 0.43359375,
+        "p_wilcoxon_exacto": 0.6953125
+      },
+      "aporte_originales_sin_pool": {
+        "media_pp": -3.8339999999999996,
+        "IC95_bootstrap_pp": [
+          -12.149025,
+          3.898025
+        ],
+        "p_permutacion_signo_exacta": 0.4140625,
+        "p_wilcoxon_exacto": 0.4921875
+      }
+    },
+    "P3": {
+      "aporte_pool_dado_originales_cambiadas": {
+        "media_pp": -3.3180000000000005,
+        "IC95_bootstrap_pp": [
+          -11.0184,
+          4.931399999999993
+        ],
+        "p_permutacion_signo_exacta": 0.439453125,
+        "p_wilcoxon_exacto": 0.431640625
+      },
+      "aporte_originales_dado_pool": {
+        "media_pp": 25.401,
+        "IC95_bootstrap_pp": [
+          15.367625000000004,
+          36.035749999999986
+        ],
+        "p_permutacion_signo_exacta": 0.001953125,
+        "p_wilcoxon_exacto": 0.001953125
+      },
+      "aporte_originales_sin_pool": {
+        "media_pp": 25.651999999999997,
+        "IC95_bootstrap_pp": [
+          15.353000000000003,
+          36.60005
+        ],
+        "p_permutacion_signo_exacta": 0.001953125,
+        "p_wilcoxon_exacto": 0.001953125
+      }
+    },
+    "P4": {
+      "aporte_pool_dado_originales_cambiadas": {
+        "media_pp": -5.368,
+        "IC95_bootstrap_pp": [
+          -9.785375,
+          -1.5530000000000013
+        ],
+        "p_permutacion_signo_exacta": 0.021484375,
+        "p_wilcoxon_exacto": 0.02734375
+      },
+      "aporte_originales_dado_pool": {
+        "media_pp": 29.415,
+        "IC95_bootstrap_pp": [
+          18.746574999999996,
+          40.815999999999995
+        ],
+        "p_permutacion_signo_exacta": 0.001953125,
+        "p_wilcoxon_exacto": 0.001953125
+      },
+      "aporte_originales_sin_pool": {
+        "media_pp": 35.65,
+        "IC95_bootstrap_pp": [
+          23.931625,
+          48.001
+        ],
+        "p_permutacion_signo_exacta": 0.001953125,
+        "p_wilcoxon_exacto": 0.001953125
+      }
+    }
+  },
+  "comprobacion_con_cache": {
+    "bateria_A_P1": {
+      "max_dif_acoplado_vs_experimento": 0.0,
+      "max_dif_control_vs_experimento": 0.0
+    },
+    "bateria_A_P2": {
+      "max_dif_acoplado_vs_experimento": 0.0,
+      "max_dif_control_vs_experimento": 0.0
+    },
+    "bateria_A_P3": {
+      "max_dif_acoplado_vs_experimento": 0.0,
+      "max_dif_control_vs_experimento": 0.0
+    },
+    "bateria_A_P4": {
+      "max_dif_acoplado_vs_experimento": 0.0,
+      "max_dif_control_vs_experimento": 0.0
+    },
+    "bateria_C_P1": {
+      "max_dif_acoplado_vs_experimento": 0.0,
+      "max_dif_control_vs_experimento": 0.0
+    },
+    "bateria_C_P2": {
+      "max_dif_acoplado_vs_experimento": 0.0,
+      "max_dif_control_vs_experimento": 0.0
+    },
+    "bateria_C_P3": {
+      "max_dif_acoplado_vs_experimento": 0.0,
+      "max_dif_control_vs_experimento": 0.0
+    },
+    "bateria_C_P4": {
+      "max_dif_acoplado_vs_experimento": 0.0,
+      "max_dif_control_vs_experimento": 0.0
+    }
+  },
+  "nota_potencia": "Con 10 escenarios por batería y una sola semilla de red y de ES, el test tiene poca potencia: solo se llama significativa una diferencia cuyo IC 95 % bootstrap no cruza 0 y cuyo p de permutación exacta es < 0,05. Los escenarios no son muestras independientes del entrenamiento (un único entrenamiento por modelo), así que el IC mide variabilidad entre escenarios, no entre entrenamientos."
+}

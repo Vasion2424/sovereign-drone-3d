@@ -1,0 +1,715 @@
+{
+  "fecha": "2026-12-04T14:44:14.926Z",
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "url": "http://127.0.0.1:8765/evolutivo/visor/",
+  "errores": [],
+  "advertencias": [
+    "console.warn: Scripts \"build/three.js\" and \"build/three.min.js\" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation",
+    "log: [.WebGL-0x567c003d6c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels http://127.0.0.1:8765/evolutivo/visor/",
+    "log: [.WebGL-0x567c00f38c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels http://127.0.0.1:8765/evolutivo/visor/",
+    "log: [.WebGL-0x567c003dba00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels http://127.0.0.1:8765/evolutivo/visor/",
+    "log: [.WebGL-0x567c003d6c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat) http://127.0.0.1:8765/evolutivo/visor/"
+  ],
+  "excepciones": [],
+  "comprobacionesR": {
+    "P4": {
+      "veredicto": "OK · P4: R del visor coincide con el JSON en 180 de 180 escenarios (3 drones × 4 baterías), a 2 decimales.",
+      "filas": [
+        [
+          "Original (30)",
+          "Original",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8389 %",
+          "99.8389 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Acoplado",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.6778 %",
+          "99.6778 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Control",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.6944 %",
+          "99.6944 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.1500 %",
+          "70.1500 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "69.0333 %",
+          "69.0333 %",
+          "A-5100101: 96.17 / 96.17"
+        ],
+        [
+          "A · carga útil (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "71.1500 %",
+          "71.1500 %",
+          "A-5100101: 96.50 / 96.50"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.7500 %",
+          "99.7500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.2667 %",
+          "99.2667 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0000",
+          "99.8500 %",
+          "99.8500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "25.7500 %",
+          "25.7500 %",
+          "C-5300101: 15.00 / 15.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "56.0333 %",
+          "56.0333 %",
+          "C-5300101: 61.33 / 61.33"
+        ],
+        [
+          "C · sensores (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.9833 %",
+          "70.9833 %",
+          "C-5300101: 76.17 / 76.17"
+        ]
+      ],
+      "nota": "Acciones del módulo red_soberana frente al cálculo propio del visor (activaciones de las 48 neuronas): 0 discrepancias en 35017 decisiones."
+    },
+    "P0": {
+      "veredicto": "OK · P0: R del visor coincide con el JSON en 180 de 180 escenarios (3 drones × 4 baterías), a 2 decimales.",
+      "filas": [
+        [
+          "Original (30)",
+          "Original",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8389 %",
+          "99.8389 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Acoplado",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8389 %",
+          "99.8389 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Control",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8389 %",
+          "99.8389 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.1500 %",
+          "70.1500 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.1500 %",
+          "70.1500 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.1500 %",
+          "70.1500 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.7500 %",
+          "99.7500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.7500 %",
+          "99.7500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.7500 %",
+          "99.7500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "25.7500 %",
+          "25.7500 %",
+          "C-5300101: 15.00 / 15.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "25.7500 %",
+          "25.7500 %",
+          "C-5300101: 15.00 / 15.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "25.7500 %",
+          "25.7500 %",
+          "C-5300101: 15.00 / 15.00"
+        ]
+      ],
+      "nota": "Acciones del módulo red_soberana frente al cálculo propio del visor (activaciones de las 48 neuronas): 0 discrepancias en 33960 decisiones."
+    },
+    "P1": {
+      "veredicto": "OK · P1: R del visor coincide con el JSON en 180 de 180 escenarios (3 drones × 4 baterías), a 2 decimales.",
+      "filas": [
+        [
+          "Original (30)",
+          "Original",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8389 %",
+          "99.8389 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Acoplado",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8778 %",
+          "99.8778 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Control",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8444 %",
+          "99.8444 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.1500 %",
+          "70.1500 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "72.1833 %",
+          "72.1833 %",
+          "A-5100101: 97.83 / 97.83"
+        ],
+        [
+          "A · carga útil (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "74.2833 %",
+          "74.2833 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.7500 %",
+          "99.7500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.8000 %",
+          "99.8000 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0000",
+          "99.8500 %",
+          "99.8500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "25.7500 %",
+          "25.7500 %",
+          "C-5300101: 15.00 / 15.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "27.4167 %",
+          "27.4167 %",
+          "C-5300101: 15.00 / 15.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "27.4833 %",
+          "27.4833 %",
+          "C-5300101: 32.00 / 32.00"
+        ]
+      ],
+      "nota": "Acciones del módulo red_soberana frente al cálculo propio del visor (activaciones de las 48 neuronas): 0 discrepancias en 33861 decisiones."
+    },
+    "P2": {
+      "veredicto": "OK · P2: R del visor coincide con el JSON en 180 de 180 escenarios (3 drones × 4 baterías), a 2 decimales.",
+      "filas": [
+        [
+          "Original (30)",
+          "Original",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8389 %",
+          "99.8389 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Acoplado",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.7944 %",
+          "99.7944 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Control",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8222 %",
+          "99.8222 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.1500 %",
+          "70.1500 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "73.1833 %",
+          "73.1833 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "74.7667 %",
+          "74.7667 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.7500 %",
+          "99.7500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.9667 %",
+          "99.9667 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.8833 %",
+          "99.8833 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "25.7500 %",
+          "25.7500 %",
+          "C-5300101: 15.00 / 15.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "20.3667 %",
+          "20.3667 %",
+          "C-5300101: 24.00 / 24.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "29.9333 %",
+          "29.9333 %",
+          "C-5300101: 15.33 / 15.33"
+        ]
+      ],
+      "nota": "Acciones del módulo red_soberana frente al cálculo propio del visor (activaciones de las 48 neuronas): 0 discrepancias en 34153 decisiones."
+    },
+    "P3": {
+      "veredicto": "OK · P3: R del visor coincide con el JSON en 180 de 180 escenarios (3 drones × 4 baterías), a 2 decimales.",
+      "filas": [
+        [
+          "Original (30)",
+          "Original",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.8389 %",
+          "99.8389 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Acoplado",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.7333 %",
+          "99.7333 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "Original (30)",
+          "Control",
+          "30",
+          "30 / 30",
+          "0.0033",
+          "99.7167 %",
+          "99.7167 %",
+          "1: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.1500 %",
+          "70.1500 %",
+          "A-5100101: 100.00 / 100.00"
+        ],
+        [
+          "A · carga útil (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "69.6500 %",
+          "69.6500 %",
+          "A-5100101: 96.83 / 96.83"
+        ],
+        [
+          "A · carga útil (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "70.6500 %",
+          "70.6500 %",
+          "A-5100101: 96.67 / 96.67"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.7500 %",
+          "99.7500 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.4167 %",
+          "99.4167 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "B · motor degradado (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "99.3000 %",
+          "99.3000 %",
+          "B-5200101: 100.00 / 100.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Original",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "25.7500 %",
+          "25.7500 %",
+          "C-5300101: 15.00 / 15.00"
+        ],
+        [
+          "C · sensores (10)",
+          "Acoplado",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "48.0833 %",
+          "48.0833 %",
+          "C-5300101: 59.50 / 59.50"
+        ],
+        [
+          "C · sensores (10)",
+          "Control",
+          "10",
+          "10 / 10",
+          "0.0033",
+          "75.8833 %",
+          "75.8833 %",
+          "C-5300101: 76.50 / 76.50"
+        ]
+      ],
+      "nota": "Acciones del módulo red_soberana frente al cálculo propio del visor (activaciones de las 48 neuronas): 0 discrepancias en 34569 decisiones."
+    }
+  },
+  "reproduccion": {
+    "bateria": "C",
+    "escenario": 1,
+    "velocidad": "x2",
+    "tras0s": {
+      "original": {
+        "distancia": "0.06 m",
+        "accion": "subir",
+        "pct": "0.3 %",
+        "estado": "dentro del radio"
+      },
+      "acoplado": {
+        "distancia": "0.06 m",
+        "accion": "subir",
+        "pct": "0.3 %",
+        "estado": "dentro del radio"
+      },
+      "control": {
+        "distancia": "0.06 m",
+        "accion": "subir",
+        "pct": "0.3 %",
+        "estado": "dentro del radio"
+      },
+      "celdasAcoplado": {
+        "total": 48,
+        "conColor": 32
+      },
+      "poolHab": "8 de 24"
+    },
+    "tras3s": {
+      "original": {
+        "distancia": "1.07 m",
+        "accion": "subir",
+        "pct": "6.7 %",
+        "estado": "dentro del radio"
+      },
+      "acoplado": {
+        "distancia": "0.83 m",
+        "accion": "izquierda",
+        "pct": "6.7 %",
+        "estado": "dentro del radio"
+      },
+      "control": {
+        "distancia": "0.09 m",
+        "accion": "izquierda",
+        "pct": "6.7 %",
+        "estado": "dentro del radio"
+      },
+      "celdasAcoplado": {
+        "total": 48,
+        "conColor": 32
+      },
+      "poolHab": "8 de 24"
+    }
+  },
+  "avisosEnPantalla": [],
+  "capturas": [
+    "evolutivo\\visor\\evidencia_visor.png"
+  ],
+  "titulo": "Visor comparativo: original · acoplado · control",
+  "avisoInicial": null,
+  "resultado": {
+    "sinErroresConsola": true,
+    "sinExcepciones": true,
+    "comprobacionR": "OK en P0..P4",
+    "dronesAvanzan": true,
+    "mapaLleno": true
+  },
+  "servidorLog": "servir.js: raíz <PROYECTO>\nVisor en: http://localhost:8765/evolutivo/visor/\nCtrl+C para parar.\n"
+}

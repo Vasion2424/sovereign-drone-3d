@@ -1,0 +1,1078 @@
+{
+  "operacion": "experimento-interno",
+  "tarea": "experimento-interno",
+  "tolerancia": 1e-09,
+  "criterio_redondeo": "Se compara round4(recalculada) con el valor guardado en resumen.json; se guarda también la diferencia sin redondeo.",
+  "medio": "Cada tarea tiene una única batería (original n=30; A, B, C n=10). 'Por tarea y medio' = por tarea/batería.",
+  "fuentes": [
+    "resultados/resumen.json",
+    "resultados/pasada_0..4.json",
+    "resultados/control_pasada_0..4.json"
+  ],
+  "baselineSinControl_fuente": "resumen.baselineSinControl (no recalculable desde R: requiere simulación sin control)",
+  "consistencia": {
+    "R_resumen_vs_pasadas": [
+      {
+        "modelo": "acoplado",
+        "pasada": 0,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "acoplado",
+        "pasada": 1,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "acoplado",
+        "pasada": 2,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "acoplado",
+        "pasada": 3,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "acoplado",
+        "pasada": 4,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 0,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 1,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 2,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 3,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 4,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      }
+    ],
+    "olvido_resumen_vs_pasadas": [
+      {
+        "modelo": "acoplado",
+        "pasada": 0,
+        "maxDif": 0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "acoplado",
+        "pasada": 1,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "acoplado",
+        "pasada": 2,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "acoplado",
+        "pasada": 3,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "acoplado",
+        "pasada": 4,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 0,
+        "maxDif": 0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 1,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 2,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 3,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      },
+      {
+        "modelo": "control",
+        "pasada": 4,
+        "maxDif": 0.0,
+        "estado": "coincide"
+      }
+    ],
+    "P0_acoplado_igual_control": true,
+    "bateriasSinDatos": [],
+    "R_con_nulos": []
+  },
+  "resumen_comparacion": {
+    "total": 58,
+    "coincide": 58,
+    "corrige": 0,
+    "sin_dato": 0
+  },
+  "comparacion": [
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 0,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": 0,
+      "recalculada": 0.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 0,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": 0,
+      "recalculada": 0.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 0,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": 0,
+      "recalculada": 0.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 0,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": 0,
+      "recalculada": 0.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 1,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": -0.0389,
+      "recalculada": -0.0389,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.0389,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 1,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": -2.0333,
+      "recalculada": -2.0333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -2.0333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 1,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": -0.05,
+      "recalculada": -0.05,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.05,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 1,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": -1.6667,
+      "recalculada": -1.6667,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -1.6667,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 2,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": 0.0834,
+      "recalculada": 0.0834,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.0834,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 2,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": -1,
+      "recalculada": -1.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -1.0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 2,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": -0.1667,
+      "recalculada": -0.1667,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.1667,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 2,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": 7.05,
+      "recalculada": 7.05,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 7.05,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 3,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": 0.1445,
+      "recalculada": 0.1445,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.1445,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 3,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": 3.5333,
+      "recalculada": 3.5333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 3.5333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 3,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": 0.55,
+      "recalculada": 0.55,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.55,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 3,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": -20.6666,
+      "recalculada": -20.6666,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -20.6666,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 4,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": 0.2,
+      "recalculada": 0.2,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.2,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 4,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": 4.15,
+      "recalculada": 4.15,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 4.15,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 4,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": 0.7,
+      "recalculada": 0.7,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.7,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "olvido (pp)",
+      "pasada": 4,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": -7.95,
+      "recalculada": -7.95,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -7.95,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "BWT total (media A,B,C)",
+      "pasada": null,
+      "tarea": "A,B,C",
+      "medio": "—",
+      "resumen": 1.3667,
+      "recalculada": 1.3667,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 1.3666666666666625,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "BWT por tarea",
+      "pasada": 1,
+      "tarea": "A",
+      "medio": "bateria A",
+      "resumen": -3.15,
+      "recalculada": -3.15,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -3.1500000000000057,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "BWT por tarea",
+      "pasada": 2,
+      "tarea": "B",
+      "medio": "bateria B",
+      "resumen": -0.7,
+      "recalculada": -0.7,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.7000000000000028,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "BWT por tarea",
+      "pasada": 3,
+      "tarea": "C",
+      "medio": "bateria C",
+      "resumen": 7.95,
+      "recalculada": 7.95,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 7.949999999999996,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "BWT original (recuperación)",
+      "pasada": 4,
+      "tarea": "original",
+      "medio": "bateria original",
+      "resumen": -0.1611,
+      "recalculada": -0.1611,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.16109999999999047,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "FWT total (ref. sin control)",
+      "pasada": null,
+      "tarea": "A,B,C",
+      "medio": "—",
+      "resumen": 61.1833,
+      "recalculada": 61.1833,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 61.18333333333334,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "FWT por tarea (ref. sin control)",
+      "pasada": 0,
+      "tarea": "A",
+      "medio": "bateria A",
+      "resumen": 68.6333,
+      "recalculada": 68.6333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 68.6333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "FWT por tarea (ref. sin control)",
+      "pasada": 1,
+      "tarea": "B",
+      "medio": "bateria B",
+      "resumen": 97.0333,
+      "recalculada": 97.0333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 97.0333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "acoplado",
+      "metrica": "FWT por tarea (ref. sin control)",
+      "pasada": 2,
+      "tarea": "C",
+      "medio": "bateria C",
+      "resumen": 17.8834,
+      "recalculada": 17.8834,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 17.8834,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 0,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": 0,
+      "recalculada": 0.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 0,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": 0,
+      "recalculada": 0.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 0,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": 0,
+      "recalculada": 0.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 0,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": 0,
+      "recalculada": 0.0,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 1,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": -0.0055,
+      "recalculada": -0.0055,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.0055,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 1,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": -4.1333,
+      "recalculada": -4.1333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -4.1333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 1,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": -0.1,
+      "recalculada": -0.1,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.1,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 1,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": -1.7333,
+      "recalculada": -1.7333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -1.7333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 2,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": 0.0222,
+      "recalculada": 0.0222,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.0222,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 2,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": -0.4834,
+      "recalculada": -0.4834,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.4834,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 2,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": -0.0333,
+      "recalculada": -0.0333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.0333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 2,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": -2.45,
+      "recalculada": -2.45,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -2.45,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 3,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": 0.1277,
+      "recalculada": 0.1277,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.1277,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 3,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": 4.1167,
+      "recalculada": 4.1167,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 4.1167,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 3,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": 0.5833,
+      "recalculada": 0.5833,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.5833,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 3,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": -45.95,
+      "recalculada": -45.95,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -45.95,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 4,
+      "tarea": "original",
+      "medio": "bateria original (n=30)",
+      "resumen": 0.15,
+      "recalculada": 0.15,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.15,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 4,
+      "tarea": "A",
+      "medio": "bateria A (n=10)",
+      "resumen": 3.6167,
+      "recalculada": 3.6167,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 3.6167,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 4,
+      "tarea": "B",
+      "medio": "bateria B (n=10)",
+      "resumen": 0.0333,
+      "recalculada": 0.0333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 0.0333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "olvido (pp)",
+      "pasada": 4,
+      "tarea": "C",
+      "medio": "bateria C (n=10)",
+      "resumen": 4.9,
+      "recalculada": 4.9,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 4.9,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "BWT total (media A,B,C)",
+      "pasada": null,
+      "tarea": "A,B,C",
+      "medio": "—",
+      "resumen": -2.6889,
+      "recalculada": -2.6889,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -2.6888666666666694,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "BWT por tarea",
+      "pasada": 1,
+      "tarea": "A",
+      "medio": "bateria A",
+      "resumen": -3.1333,
+      "recalculada": -3.1333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -3.1332999999999913,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "BWT por tarea",
+      "pasada": 2,
+      "tarea": "B",
+      "medio": "bateria B",
+      "resumen": -0.0333,
+      "recalculada": -0.0333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.03330000000001121,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "BWT por tarea",
+      "pasada": 3,
+      "tarea": "C",
+      "medio": "bateria C",
+      "resumen": -4.9,
+      "recalculada": -4.9,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -4.900000000000006,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "BWT original (recuperación)",
+      "pasada": 4,
+      "tarea": "original",
+      "medio": "bateria original",
+      "resumen": -0.1445,
+      "recalculada": -0.1445,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": -0.14449999999999363,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "FWT total (ref. sin control)",
+      "pasada": null,
+      "tarea": "A,B,C",
+      "medio": "—",
+      "resumen": 64.3889,
+      "recalculada": 64.3889,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 64.38886666666666,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "FWT por tarea (ref. sin control)",
+      "pasada": 0,
+      "tarea": "A",
+      "medio": "bateria A",
+      "resumen": 68.6333,
+      "recalculada": 68.6333,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 68.6333,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "FWT por tarea (ref. sin control)",
+      "pasada": 1,
+      "tarea": "B",
+      "medio": "bateria B",
+      "resumen": 97.0833,
+      "recalculada": 97.0833,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 97.0833,
+      "estado": "coincide"
+    },
+    {
+      "modelo": "control",
+      "metrica": "FWT por tarea (ref. sin control)",
+      "pasada": 2,
+      "tarea": "C",
+      "medio": "bateria C",
+      "resumen": 27.45,
+      "recalculada": 27.45,
+      "diferencia": 0.0,
+      "recalculada_sin_redondeo": 27.45,
+      "estado": "coincide"
+    }
+  ],
+  "propuesta_FWT_P0": {
+    "acoplado": {
+      "referencia_b_j": {
+        "A": 70.15,
+        "B": 99.75,
+        "C": 25.75
+      },
+      "FWT_P0_total": -1.7778,
+      "FWT_P0_porTarea": {
+        "A": 0.0,
+        "B": 0.05,
+        "C": -5.3833
+      },
+      "FWT_sinControl_guardado": 61.1833,
+      "FWT_P0_media_sin_termino_A": -2.6667
+    },
+    "control": {
+      "referencia_b_j": {
+        "A": 70.15,
+        "B": 99.75,
+        "C": 25.75
+      },
+      "FWT_P0_total": 1.4278,
+      "FWT_P0_porTarea": {
+        "A": 0.0,
+        "B": 0.1,
+        "C": 4.1833
+      },
+      "FWT_sinControl_guardado": 64.3889,
+      "FWT_P0_media_sin_termino_A": 2.1416
+    }
+  },
+  "casos_borde": [
+    {
+      "id": "CB1a",
+      "descripcion": "Batería A sin datos (n=0) en pasada 1: R[1][A] = null. Olvido de A en pasada 1.",
+      "especificacion_python": [
+        -0.0389,
+        null,
+        -0.05,
+        -1.6667
+      ],
+      "experimento_js": [
+        -0.0389,
+        70.15,
+        -0.05,
+        -1.6667
+      ],
+      "estado": "DIFIERE"
+    },
+    {
+      "id": "CB1b",
+      "descripcion": "Misma entrada: BWT por tarea de A (debe ser sin dato).",
+      "especificacion_python": null,
+      "experimento_js": 69.0333,
+      "estado": "DIFIERE"
+    },
+    {
+      "id": "CB2",
+      "descripcion": "Batería A sin datos en P0: R[0][A] = null. Olvido de A en pasada 1 (máximo previo).",
+      "especificacion_python": [
+        -0.0389,
+        null,
+        -0.05,
+        -1.6667
+      ],
+      "experimento_js": [
+        -0.0389,
+        -72.1833,
+        -0.05,
+        -1.6667
+      ],
+      "estado": "DIFIERE"
+    },
+    {
+      "id": "CB3",
+      "descripcion": "resumirTarea([]) (n=0): media, mínimo y acciones sin división por cero.",
+      "especificacion_python": {
+        "pctMedio": null,
+        "pctMinimo": null,
+        "acciones": null,
+        "errorMedio": null
+      },
+      "experimento_js": {
+        "pctMedio": null,
+        "pctMinimo": "Infinity",
+        "acciones": [
+          "NaN",
+          "NaN",
+          "NaN",
+          "NaN",
+          "NaN"
+        ],
+        "errorMedio": null
+      },
+      "estado": "DIFIERE"
+    },
+    {
+      "id": "CB4a",
+      "descripcion": "Filas degeneradas (todas 50) y baseline 0: olvido debe ser 0.",
+      "especificacion_python": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "experimento_js": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "estado": "igual"
+    },
+    {
+      "id": "CB4b",
+      "descripcion": "Filas degeneradas: BWT debe ser 0.",
+      "especificacion_python": 0.0,
+      "experimento_js": 0,
+      "estado": "igual"
+    },
+    {
+      "id": "CB4c",
+      "descripcion": "Filas degeneradas, baseline 0: FWT = 50 (sin división).",
+      "especificacion_python": 50.0,
+      "experimento_js": 50,
+      "estado": "igual"
+    },
+    {
+      "id": "CB5",
+      "descripcion": "FWT relativo (R-b)/b con b_j = 0: división por cero.",
+      "especificacion_python": "no definido (sin dato)",
+      "experimento_js": "no aplica: experimento.js calcula FWT como diferencia, sin dividir",
+      "estado": "no ejecutado en JS"
+    },
+    {
+      "id": "CB6",
+      "descripcion": "Olvido negativo (ganancia: la fila actual supera el máximo previo).",
+      "especificacion_python": "valor negativo válido",
+      "experimento_js": "valor negativo, p.ej. acoplado C pasada 3 = -20.6666",
+      "estado": "observado en datos"
+    },
+    {
+      "id": "CB7",
+      "descripcion": "Batería sin datos en el archivo real (n=0 en alguna pasada).",
+      "especificacion_python": "ninguna",
+      "experimento_js": "n=0 encontrado: 0",
+      "estado": "no ocurre en los datos actuales"
+    }
+  ],
+  "errores_codigo": [
+    {
+      "id": "E1",
+      "archivo_linea": "experimento.js:443-444 (matrizOlvido)",
+      "entrada": "R_acoplado con R[1][A] = null (batería A sin datos en pasada 1)",
+      "salida_real": "olvido[1] = [-0.0389, 70.15, -0.05, -1.6667] (col. A = 70.15, debería ser sin dato)",
+      "causa": "null se compara y resta como 0 (null > mx, mx - fila[j]). Sin validar n>0 ni null."
+    },
+    {
+      "id": "E1b",
+      "archivo_linea": "experimento.js:443-444 (matrizOlvido)",
+      "entrada": "R_acoplado con R[0][A] = null (P0 sin dato en A)",
+      "salida_real": "olvido[1][A] = -72.1833 (debería ser sin dato)",
+      "causa": "mx pasa a null y null - 72.1833 = -72.1833: se reporta una 'ganancia' inventada."
+    },
+    {
+      "id": "E2",
+      "archivo_linea": "experimento.js:452 y 454 (metricasModelo)",
+      "entrada": "R_acoplado con R[1][A] = null",
+      "salida_real": "BWT_porTarea A = 69.0333 (debería ser sin dato; 69.0333 = R[4][A] - 0)",
+      "causa": "resta directa sin comprobar null; BWT y FWT medios se contaminan en silencio."
+    },
+    {
+      "id": "E3",
+      "archivo_linea": "experimento.js:209-223 (resumirTarea)",
+      "entrada": "lista de episodios vacía (n = 0)",
+      "salida_real": "pctMinimo = Infinity (l.218), acciones = ['NaN', 'NaN', 'NaN', 'NaN', 'NaN'] (l.223, 0/0)",
+      "causa": "Math.min([]) = Infinity y 0/0 = NaN; en JSON quedan como null. No ocurre con n=30 y n=10."
+    }
+  ]
+}

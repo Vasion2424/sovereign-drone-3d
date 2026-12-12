@@ -1,0 +1,202 @@
+[
+  {
+    "gen": 10,
+    "trainMedia": 99.0563,
+    "trainMax": 99.3667,
+    "trainMin": 97.6167,
+    "valPuntuacion": 99.4306,
+    "valPctMedio": 99.4306,
+    "valPctMinimo": 86.3333,
+    "valChoques": 0
+  },
+  {
+    "gen": 20,
+    "trainMedia": 98.2341,
+    "trainMax": 98.7167,
+    "trainMin": 97.15,
+    "valPuntuacion": 99.6389,
+    "valPctMedio": 99.6389,
+    "valPctMinimo": 91.6667,
+    "valChoques": 0
+  },
+  {
+    "gen": 30,
+    "trainMedia": 99.8763,
+    "trainMax": 100,
+    "trainMin": 99.6167,
+    "valPuntuacion": 99.6597,
+    "valPctMedio": 99.6597,
+    "valPctMinimo": 91.8333,
+    "valChoques": 0
+  },
+  {
+    "gen": 40,
+    "trainMedia": 99.5326,
+    "trainMax": 99.8,
+    "trainMin": 99.25,
+    "valPuntuacion": 99.5556,
+    "valPctMedio": 99.5556,
+    "valPctMinimo": 91.8333,
+    "valChoques": 0
+  },
+  {
+    "gen": 50,
+    "trainMedia": 99.1266,
+    "trainMax": 99.3667,
+    "trainMin": 98.65,
+    "valPuntuacion": 99.7222,
+    "valPctMedio": 99.7222,
+    "valPctMinimo": 93.3333,
+    "valChoques": 0
+  },
+  {
+    "gen": 60,
+    "trainMedia": 100,
+    "trainMax": 100,
+    "trainMin": 100,
+    "valPuntuacion": 99.6736,
+    "valPctMedio": 99.6736,
+    "valPctMinimo": 92.1667,
+    "valChoques": 0
+  },
+  {
+    "gen": 70,
+    "trainMedia": 99.6422,
+    "trainMax": 100,
+    "trainMin": 99.2833,
+    "valPuntuacion": 99.5764,
+    "valPctMedio": 99.5764,
+    "valPctMinimo": 89.8333,
+    "valChoques": 0
+  },
+  {
+    "gen": 80,
+    "trainMedia": 99.8802,
+    "trainMax": 100,
+    "trainMin": 99.5667,
+    "valPuntuacion": 99.7222,
+    "valPctMedio": 99.7222,
+    "valPctMinimo": 93.3333,
+    "valChoques": 0
+  },
+  {
+    "gen": 90,
+    "trainMedia": 99.6932,
+    "trainMax": 99.9833,
+    "trainMin": 99.4,
+    "valPuntuacion": 99.7222,
+    "valPctMedio": 99.7222,
+    "valPctMinimo": 93.3333,
+    "valChoques": 0
+  },
+  {
+    "gen": 100,
+    "trainMedia": 98.9786,
+    "trainMax": 99.2167,
+    "trainMin": 98.6833,
+    "valPuntuacion": 99.7222,
+    "valPctMedio": 99.7222,
+    "valPctMinimo": 93.3333,
+    "valChoques": 0
+  },
+  {
+    "gen": 110,
+    "trainMedia": 98.7945,
+    "trainMax": 98.9167,
+    "trainMin": 98.4167,
+    "valPuntuacion": 99.6597,
+    "valPctMedio": 99.6597,
+    "valPctMinimo": 91.8333,
+    "valChoques": 0
+  },
+  {
+    "gen": 120,
+    "trainMedia": 99.3292,
+    "trainMax": 99.4,
+    "trainMin": 99.25,
+    "valPuntuacion": 99.6319,
+    "valPctMedio": 99.6319,
+    "valPctMinimo": 92.1667,
+    "valChoques": 0
+  },
+  {
+    "gen": 130,
+    "trainMedia": 99.5674,
+    "trainMax": 99.65,
+    "trainMin": 99.1667,
+    "valPuntuacion": 99.5972,
+    "valPctMedio": 99.5972,
+    "valPctMinimo": 90.3333,
+    "valChoques": 0
+  },
+  {
+    "gen": 140,
+    "trainMedia": 100,
+    "trainMax": 100,
+    "trainMin": 100,
+    "valPuntuacion": 99.7083,
+    "valPctMedio": 99.7083,
+    "valPctMinimo": 93,
+    "valChoques": 0
+  },
+  {
+    "gen": 150,
+    "trainMedia": 99.356,
+    "trainMax": 99.4833,
+    "trainMin": 99.2333,
+    "valPuntuacion": 99.6806,
+    "valPctMedio": 99.6806,
+    "valPctMinimo": 92.3333,
+    "valChoques": 0
+  },
+  {
+    "gen": 160,
+    "trainMedia": 99.7365,
+    "trainMax": 100,
+    "trainMin": 99.45,
+    "valPuntuacion": 99.6042,
+    "valPctMedio": 99.6042,
+    "valPctMinimo": 90.5,
+    "valChoques": 0
+  },
+  {
+    "gen": 170,
+    "trainMedia": 99.4315,
+    "trainMax": 99.55,
+    "trainMin": 99.1167,
+    "valPuntuacion": 99.5833,
+    "valPctMedio": 99.5833,
+    "valPctMinimo": 90,
+    "valChoques": 0
+  },
+  {
+    "gen": 180,
+    "trainMedia": 99.474,
+    "trainMax": 99.6,
+    "trainMin": 99.1667,
+    "valPuntuacion": 99.5833,
+    "valPctMedio": 99.5833,
+    "valPctMinimo": 90,
+    "valChoques": 0
+  },
+  {
+    "gen": 190,
+    "trainMedia": 99.6234,
+    "trainMax": 99.95,
+    "trainMin": 99.2833,
+    "valPuntuacion": 99.5694,
+    "valPctMedio": 99.5694,
+    "valPctMinimo": 89.6667,
+    "valChoques": 0
+  },
+  {
+    "gen": 200,
+    "trainMedia": 99.8367,
+    "trainMax": 100,
+    "trainMin": 99.55,
+    "valPuntuacion": 99.6319,
+    "valPctMedio": 99.6319,
+    "valPctMinimo": 91.1667,
+    "valChoques": 0
+  }
+]

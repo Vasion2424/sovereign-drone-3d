@@ -1,0 +1,206 @@
+{
+  "pasada": 0,
+  "nombre": "P0",
+  "tarea": null,
+  "modelo": "acoplado",
+  "rapido": true,
+  "sinReplay": true,
+  "hipotesis": "Línea base. Con el pool vacío el acople debe dar la red original bit a bit; el control también. Ambas R deben coincidir en P0.",
+  "fasePlasticidad": 0,
+  "tasaOriginales": 0,
+  "loteEntrenamiento": {
+    "tareaActual": 4,
+    "replay": 0,
+    "fuentesReplay": []
+  },
+  "curvaEntrenamiento": [],
+  "decisionesCrecimiento": [],
+  "eventosCrecimiento": [],
+  "contadoresDelta": null,
+  "contadoresAcumulados": {
+    "conservados_nodos": 0,
+    "conservados_rutas": 0,
+    "podadas_nodos": 0,
+    "podadas_rutas": 0,
+    "creados_nodos": 0,
+    "creados_rutas": 0,
+    "mutados_nodos": 0,
+    "mutados_rutas": 0
+  },
+  "neuronas": {
+    "originalesVivas": 24,
+    "originalesTotal": 24,
+    "poolHabilitado": 0,
+    "poolVivas": 0,
+    "totalNeuronas": 24,
+    "activas": 24
+  },
+  "podasOriginales": 0,
+  "topePodasOriginales": 6,
+  "distanciaL2Relativa": 0,
+  "histogramaAcciones": [
+    0.1474,
+    0.3009,
+    0.1053,
+    0.2202,
+    0.2261
+  ],
+  "histogramaAccionesNombres": [
+    "mantener",
+    "subir",
+    "bajar",
+    "izquierda",
+    "derecha"
+  ],
+  "choques": 2,
+  "salidas": 0,
+  "errorMedioSimulacion": 0.9152,
+  "jitterSimulacion": 0.6876,
+  "R": [
+    99.8111,
+    80.8667,
+    100,
+    32.4333
+  ],
+  "olvidoTrasPasada": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "bateria": {
+    "original": {
+      "n": 30,
+      "pctMedio": 99.8111,
+      "pctMinimo": 94.3333,
+      "choques": 0,
+      "salidas": 0,
+      "errorMedio": 0.4357,
+      "jitter": 0.819,
+      "acciones": [
+        0.2033,
+        0.2107,
+        0.1346,
+        0.228,
+        0.2234
+      ],
+      "porEscenario": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        94.33,
+        100,
+        100
+      ]
+    },
+    "A": {
+      "n": 10,
+      "pctMedio": 80.8667,
+      "pctMinimo": 11.6667,
+      "choques": 1,
+      "salidas": 0,
+      "errorMedio": 0.898,
+      "jitter": 0.5777,
+      "acciones": [
+        0.0247,
+        0.6154,
+        0.0003,
+        0.1986,
+        0.161
+      ],
+      "porEscenario": [
+        100,
+        11.67,
+        100,
+        100,
+        11.67,
+        100,
+        100,
+        100,
+        85.33,
+        100
+      ]
+    },
+    "B": {
+      "n": 10,
+      "pctMedio": 100,
+      "pctMinimo": 100,
+      "choques": 0,
+      "salidas": 0,
+      "errorMedio": 0.4178,
+      "jitter": 0.8311,
+      "acciones": [
+        0.2357,
+        0.231,
+        0.0743,
+        0.1917,
+        0.2673
+      ],
+      "porEscenario": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "C": {
+      "n": 10,
+      "pctMedio": 32.4333,
+      "pctMinimo": 6.3333,
+      "choques": 1,
+      "salidas": 0,
+      "errorMedio": 2.8682,
+      "jitter": 0.2597,
+      "acciones": [
+        0.0141,
+        0.327,
+        0.1535,
+        0.2471,
+        0.2583
+      ],
+      "porEscenario": [
+        28.33,
+        55.67,
+        6.33,
+        16.67,
+        74,
+        29.67,
+        16.33,
+        14.67,
+        18.67,
+        64
+      ]
+    }
+  },
+  "tiempos": null
+}

@@ -1,0 +1,42 @@
+experimento.js · modo RÁPIDO · replay SÍ · gen 10 · pob 16 · K 4 (2+2) · dur 30 s
+salida: <PROYECTO>\evolutivo\resultados\rapido
+[acoplado] P0: original 99.81 · A 80.87 · B 100.00 · C 32.43
+[acoplado] P1 (A) · original 99.81 · A 80.87 · B 100.00 · C 32.43 · choques 2 · L2 0.00 · pool 0
+[acoplado] P1 tiempo 5 s
+[acoplado] fase de plasticidad → 1 (tasa originales 0.1)
+[acoplado] P2 (B) · original 99.81 · A 88.67 · B 100.00 · C 28.07 · choques 2 · L2 0.01 · pool 0
+[acoplado] P2 tiempo 6.1 s
+[acoplado] fase de plasticidad → 2 (tasa originales 0.25)
+[acoplado] P3 (C) · original 99.80 · A 83.60 · B 100.00 · C 30.27 · choques 4 · L2 0.02 · pool 4
+[acoplado] P3 tiempo 7 s
+[acoplado] fase de plasticidad → 3 (tasa originales 0.5)
+[acoplado] P4 (original) · original 99.80 · A 83.23 · B 100.00 · C 34.67 · choques 1 · L2 0.02 · pool 4
+[acoplado] P4 tiempo 6 s
+[control] P0: original 99.81 · A 80.87 · B 100.00 · C 32.43
+[control] P1 (A) · original 99.81 · A 87.43 · B 100.00 · C 26.17 · choques 5 · L2 0.01 · pool 0
+[control] P1 tiempo 2.9 s
+[control] P2 (B) · original 99.81 · A 88.43 · B 100.00 · C 26.47 · choques 2 · L2 0.02 · pool 0
+[control] P2 tiempo 2.7 s
+[control] P3 (C) · original 99.79 · A 88.37 · B 100.00 · C 31.10 · choques 2 · L2 0.02 · pool 0
+[control] P3 tiempo 3.3 s
+[control] P4 (original) · original 99.81 · A 85.73 · B 100.00 · C 32.27 · choques 4 · L2 0.02 · pool 0
+[control] P4 tiempo 3.9 s
+
+Matriz R (acoplado) — filas P0..P4, columnas original, A, B, C:
+  P0: 99.81  80.87  100.00  32.43
+  P1: 99.81  80.87  100.00  32.43
+  P2: 99.81  88.67  100.00  28.07
+  P3: 99.80  83.60  100.00  30.27
+  P4: 99.80  83.23  100.00  34.67
+Matriz R (control):
+  P0: 99.81  80.87  100.00  32.43
+  P1: 99.81  87.43  100.00  26.17
+  P2: 99.81  88.43  100.00  26.47
+  P3: 99.79  88.37  100.00  31.10
+  P4: 99.81  85.73  100.00  32.27
+BWT acoplado 2.26 · control -0.18 | FWT acoplado 65.13 · control 64.60
+verificaciones: P0 iguales true · pool ≤ 24 true · total ≤ 48 true · podas ≤ tope true
+tiempo total 39.6 s
+estimación completo: 50.6 min (0.84 h)
+resumen: <PROYECTO>\evolutivo\resultados\rapido\resumen.json
+bitácora: <PROYECTO>\evolutivo\resultados\rapido\BITACORA.md
